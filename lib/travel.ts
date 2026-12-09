@@ -1556,11 +1556,7 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
   travelInfoNote: "Entry rules, visa requirements and health advisories change from time to time and should be reconfirmed before departure.",
   // Slot 1 is verified against the lock's reference implementation. Slugs 2 and 3 are
   // 【VERIFY: suggested slugs, replace with actual TRAVEL_ITINERARIES entries before publish】.
-  relatedPackageIds: [
-    "the-best-of-the-five-stan-tour",
-    "uzbekistan-silk-road-tour",
-    "the-caucasus-highlights-tour",
-  ],
+  relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
 },
 // 09/12/26
 {
@@ -1829,7 +1825,7 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
   slug: 'bali',
   title: 'Bali: Dream, Discover & Explore',
   titleAccent: 'Bali',
-  headingBefore: '',
+  headingBefore: 'Explore',
   headingAccent: 'Bali',
   eyebrow: 'Indonesia · Island Escape & Adventure',
   durationDays: 8,
@@ -2164,6 +2160,1394 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
     'Travel information is provided as general guidance and is not a substitute for current official regulations. Visa conditions, entry requirements, tourism taxes, weather conditions and activity availability should be confirmed with official Indonesian authorities and the tour operator before departure.',
 
    relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
+},
+
+
+{
+  slug: 'turkey',
+  title: 'Turkey: Where History Meets Paradise',
+  titleAccent: 'Turkey',
+  headingBefore: 'Discover',
+  headingAccent: 'Turkey',
+  eyebrow: 'Europe & Asia · History, Culture & Scenic Wonders',
+  durationDays: 9,
+  nights: 8,
+  countries: 1,
+  price: 300000,
+  priceNote: 'Package price not mentioned in the supplied PDF. Contact us for current pricing and availability.',
+  bestTime: 'Apr–Jun · Sep–Oct',
+  heroImage: 'https://images.pexels.com/photos/1549326/pexels-photo-1549326.jpeg',
+  heroAlt: 'Istanbul skyline featuring the historic mosques and Bosphorus waterfront',
+
+  overview: [
+    'Discover the enchanting beauty of Turkey on a nine-day journey through a country that beautifully connects Europe and Asia. Known for its fascinating history, diverse culture, remarkable architecture and breathtaking natural landscapes, Turkey offers an extraordinary combination of ancient heritage and modern experiences.',
+    'Begin your journey in Istanbul, the cultural heart of Turkey, where Byzantine and Ottoman influences come together through magnificent landmarks such as Hagia Sophia, the Blue Mosque, Topkapi Palace and the historic Grand Bazaar. Explore the old city with a live guide and discover centuries of history, architecture and traditional markets.',
+    'Continue towards the magical landscapes of Cappadocia, famous for its fairy chimneys, ancient cave churches, beautiful valleys and traditional pottery craftsmanship. Experience the highlights of the Cappadocia Red Tour, including Devrent Valley, Avanos and the remarkable Goreme Open Air Museum.',
+    'The journey continues to Antalya, where beautiful Mediterranean coastlines meet historical streets and impressive waterfalls. Explore the city through its Old Town, Hadrian’s Gate, Konyaalti Beach, Duden Waterfalls and scenic cable car and boat experiences. Discover the natural wonders of Pamukkale, with its famous white travertine terraces, ancient Hierapolis and Roman ruins, before returning to Istanbul for your final night and departure.'
+  ],
+
+  highlights: [
+    {
+      icon: 'days',
+      value: '9 Days',
+      label: 'Cultural journey',
+      note: 'Eight nights across five hotel stays',
+    },
+    {
+      icon: 'countries',
+      value: '1 Country',
+      label: 'Two continents',
+      note: 'Discover Turkey, connecting Europe and Asia',
+    },
+    {
+      icon: 'cities',
+      value: '5 Stays',
+      label: 'Multiple destinations',
+      note: 'Istanbul · Cappadocia · Antalya · Pamukkale · Istanbul',
+    },
+    {
+      icon: 'heritage',
+      value: 'Historic Wonders',
+      label: 'Ancient heritage',
+      note: 'Hagia Sophia · Blue Mosque · Topkapi Palace · Goreme',
+    },
+    {
+      icon: 'mountain',
+      value: 'Natural Beauty',
+      label: 'Scenic landscapes',
+      note: 'Fairy Chimneys · Duden Waterfalls · Pamukkale Terraces',
+    },
+    {
+      icon: 'yurt',
+      value: 'Local Experiences',
+      label: 'Explore and discover',
+      note: 'Live-guided tours · Boat Trip · Cable Car · Traditional Bazaars',
+    },
+  ],
+
+  summary: [
+    {
+      days: '1',
+      country: 'Turkey',
+      places: 'India · Istanbul Airport · Istanbul',
+      stay: 'Avantgarde Taksim Hotel or similar, Istanbul',
+    },
+    {
+      days: '2',
+      country: 'Turkey',
+      places: 'Hagia Sophia · Blue Mosque · Hippodrome · Grand Covered Bazaar · Topkapi Palace · Sultan Tombs',
+      stay: 'Avantgarde Taksim Hotel or similar, Istanbul',
+    },
+    {
+      days: '3',
+      country: 'Turkey',
+      places: 'Istanbul · Kayseri or Nevsehir Airport · Cappadocia',
+      stay: 'Göreme Kaya Otel or similar, Cappadocia',
+    },
+    {
+      days: '4',
+      country: 'Turkey',
+      places: 'Devrent Valley · Avanos · Goreme Open Air Museum',
+      stay: 'Göreme Kaya Otel or similar, Cappadocia',
+    },
+    {
+      days: '5',
+      country: 'Turkey',
+      places: 'Cappadocia · Antalya',
+      stay: 'Best Western Plus Khan or similar, Antalya',
+    },
+    {
+      days: '6',
+      country: 'Turkey',
+      places: 'Duden Waterfalls · Konyaalti Beach · Kaleici Old Town · Hadrian Gate · Hidirlik Hills · Clock Tower · Fluted Minaret · Palm Street',
+      stay: 'Best Western Plus Khan or similar, Antalya',
+    },
+    {
+      days: '7',
+      country: 'Turkey',
+      places: 'Karahayit Red Spring Water · Pamukkale Cotton Terraces · Hierapolis · Roman Baths · Domitian Gate · Antique Pool',
+      stay: 'Lycus River Thermal Hotel or similar, Pamukkale',
+    },
+    {
+      days: '8',
+      country: 'Turkey',
+      places: 'Pamukkale · Izmir Airport · Istanbul',
+      stay: 'Avantgarde Taksim Hotel or similar, Istanbul',
+    },
+    {
+      days: '9',
+      country: 'Turkey',
+      places: 'Istanbul · Istanbul Airport or Sabiha Gokcen Airport · Departure to India',
+      stay: 'No overnight stay — departure day',
+    },
+  ],
+
+  routeStops: [
+    { label: 'Istanbul', country: 'Turkey', dayRange: 'Days 1–3, 8–9', coords: [41.0082, 28.9784] },
+    { label: 'Cappadocia', country: 'Turkey', dayRange: 'Days 3–5', coords: [38.6431, 34.8280] },
+    { label: 'Devrent Valley', country: 'Turkey', dayRange: 'Day 4', coords: [38.6740, 34.8540] },
+    { label: 'Avanos', country: 'Turkey', dayRange: 'Day 4', coords: [38.7150, 34.8460] },
+    { label: 'Antalya', country: 'Turkey', dayRange: 'Days 5–7', coords: [36.8969, 30.7133] },
+    { label: 'Duden Waterfalls', country: 'Turkey', dayRange: 'Day 6', coords: [36.9370, 30.7900] },
+    { label: 'Pamukkale', country: 'Turkey', dayRange: 'Days 7–8', coords: [37.9204, 29.1187] },
+    { label: 'Izmir', country: 'Turkey', dayRange: 'Day 8', coords: [38.4237, 27.1428] },
+  ],
+
+  routeTitle: 'Turkey: Where History Meets Paradise',
+  routeDescription:
+    'Journey through Turkey’s remarkable destinations, from the historic streets of Istanbul and the fairy-chimney landscapes of Cappadocia to the Mediterranean beauty of Antalya and the white terraces of Pamukkale.',
+  routeNote:
+    'The journey follows the supplied hotel sequence and sightseeing programme. Domestic flights connect Istanbul, Cappadocia and Antalya, with the return to Istanbul via Izmir from Pamukkale. Airport and road transfer durations depend on the flight schedule and traffic. Map locations are approximate. Map data © OpenStreetMap contributors.',
+
+  chapters: [
+    {
+      id: 'turkey',
+      country: 'Turkey',
+      dayRange: 'Days 1–9',
+      image: '/travel/turkey.jpg',
+      imageAlt: 'Istanbul historic skyline and Bosphorus waterfront in Turkey',
+      intro: 'From the magnificent architecture of Istanbul to Cappadocia’s fairy chimneys, Antalya’s Mediterranean coastline and Pamukkale’s extraordinary natural terraces, discover the many wonders of Turkey.',
+      days: [
+        {
+          day: 1,
+          title: 'Arrival in Istanbul',
+          image: 'https://images.pexels.com/photos/1549326/pexels-photo-1549326.jpeg',
+          paragraphs: [
+            'Welcome to Turkey! Arrive at Istanbul Airport (IST) or Sabiha Gokcen Airport (SAW), where you will be welcomed and assisted with your transfer to the hotel.',
+            'After completing the hotel check-in formalities, take some time to relax and freshen up following your journey. The standard hotel check-in time is 14:00.',
+            'The remainder of the day is free at leisure. You can explore the surrounding neighbourhood, enjoy local Turkish cuisine or simply unwind at the hotel.',
+            'Overnight stay in Istanbul.',
+          ],
+          accommodation: 'Avantgarde Taksim Hotel or similar, Istanbul',
+          meals: 'No meals included',
+          travel: 'Istanbul Airport (IST) or Sabiha Gokcen Airport (SAW) – Hotel (airport transfer)',
+        },
+        {
+          day: 2,
+          title: 'Istanbul Old City Tour',
+          image: 'https://images.pexels.com/photos/36955704/pexels-photo-36955704.jpeg',
+          paragraphs: [
+            'After breakfast at the hotel, set out to explore Sultan Ahmet Center, the historic heart of Istanbul, where the Byzantine and Ottoman Empires once flourished. Discover some of the city’s most remarkable architectural and cultural landmarks with a live guide.',
+            'Begin with Hagia Sophia, one of the greatest architectural marvels in the world. Originally constructed as a basilica in the sixth century by Emperor Justinian, this historic monument reflects centuries of religious, cultural and architectural transformation.',
+            'Continue to the magnificent Blue Mosque, located opposite Hagia Sophia. Famous for its beautiful blue Iznik tiles and six minarets, this impressive mosque was built in the name of Sultan Ahmet and remains one of Istanbul’s most recognisable landmarks.',
+            'Explore the Hippodrome, which once served as the centre of sporting events and political activities in the old city. Admire its historic monuments, including the Serpentine Column, Obelisk of Theodosius and German Fountain of Wilhelm II.',
+            'Later, visit the Grand Covered Bazaar, one of the world’s most famous traditional shopping destinations, featuring thousands of shops selling antiques, jewellery, gold, carpets, leather goods and souvenirs.',
+            'Continue to Topkapi Palace, the former residence of the Ottoman Sultans. Discover its imperial treasury, sacred Islamic relics, kitchens, Chinese porcelain, weapons and calligraphy collections. The Harem section is not included in the programme, and live guide commentary is restricted in certain special sections.',
+            'Conclude the sightseeing with a visit to the Sultan Tombs, where five Ottoman Sultans are buried within the graveyard of Hagia Sophia. Admire the beautiful sixteenth-century ceramic panels and historical displays before returning to your hotel.',
+          ],
+          accommodation: 'Avantgarde Taksim Hotel or similar, Istanbul',
+          meals: 'Breakfast',
+          travel: 'Istanbul Old City – Sultan Ahmet Center – Grand Bazaar – Topkapi Palace (guided sightseeing with pickup)',
+        },
+        {
+          day: 3,
+          title: 'Istanbul to Cappadocia',
+          image: 'https://images.pexels.com/photos/2325446/pexels-photo-2325446.jpeg',
+          paragraphs: [
+            'Enjoy breakfast at the hotel before completing the checkout formalities. Proceed to Istanbul Airport (IST) or Sabiha Gokcen Airport (SAW) for your domestic flight towards Cappadocia.',
+            'Upon arrival at Kayseri Airport (ASR) or Nevsehir Airport (NAV), you will be welcomed and transferred to your hotel in Cappadocia.',
+            'After checking in, enjoy the remainder of the day at leisure. Take time to relax, explore the surrounding area or enjoy the unique atmosphere of this beautiful region, known for its unusual rock formations and fascinating landscapes.',
+            'Overnight stay in Cappadocia.',
+          ],
+          accommodation: 'Göreme Kaya Otel or similar, Cappadocia',
+          meals: 'Breakfast',
+          travel: 'Istanbul Airport – Kayseri Airport or Nevsehir Airport – Cappadocia Hotel (domestic flight and transfers)',
+        },
+        {
+          day: 4,
+          title: 'Cappadocia Red Tour',
+          image: 'https://images.pexels.com/photos/2325447/pexels-photo-2325447.jpeg',
+          paragraphs: [
+            'After breakfast, meet your tour representative in the hotel lobby and begin your exploration of Cappadocia with the famous Red Tour.',
+            'Start with Devrent Valley, a fascinating landscape known for its unusual rock formations and fairy chimneys. Enjoy a walk through the valley and admire the remarkable natural shapes created over thousands of years.',
+            'Continue to Avanos, a traditional town renowned for its pottery craftsmanship, a skill that dates back to the Hittite period. Discover how local artisans work with red clay obtained from the residue of the Kizilirmak River, Turkey’s longest river.',
+            'Later, visit the Goreme Open Air Museum, an extraordinary historical site featuring churches, chapels and monasteries carved into fairy chimneys. Dating primarily from the tenth to thirteenth centuries, these structures contain remarkable frescoes and provide a glimpse into the region’s religious history.',
+            'The Dark Church is excluded from the programme, and an additional admission fee is required to visit it. Enjoy some time taking photographs in the neighbouring valleys before returning to your hotel.',
+            'Overnight stay in Cappadocia.',
+          ],
+          accommodation: 'Göreme Kaya Otel or similar, Cappadocia',
+          meals: 'Breakfast',
+          travel: 'Cappadocia – Devrent Valley – Avanos – Goreme Open Air Museum – Hotel',
+        },
+        {
+          day: 5,
+          title: 'Cappadocia to Antalya',
+          image: 'https://images.pexels.com/photos/1642125/pexels-photo-1642125.jpeg',
+          paragraphs: [
+            'After breakfast at the hotel, complete the checkout process and proceed to the airport for your domestic flight to Antalya.',
+            'Upon arrival, meet your transfer representative and continue towards your hotel. Complete the check-in formalities and settle into your accommodation.',
+            'The remainder of the day is free at leisure. You may choose to explore the surrounding area, enjoy the Mediterranean atmosphere or relax at the hotel after your journey.',
+            'Overnight stay in Antalya.',
+          ],
+          accommodation: 'Best Western Plus Khan or similar, Antalya',
+          meals: 'Breakfast',
+          travel: 'Cappadocia Airport – Antalya Airport – Hotel (domestic flight and airport transfers)',
+        },
+        {
+          day: 6,
+          title: 'Antalya City Tour with Waterfalls, Cable Car and Boat Trip',
+          image: 'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg',
+          paragraphs: [
+            'After breakfast, enjoy a full-day sightseeing experience in Antalya, one of Turkey’s most beautiful Mediterranean destinations, known for its coastal scenery, historical landmarks and vibrant old town.',
+            'Discover Duden Waterfalls, a spectacular natural attraction where flowing water creates beautiful cascades surrounded by greenery. Enjoy the scenic surroundings and capture memorable photographs.',
+            'Continue towards Konyaalti Beach, one of Antalya’s well-known coastal destinations. Admire the beautiful Mediterranean views and enjoy the relaxing atmosphere along the waterfront.',
+            'Explore Kaleici, Antalya’s historic Old Town, with its narrow streets, traditional architecture and charming surroundings. Visit Hadrian’s Gate, a remarkable Roman-era monument built in honour of Emperor Hadrian.',
+            'Continue towards Hidirlik Hills and admire the panoramic surroundings before discovering the city’s historic Clock Tower and Fluted Minaret. Enjoy the atmosphere of Palm Street and explore the charming streets of the old city.',
+            'The sightseeing programme also includes a cable car experience and a boat trip, offering wonderful views of Antalya’s coastline and surrounding landscapes.',
+            'After completing the full-day tour, return to your hotel for an overnight stay.',
+          ],
+          accommodation: 'Best Western Plus Khan or similar, Antalya',
+          meals: 'Breakfast',
+          travel: 'Antalya – Duden Waterfalls – Konyaalti Beach – Kaleici – Hadrian Gate – Hidirlik Hills – Clock Tower – Fluted Minaret – Palm Street',
+        },
+        {
+          day: 7,
+          title: 'Antalya to Pamukkale',
+          image: 'https://images.pexels.com/photos/1007657/pexels-photo-1007657.jpeg',
+          paragraphs: [
+            'After breakfast, depart from Antalya for a full-day sightseeing experience in Pamukkale, one of Turkey’s most extraordinary natural and historical destinations.',
+            'Begin with a visit to Karahayit Red Spring Water, known for its distinctive mineral-rich thermal waters and reddish mineral formations.',
+            'Continue towards the famous Pamukkale Cotton Terraces, a remarkable natural landscape formed by mineral-rich thermal waters flowing over white limestone terraces. Admire the beautiful white formations and the striking contrast created by the surrounding landscape.',
+            'Explore the ancient city of Hierapolis, a UNESCO World Heritage Site associated with the history of the thermal springs. Discover the impressive Roman Baths, Domitian Gate, Latrina, Oil Factory, Agora, Byzantium Gate, Triton Fountain and Temple of Apollo.',
+            'The sightseeing programme also includes the Antique Pool, known for its historic surroundings and thermal waters. Enjoy exploring this remarkable combination of natural wonders and ancient architecture before completing the day’s tour.',
+            'Transfer to your hotel in Pamukkale for an overnight stay.',
+          ],
+          accommodation: 'Lycus River Thermal Hotel or similar, Pamukkale',
+          meals: 'Breakfast',
+          travel: 'Antalya – Karahayit Red Spring Water – Pamukkale Cotton Terraces – Hierapolis – Hotel',
+        },
+        {
+          day: 8,
+          title: 'Pamukkale to Istanbul',
+          image: 'https://images.pexels.com/photos/1549326/pexels-photo-1549326.jpeg',
+          paragraphs: [
+            'After breakfast at the hotel, complete the checkout formalities and proceed towards Izmir Airport for your domestic flight back to Istanbul.',
+            'Upon arrival in Istanbul, meet your transfer representative and continue towards your hotel. Check in and enjoy the remaining day at leisure.',
+            'Spend your final evening exploring the city independently, shopping for souvenirs or enjoying traditional Turkish cuisine at a local restaurant.',
+            'Overnight stay in Istanbul.',
+          ],
+          accommodation: 'Avantgarde Taksim Hotel or similar, Istanbul',
+          meals: 'Breakfast',
+          travel: 'Pamukkale – Izmir Airport – Istanbul Airport – Hotel (road transfer, domestic flight and airport transfer)',
+        },
+        {
+          day: 9,
+          title: 'Departure from Istanbul to India',
+          image: 'https://images.pexels.com/photos/1007657/pexels-photo-1007657.jpeg',
+          paragraphs: [
+            'Enjoy breakfast at the hotel before completing the checkout formalities. The standard hotel checkout time is 12:00 noon.',
+            'Proceed to Istanbul Airport (IST) or Sabiha Gokcen Airport (SAW) for your onward flight back to India.',
+            'Your memorable journey through Turkey comes to an end, leaving you with wonderful memories of historic Istanbul, Cappadocia’s fairy chimneys, Antalya’s Mediterranean beauty and the extraordinary white terraces of Pamukkale.',
+          ],
+          accommodation: 'No overnight stay — departure day',
+          meals: 'Breakfast',
+          travel: 'Istanbul Hotel – Istanbul Airport (IST) or Sabiha Gokcen Airport (SAW)',
+        },
+      ],
+    },
+  ],
+
+  included: [
+    'Accommodation as per the itinerary.',
+    '8 breakfasts during the tour.',
+    'Airport transfers.',
+    'Mentioned sightseeing tours on a private (PVT) basis.',
+    'English-speaking guidance during sightseeing.',
+    'Museum entrances and sightseeing admission as specifically mentioned in the itinerary.',
+  ],
+
+  includedNote:
+    'The PDF lists accommodation, eight breakfasts, airport transfers, private sightseeing tours, English-speaking guidance and museum entrances as inclusions. The Ephesus Full Day Tour in Kusadasi is mentioned in the sightseeing overview but does not appear in the day-wise itinerary or hotel schedule. It has therefore not been added as a scheduled activity.',
+
+  excluded: [
+    'Airfare.',
+    '5% GST on the total tour cost.',
+    '5% TCS on the total tour cost, subject to applicable tax rules.',
+    'Personal expenses.',
+    'Visa expenses.',
+    'Hotel extras.',
+    'Domestic or international flight tickets.',
+    'Porterage at airports, train stations and hotels.',
+    'Any service not specifically mentioned in the inclusions.',
+    'City tax, payable directly at the hotel.',
+    'Cost of sightseeing other than the attractions specifically included.',
+    'Personal expenses such as laundry, tips and telephone calls.',
+    'Any surcharge applicable during the travel dates.',
+    'Porterage is not included. Guests are required to carry their own luggage to their rooms.',
+    'Museums and monuments are viewed from outside unless specifically mentioned in the inclusions.',
+    'Additional TCS may apply according to the applicable financial-year spending thresholds and PAN-Aadhaar linking rules.',
+  ],
+
+  travelInfo: [
+    {
+      country: 'Turkey',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Money & Costs',
+          body: 'The official currency of Turkey is the Turkish Lira (TRY). Credit and debit cards are widely accepted in major cities, hotels, restaurants and shopping centres. Cash is useful for traditional bazaars, smaller shops and local purchases. ATMs are readily available in tourist destinations. Keep some additional money aside for personal shopping, refreshments, tips, city taxes and expenses not covered in your package.',
+        },
+        {
+          icon: 'shield',
+          title: 'Safety',
+          body: 'Turkey is a popular international travel destination with well-developed tourism infrastructure. Keep your belongings secure in crowded areas, especially around popular landmarks and traditional markets. Follow local instructions during guided sightseeing and use authorised transportation providers. Respect local customs and dress appropriately when visiting mosques and religious sites.',
+        },
+        {
+          icon: 'stamp',
+          title: 'Entry & Exit',
+          body: 'Visa requirements depend on nationality, passport type and current Turkish immigration regulations. Indian passport holders should check their eligibility and the latest visa requirements through official Turkish government sources before departure. Carry a valid passport, confirmed return tickets, accommodation details and travel documentation. Final entry permission remains subject to Turkish immigration authorities.',
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'Spring, from April to June, and autumn, from September to October, are generally excellent periods for exploring Turkey. These seasons offer comfortable temperatures for city sightseeing, historical attractions and outdoor experiences. Summer is popular for Mediterranean coastal destinations such as Antalya, while winter brings colder weather and possible snowfall in Cappadocia and other inland regions.',
+        },
+        {
+          icon: 'heart',
+          title: 'Health',
+          body: 'Carry essential personal medication, stay hydrated and wear comfortable walking shoes for historic sites, valleys and uneven terrain. Temperatures can vary significantly between coastal destinations and inland regions. Travel insurance is recommended to help cover unexpected medical expenses, cancellations and travel disruptions.',
+        },
+      ],
+    },
+  ],
+
+  travelInfoNote:
+    'The information above is general travel guidance. Visa requirements, entry conditions, museum opening schedules, city taxes and domestic flight arrangements should be reconfirmed with official authorities and the tour operator before departure.',
+
+  relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
+},
+{
+  slug: 'sri-lanka',
+  title: 'Sri Lanka: The Island of Serendipity',
+  titleAccent: 'Sri Lanka',
+  headingBefore: 'Explore',
+  headingAccent: 'Sri Lanka',
+  eyebrow: 'South Asia · Nature, Heritage & Coastal Escape',
+  durationDays: 7,
+  nights: 6,
+  countries: 1,
+  price: 250000,
+  priceNote: 'Package price not mentioned in the supplied PDF. Contact us for current pricing and availability.',
+  bestTime: 'Dec–Apr · May–Sep',
+  heroImage: 'https://images.pexels.com/photos/2403209/pexels-photo-2403209.jpeg',
+  heroAlt: 'Beautiful tropical landscape and coastline in Sri Lanka',
+
+  overview: [
+    'Discover the enchanting island of Sri Lanka on a seven-day journey through its remarkable cultural heritage, lush green landscapes, historic temples, scenic hill country and beautiful coastal destinations. From ancient rock fortresses and sacred Buddhist landmarks to tea plantations and tropical beaches, Sri Lanka offers an unforgettable blend of natural beauty and cultural experiences.',
+    'Begin your journey with a scenic transfer from the airport towards Dambulla via Pinnawala Elephant Orphanage. Explore the famous Dambulla Cave Temple and the magnificent Sigiriya Rock Fortress before continuing towards the cultural city of Kandy, home to the sacred Temple of the Tooth and the beautiful Royal Botanical Garden.',
+    'Continue into the picturesque hill country of Nuwara Eliya, often called the City of Dawn, where rolling tea plantations, cool mountain air, botanical gardens and Gregory Lake create a peaceful escape. Discover the traditional tea-making process and enjoy the scenic beauty of this charming highland destination.',
+    'The journey then moves towards Bentota, where tropical coastal scenery, turtle conservation and a peaceful Madu River boat ride offer memorable experiences. Conclude your island holiday in Colombo with a city tour covering historic colonial landmarks, traditional markets, religious sites and important cultural attractions before your departure.'
+  ],
+
+  highlights: [
+    {
+      icon: 'days',
+      value: '7 Days',
+      label: 'Island exploration',
+      note: 'Six nights of accommodation across five destinations',
+    },
+    {
+      icon: 'countries',
+      value: '1 Country',
+      label: 'Island destination',
+      note: 'Explore Sri Lanka and its diverse landscapes',
+    },
+    {
+      icon: 'cities',
+      value: '5 Destinations',
+      label: 'Scenic journey',
+      note: 'Dambulla · Kandy · Nuwara Eliya · Bentota · Colombo',
+    },
+    {
+      icon: 'heritage',
+      value: 'Cultural Heritage',
+      label: 'Historic landmarks',
+      note: 'Sigiriya · Dambulla Cave Temple · Temple of the Tooth',
+    },
+    {
+      icon: 'mountain',
+      value: 'Natural Beauty',
+      label: 'Scenic landscapes',
+      note: 'Tea Gardens · Gregory Lake · Botanical Gardens · Hill Country',
+    },
+    {
+      icon: 'yurt',
+      value: 'Island Experiences',
+      label: 'Local discoveries',
+      note: 'Elephant Orphanage · Turtle Hatchery · Madu River Boat Ride',
+    },
+  ],
+
+  summary: [
+    {
+      days: '1',
+      country: 'Sri Lanka',
+      places: 'Airport · Pinnawala Elephant Orphanage · Dambulla',
+      stay: 'Pinthaliya Resort & Spa or similar, Dambulla',
+    },
+    {
+      days: '2',
+      country: 'Sri Lanka',
+      places: 'Dambulla Cave Temple · Sigiriya Rock Fortress · Kandy',
+      stay: 'Devon Hotel or similar, Kandy',
+    },
+    {
+      days: '3',
+      country: 'Sri Lanka',
+      places: 'Temple of the Tooth · Royal Botanical Garden · Opanima Gems & Jewellery · Kandy Lake · Kandyan Dance Performance · Nuwara Eliya',
+      stay: 'The Queensburry or similar, Nuwara Eliya',
+    },
+    {
+      days: '4',
+      country: 'Sri Lanka',
+      places: 'Nuwara Eliya City Tour · Tea Garden & Plantation · Hakgala Botanical Garden · Victoria Park · Gregory Lake',
+      stay: 'The Queensburry or similar, Nuwara Eliya',
+    },
+    {
+      days: '5',
+      country: 'Sri Lanka',
+      places: 'Nuwara Eliya · Bentota · Kosgoda Turtle Hatchery · Madu River Boat Ride',
+      stay: 'Rockside Beach Resort or similar, Bentota',
+    },
+    {
+      days: '6',
+      country: 'Sri Lanka',
+      places: 'Bentota · Colombo City Tour · Fort · Sea Street · Dutch Church · Kelaniya Buddhist Temple · Departure Airport',
+      stay: 'Grand Oriental Hotel or similar, Colombo — subject to actual departure timing',
+    },
+    {
+      days: '7',
+      country: 'Sri Lanka',
+      places: 'Colombo · Airport · Departure',
+      stay: 'No overnight stay — departure day',
+    },
+  ],
+
+  routeStops: [
+    { label: 'Colombo', country: 'Sri Lanka', dayRange: 'Days 1, 6–7', coords: [6.9271, 79.8612] },
+    { label: 'Pinnawala Elephant Orphanage', country: 'Sri Lanka', dayRange: 'Day 1', coords: [7.3000, 80.3860] },
+    { label: 'Dambulla', country: 'Sri Lanka', dayRange: 'Days 1–2', coords: [7.8731, 80.7718] },
+    { label: 'Sigiriya Rock Fortress', country: 'Sri Lanka', dayRange: 'Day 2', coords: [7.9570, 80.7603] },
+    { label: 'Kandy', country: 'Sri Lanka', dayRange: 'Days 2–3', coords: [7.2906, 80.6337] },
+    { label: 'Royal Botanical Garden', country: 'Sri Lanka', dayRange: 'Day 3', coords: [7.2734, 80.5958] },
+    { label: 'Nuwara Eliya', country: 'Sri Lanka', dayRange: 'Days 3–5', coords: [6.9497, 80.7891] },
+    { label: 'Gregory Lake', country: 'Sri Lanka', dayRange: 'Day 4', coords: [6.9650, 80.7750] },
+    { label: 'Bentota', country: 'Sri Lanka', dayRange: 'Day 5', coords: [6.4210, 79.9950] },
+    { label: 'Kosgoda Turtle Hatchery', country: 'Sri Lanka', dayRange: 'Day 5', coords: [6.3320, 80.0300] },
+    { label: 'Madu River', country: 'Sri Lanka', dayRange: 'Day 5', coords: [6.2800, 80.0500] },
+  ],
+
+  routeTitle: 'Sri Lanka: The Island of Serendipity',
+  routeDescription:
+    'Explore Sri Lanka from the ancient heritage of Dambulla and Sigiriya to the cultural treasures of Kandy, the tea-covered hills of Nuwara Eliya, the coastal beauty of Bentota and the historic attractions of Colombo.',
+  routeNote:
+    'The route follows the accommodation and sightseeing sequence in the supplied PDF. The final Colombo hotel night is listed in the accommodation breakdown, but the daily programme mentions departure from Colombo on Day 6. Confirm the final overnight arrangement and flight timing with the operator. Map locations are approximate. Map data © OpenStreetMap contributors.',
+
+  chapters: [
+    {
+      id: 'sri-lanka',
+      country: 'Sri Lanka',
+      dayRange: 'Days 1–7',
+      image: '/travel/sri-lanka.jpg',
+      imageAlt: 'Sri Lankan tropical scenery with lush green landscapes and beautiful coastline',
+      intro: 'From ancient cave temples and sacred Buddhist landmarks to beautiful tea plantations, mountain lakes and tropical coastal escapes, experience the diverse charm of Sri Lanka.',
+      days: [
+        {
+          day: 1,
+          title: 'Arrival and Transfer to Dambulla via Pinnawala',
+          image: 'https://images.pexels.com/photos/1619317/pexels-photo-1619317.jpeg',
+          paragraphs: [
+            'Welcome to Sri Lanka! Upon arrival at the airport, you will be greeted and assisted by your local representative before beginning your journey towards Dambulla via Pinnawala.',
+            'En route, visit the famous Pinnawala Elephant Orphanage, one of Sri Lanka’s well-known wildlife attractions. The centre is dedicated to caring for elephants that have been orphaned, abandoned or injured in the wild. Discover the conservation efforts and observe these magnificent animals in a protected environment.',
+            'The orphanage is home to elephants of different ages, from young calves to older animals, offering visitors an opportunity to learn more about elephant care and conservation in Sri Lanka.',
+            'After completing the visit, continue your scenic drive towards Dambulla. Upon arrival, check in at the hotel and enjoy the remainder of the day at leisure.',
+            'Dinner and overnight stay in Dambulla.',
+          ],
+          accommodation: 'Pinthaliya Resort & Spa or similar, Dambulla',
+          meals: 'Dinner',
+          travel: 'Airport – Pinnawala Elephant Orphanage – Dambulla (approximately 200 km; around 5 hours 19 minutes as stated in the PDF)',
+        },
+        {
+          day: 2,
+          title: 'Dambulla Cave Temple, Sigiriya Rock Fortress and Transfer to Kandy',
+          image: 'https://images.pexels.com/photos/635279/pexels-photo-635279.jpeg',
+          paragraphs: [
+            'After breakfast at the hotel, begin your Dambulla sightseeing experience with a visit to the famous Dambulla Cave Temple, one of Sri Lanka’s most remarkable historical and religious landmarks.',
+            'Situated within a massive isolated rock formation approximately 500 feet high, the temple complex dates back to the first century BC. These caves once provided shelter to King Walagamba during his fourteen years of exile from Anuradhapura. After regaining his throne, he developed the magnificent rock temple that can be explored today.',
+            'Continue towards the spectacular Sigiriya Rock Fortress, one of Sri Lanka’s most celebrated historical attractions and a UNESCO World Heritage Site. Rising nearly 200 metres above the surrounding landscape, this impressive rock formation was selected by King Kasyapa as the location for his capital during the fifth century.',
+            'Discover the fascinating history of Sigiriya, including its ancient urban planning, royal palace remains and remarkable archaeological surroundings. The site is one of the finest surviving examples of ancient Sri Lankan architecture and remains among the country’s most visited historic attractions.',
+            'After completing the sightseeing programme, continue towards Kandy. Check in at your hotel, enjoy dinner and relax after a day of cultural exploration.',
+          ],
+          accommodation: 'Devon Hotel or similar, Kandy',
+          meals: 'Breakfast and dinner',
+          travel: 'Dambulla – Dambulla Cave Temple – Sigiriya Rock Fortress – Kandy',
+        },
+        {
+          day: 3,
+          title: 'Kandy City Tour and Transfer to Nuwara Eliya',
+          image: 'https://images.pexels.com/photos/2403205/pexels-photo-2403205.jpeg',
+          paragraphs: [
+            'After breakfast, begin your exploration of Kandy, a beautiful hill city renowned for its religious significance, cultural heritage and scenic surroundings.',
+            'Visit the famous Temple of the Tooth, one of Sri Lanka’s most sacred Buddhist landmarks. According to tradition, the sacred tooth relic of Lord Buddha was brought to Sri Lanka in the fourth century and has since remained an important object of worship and devotion.',
+            'Continue towards the Royal Botanical Garden in Peradeniya, situated approximately 5.5 kilometres west of Kandy. Located near the Mahaweli River, this magnificent garden attracts visitors with its extensive collection of more than 4,000 plant species, including orchids, spices, medicinal plants and palm trees.',
+            'The sightseeing programme also includes Opanima Gems & Jewellery, where you can explore Sri Lanka’s traditional gemstone and jewellery craftsmanship.',
+            'Later, visit Kandy Lake, also known as Kiri Muhuda or the Sea of Milk. This beautiful artificial lake was created in 1807 by King Sri Wickrama Rajasinghe and remains one of the most recognisable attractions in the heart of the city.',
+            'In the evening, enjoy a traditional Kandyan Dance Performance, a distinctive cultural art form associated with Sri Lanka’s Sinhalese heritage and national identity.',
+            'After completing the sightseeing programme, continue towards Nuwara Eliya. Check in at the hotel, enjoy dinner and relax overnight in the beautiful hill country.',
+          ],
+          accommodation: 'The Queensburry or similar, Nuwara Eliya',
+          meals: 'Breakfast and dinner',
+          travel: 'Kandy – Temple of the Tooth – Royal Botanical Garden – Opanima Gems & Jewellery – Kandy Lake – Nuwara Eliya',
+        },
+        {
+          day: 4,
+          title: 'Nuwara Eliya City Tour and Tea Plantation',
+          image: 'https://images.pexels.com/photos/230477/pexels-photo-230477.jpeg',
+          paragraphs: [
+            'After breakfast, explore Nuwara Eliya, a charming hill town often known as the City of Dawn. Situated at approximately 2,000 metres above sea level, it is one of the highest towns in Sri Lanka and is renowned for its cool climate, beautiful landscapes and colonial-era charm.',
+            'Begin with a visit to a traditional tea garden and plantation, where you can discover the region’s famous Ceylon tea. Learn about the cultivation and processing of tea leaves and witness how the island’s renowned tea is produced.',
+            'Continue towards Hakgala Botanical Garden, an important botanical destination originally established in 1860 as an experimental Cinchona plantation. The gardens later became a centre for cultivating temperate-zone plants in the tropical climate and feature a beautiful variety of plant collections.',
+            'Explore Victoria Park, a popular public garden in the heart of Nuwara Eliya. Originally associated with the Hakgala Botanical Garden research grounds, the park was formally named in 1897 to commemorate Queen Victoria’s Diamond Jubilee.',
+            'Later, visit Gregory Lake, one of the town’s most prominent attractions. Created during the administration of British Governor Sir William Gregory in 1873, the lake is surrounded by beautiful scenery and offers a relaxing environment for visitors.',
+            'Enjoy the pleasant atmosphere and scenic views before returning to your hotel for an overnight stay in Nuwara Eliya.',
+          ],
+          accommodation: 'The Queensburry or similar, Nuwara Eliya',
+          meals: 'Breakfast',
+          travel: 'Nuwara Eliya – Tea Garden & Plantation – Hakgala Botanical Garden – Victoria Park – Gregory Lake',
+        },
+        {
+          day: 5,
+          title: 'Nuwara Eliya to Bentota, Turtle Hatchery and Madu River Boat Ride',
+          image: 'https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg',
+          paragraphs: [
+            'After breakfast at the hotel, check out and begin your journey from Nuwara Eliya towards Bentota, a beautiful coastal town situated along the southern bank of the Bentota River.',
+            'Upon arrival, explore Bentota and enjoy the relaxing atmosphere of this popular seaside destination, known for its beautiful beaches, river landscapes and tropical surroundings.',
+            'Continue towards Kosgoda Turtle Hatchery, an important sea turtle conservation initiative located along Sri Lanka’s southern coastline. Discover the efforts being made to protect sea turtles and support their survival through conservation and hatchery programmes.',
+            'The hatchery is associated with several of the sea turtle species found along Sri Lanka’s beaches, including Green Turtles, Hawksbill Turtles, Loggerhead Turtles, Leatherback Turtles and Olive Ridley Turtles.',
+            'Later, enjoy a scenic boat ride along the beautiful Madu River. This preserved wildlife sanctuary is known for its mangroves, peaceful waterways and rich natural surroundings. During the boat experience, you may discover local temples, cinnamon estates and other attractions along the river.',
+            'After completing the sightseeing programme, check in at your hotel in Bentota. Enjoy dinner and relax overnight.',
+          ],
+          accommodation: 'Rockside Beach Resort or similar, Bentota',
+          meals: 'Breakfast and dinner',
+          travel: 'Nuwara Eliya – Bentota – Kosgoda Turtle Hatchery – Madu River Boat Ride',
+        },
+        {
+          day: 6,
+          title: 'Bentota to Colombo City Tour',
+          image: 'https://images.pexels.com/photos/1007657/pexels-photo-1007657.jpeg',
+          paragraphs: [
+            'After breakfast at the hotel, depart from Bentota and proceed towards Colombo, the commercial and business centre of Sri Lanka.',
+            'Begin your Colombo city tour and discover the city’s fascinating combination of colonial heritage, traditional markets, religious landmarks and modern urban life. Colombo has a long history as an important seaport and became the capital of Sri Lanka in 1815 following the transfer of the Kandyan Kingdom to British rule.',
+            'Explore Fort, the former British administrative centre and military garrison, and continue towards Sea Street in Pettah, known for its traditional goldsmiths and jewellery businesses.',
+            'Discover the bustling Bazaar area and its Hindu Temple, admired for its elaborate stone carvings. Continue to Kayman’s Gate and its historic Belfry, which once marked the original entrance to the Fort.',
+            'The sightseeing programme also includes the Dutch Church of Wolfendhaal, dating back to 1749, and Kelaniya Buddhist Temple, along with Davatagaha Mosque, Colombo Museum and the Natural History Museum.',
+            'Enjoy dinner at an outside restaurant before proceeding towards the airport for your scheduled late-evening departure, as mentioned in the supplied PDF.',
+            'The accommodation breakdown lists one night at Grand Oriental Hotel in Colombo, while the day-wise programme describes an airport transfer for a late-evening departure. Confirm the actual flight timing and whether a Colombo hotel overnight stay is required.',
+          ],
+          accommodation: 'Grand Oriental Hotel or similar, Colombo — listed in the accommodation breakdown; confirm whether this night is required for your flight schedule',
+          meals: 'Breakfast and dinner at an outside restaurant',
+          travel: 'Bentota – Colombo City Tour – Colombo Airport (road transfers)',
+        },
+        {
+          day: 7,
+          title: 'Departure from Colombo',
+          image: 'https://images.pexels.com/photos/1007657/pexels-photo-1007657.jpeg',
+          paragraphs: [
+            'Enjoy your final moments in Sri Lanka before completing the checkout formalities at your hotel, if an overnight stay in Colombo is part of your confirmed travel schedule.',
+            'Proceed towards the airport for your onward flight home. Ensure that you have all your travel documents and personal belongings before departure.',
+            'Your memorable journey through Sri Lanka comes to an end, leaving you with wonderful memories of ancient temples, cultural traditions, scenic tea plantations, beautiful hill country landscapes, tropical beaches and unforgettable island experiences.',
+          ],
+          accommodation: 'No overnight stay — departure day',
+          meals: 'As per confirmed flight and hotel arrangements',
+          travel: 'Colombo Hotel – Colombo International Airport (airport transfer)',
+        },
+      ],
+    },
+  ],
+
+  included: [
+    'Accommodation for 6 nights based on twin-sharing.',
+    '1 night at Pinthaliya Resort & Spa or similar, Dambulla.',
+    '1 night at Devon Hotel or similar, Kandy.',
+    '2 nights at The Queensburry or similar, Nuwara Eliya.',
+    '1 night at Rockside Beach Resort or similar, Bentota.',
+    '1 night at Grand Oriental Hotel or similar, Colombo.',
+    'Breakfast as per the hotel accommodation arrangements.',
+    'All tours and transfers on a private basis.',
+    'Transportation by air-conditioned vehicle as per the programme.',
+    'All entrance tickets to the sightseeing attractions mentioned in the package.',
+    'Travel insurance.',
+  ],
+
+  includedNote:
+    'The package includes six nights of accommodation, twin-sharing arrangements, private tours and transfers, air-conditioned transportation, sightseeing entrance tickets and travel insurance. The PDF does not clearly specify the daily meal plan beyond the accommodation-based breakfast arrangement and the dinner mentioned on selected days. Confirm the final meal schedule with the operator.',
+
+  excluded: [
+    'Any expenses of a personal nature.',
+    'Airfares.',
+    'Visa fees.',
+  ],
+
+  travelInfo: [
+    {
+      country: 'Sri Lanka',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Money & Costs',
+          body: 'The official currency of Sri Lanka is the Sri Lankan Rupee (LKR). Cash is useful for traditional markets, smaller shops and local purchases, while credit and debit cards are accepted at many hotels, restaurants and larger establishments. ATMs are available in major towns and tourist destinations. Keep additional money aside for personal shopping, refreshments, tips and expenses not covered by your tour package.',
+        },
+        {
+          icon: 'shield',
+          title: 'Safety',
+          body: 'Sri Lanka is a popular destination for cultural, nature and beach holidays. Keep your belongings secure in crowded markets and tourist attractions, and follow local instructions during sightseeing and wildlife experiences. Dress respectfully when visiting temples and religious sites. During boat rides and visits to coastal areas, follow the guidance of authorised operators and pay attention to weather and water conditions.',
+        },
+        {
+          icon: 'stamp',
+          title: 'Entry & Exit',
+          body: 'Visa and entry requirements depend on nationality and current Sri Lankan immigration regulations. Travellers should verify the latest requirements through official immigration sources before departure. The supplied package lists visa fees as excluded. Ensure your passport meets the applicable validity requirements and carry confirmed flight tickets, hotel details and travel documents.',
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'Sri Lanka can be visited throughout the year, although the best travel period depends on the region. December to April is generally suitable for exploring the western and southern coastal regions, including Bentota and Colombo. May to September can be favourable for parts of the eastern coast. The central hill country has a cooler climate, and rainfall conditions can vary throughout the year.',
+        },
+        {
+          icon: 'heart',
+          title: 'Health',
+          body: 'Carry essential personal medication, drink sufficient water and use sunscreen during outdoor sightseeing. Comfortable walking shoes are recommended for temple visits, botanical gardens and historical attractions. The hill country can be cooler than the coastal regions, so carrying a light jacket is advisable. Travel insurance is recommended for unexpected medical expenses and travel disruptions.',
+        },
+      ],
+    },
+  ],
+
+  travelInfoNote:
+    'Travel information is provided as general guidance. Visa requirements, entry regulations, weather conditions, tourism arrangements and sightseeing availability should be reconfirmed with official Sri Lankan authorities and the tour operator before departure.',
+
+  relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
+},
+{
+  slug: "vietnam",
+  title: "Vietnam: A Journey Through Timeless Wonders",
+  titleAccent: "Timeless Wonders",
+  headingBefore: "Discover",
+  headingAccent: "Vietnam",
+  eyebrow: "SOUTHEAST ASIA · CULTURE · HERITAGE",
+  durationDays: 7,
+  nights: 6,
+  countries: 1,
+  price: 100000,
+  priceNote: "Price on request",
+  bestTime: "February to April and August to October",
+  heroImage: "https://images.pexels.com/photos/1559699/pexels-photo-1559699.jpeg",
+  heroAlt: "Traditional boats cruising through Vietnam's scenic waters",
+
+  overview: [
+    "Discover Vietnam on a journey through historic cities, dramatic limestone landscapes, ancient towns and vibrant local culture. From the heritage-filled streets of Hanoi to the emerald waters of Ha Long Bay, this itinerary brings together the country's most memorable experiences.",
+    "Continue south to Da Nang, where Marble Mountains, Hoi An's lantern-lit streets and the spectacular Golden Bridge at Ba Na Hills create an unforgettable experience. Conclude your journey in Ho Chi Minh City with a visit to the historic Cu Chi Tunnels."
+  ],
+
+  highlights: [
+    {
+      icon: "days",
+      value: "7",
+      label: "Days",
+      note: "A seven-day Vietnam journey"
+    },
+    {
+      icon: "countries",
+      value: "1",
+      label: "Country",
+      note: "Explore Vietnam"
+    },
+    {
+      icon: "cities",
+      value: "4",
+      label: "Key destinations",
+      note: "Hanoi, Da Nang, Hoi An and Ho Chi Minh City"
+    },
+    {
+      icon: "heritage",
+      value: "UNESCO",
+      label: "Heritage",
+      note: "Ha Long Bay and Hoi An Ancient Town"
+    },
+    {
+      icon: "mountain",
+      value: "Ba Na Hills",
+      label: "Mountain escape",
+      note: "Cable car and Golden Bridge"
+    },
+    {
+      icon: "yurt",
+      value: "Culture",
+      label: "Local experiences",
+      note: "Cruises, pagodas, lanterns and historic sites"
+    }
+  ],
+
+  summary: [
+    {
+      days: "Days 1–2",
+      country: "Vietnam",
+      places: "Hanoi · Ha Long Bay",
+      stay: "Hanoi"
+    },
+    {
+      days: "Days 3–5",
+      country: "Vietnam",
+      places: "Da Nang · Marble Mountains · Hoi An · Ba Na Hills",
+      stay: "Da Nang"
+    },
+    {
+      days: "Days 6–7",
+      country: "Vietnam",
+      places: "Ho Chi Minh City · Cu Chi Tunnels",
+      stay: "Ho Chi Minh City"
+    }
+  ],
+
+  routeStops: [
+    {
+      label: "Hanoi",
+      country: "Vietnam",
+      dayRange: "Days 1–2",
+      coords: [21.0285, 105.8542]
+    },
+    {
+      label: "Ha Long Bay",
+      country: "Vietnam",
+      dayRange: "Day 2",
+      coords: [20.9101, 107.1839]
+    },
+    {
+      label: "Da Nang",
+      country: "Vietnam",
+      dayRange: "Days 3–5",
+      coords: [16.0544, 108.2022]
+    },
+    {
+      label: "Marble Mountains",
+      country: "Vietnam",
+      dayRange: "Day 4",
+      coords: [16.0031, 108.2632]
+    },
+    {
+      label: "Hoi An",
+      country: "Vietnam",
+      dayRange: "Day 4",
+      coords: [15.8801, 108.338]
+    },
+    {
+      label: "Ba Na Hills",
+      country: "Vietnam",
+      dayRange: "Day 5",
+      coords: [15.9977, 107.9886]
+    },
+    {
+      label: "Ho Chi Minh City",
+      country: "Vietnam",
+      dayRange: "Days 6–7",
+      coords: [10.8231, 106.6297]
+    },
+    {
+      label: "Cu Chi Tunnels",
+      country: "Vietnam",
+      dayRange: "Day 7",
+      coords: [11.1415, 106.4637]
+    }
+  ],
+
+  routeTitle: "A Journey Across Vietnam",
+  routeDescription:
+    "Travel from the historic capital of Hanoi to the spectacular landscapes of Ha Long Bay, continue to central Vietnam's coastal and heritage destinations, and finish in Ho Chi Minh City.",
+  routeNote:
+    "Domestic flights connect Hanoi, Da Nang and Ho Chi Minh City. The itinerary includes road transfers and sightseeing as outlined in the programme.",
+
+  chapters: [
+    {
+      id: "north-vietnam",
+      country: "Northern Vietnam",
+      dayRange: "Days 1–2",
+      image: "https://images.pexels.com/photos/2403209/pexels-photo-2403209.jpeg",
+      imageAlt: "Traditional Vietnamese architecture in Hanoi",
+      intro:
+        "Begin in Hanoi, Vietnam's historic capital, exploring its important landmarks and lively old streets before heading to the limestone scenery of Ha Long Bay.",
+      days: [
+        {
+          day: 1,
+          title: "Arrival in Hanoi and Half-Day City Tour",
+          image: "https://images.pexels.com/photos/2403209/pexels-photo-2403209.jpeg",
+          paragraphs: [
+            "Arrive at Noi Bai International Airport, Hanoi, where you will meet your local guide. Transfer to your hotel for check-in and some time to rest.",
+            "Visit the famous Train Street and experience its distinctive atmosphere. Continue to Ba Dinh Square and explore the Ho Chi Minh Complex, including the Mausoleum, his house on stilts and the fish pond.",
+            "Discover the One Pillar Pagoda, a symbol of Hanoi's heritage, followed by Tran Quoc Pagoda, one of the city's oldest pagodas, located beside West Lake.",
+            "Enjoy a walk through Hanoi's Old Quarter and around Hoan Kiem Lake, also known as Sword Lake. Return to your hotel for the overnight stay."
+          ],
+          accommodation: "Overnight stay in Hanoi. Hotel name not specified in the source.",
+          meals: "Not specified in the source.",
+          travel: "Airport transfer and half-day Hanoi sightseeing by vehicle."
+        },
+        {
+          day: 2,
+          title: "Ha Long Bay Cruise Experience",
+          image: "https://images.pexels.com/photos/1443894/pexels-photo-1443894.jpeg",
+          paragraphs: [
+            "After breakfast, travel to Ha Long Bay, a UNESCO World Heritage Site known for its emerald waters and dramatic limestone formations.",
+            "On arrival at Tuan Chau Marina, check in for a scenic cruise around the bay. Sail aboard a traditional junk boat and admire the spectacular limestone cliffs rising from the water.",
+            "Explore the bay's caves and grottoes and enjoy a fresh seafood lunch on board. The source also lists kayaking as part of the included Ha Long Bay tour.",
+            "Return to Hanoi in the late afternoon and enjoy another overnight stay at your hotel."
+          ],
+          accommodation: "Overnight stay in Hanoi. Hotel name not specified in the source.",
+          meals: "Breakfast and onboard cruise lunch.",
+          travel: "Road transfer to Ha Long Bay and return to Hanoi; cruise excursion."
+        }
+      ]
+    },
+    {
+      id: "central-vietnam",
+      country: "Central Vietnam",
+      dayRange: "Days 3–5",
+      image: "https://images.pexels.com/photos/1486577/pexels-photo-1486577.jpeg",
+      imageAlt: "Golden Bridge in the mountains of Vietnam",
+      intro:
+        "Fly to Da Nang and explore the region's natural scenery, ancient architecture and cultural experiences, including Hoi An Ancient Town and the famous Golden Bridge.",
+      days: [
+        {
+          day: 3,
+          title: "Hanoi to Da Nang",
+          image: "https://images.pexels.com/photos/1486577/pexels-photo-1486577.jpeg",
+          paragraphs: [
+            "Enjoy breakfast before proceeding to the airport for your domestic flight from Hanoi to Da Nang.",
+            "On arrival, transfer to your hotel and complete the check-in formalities. Hotel check-in is generally between 14:00 and 15:00.",
+            "Spend the remainder of the day at leisure. Relax at the hotel or explore the surrounding area independently.",
+            "Overnight stay in Da Nang."
+          ],
+          accommodation: "Overnight stay in Da Nang. Hotel name not specified in the source.",
+          meals: "Breakfast.",
+          travel: "Domestic flight from Hanoi to Da Nang and airport transfer."
+        },
+        {
+          day: 4,
+          title: "Marble Mountains and Hoi An Ancient Town",
+          image: "https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg",
+          paragraphs: [
+            "After breakfast, begin the day's excursion with a visit to the Marble Mountains. Climb Thuy Son, also known as Water Mountain, using its carved stone steps and enjoy panoramic views.",
+            "Explore Huyen Khong Cave and the ancient pagodas of Tam Thai and Linh Ung. Inside the main cave, admire the Cham Buddha illuminated by a natural shaft of light.",
+            "Continue to Am Phu Cave, known for its rock formations representing hell and purgatory. A one-way elevator is included. Later, visit Non Nuoc Village to see stone sculptures created by local artisans.",
+            "Enjoy a Coconut Forest Basket Boat Tour before heading to Hoi An Ancient Town in the evening. Walk across the historic Japanese Bridge and experience the atmosphere of this UNESCO-listed town.",
+            "The package inclusions also mention a lantern boat ride on the Hoai River."
+          ],
+          accommodation: "Overnight stay in Da Nang. Hotel name not specified in the source.",
+          meals: "Breakfast.",
+          travel: "Sightseeing transfers, Marble Mountains excursion, basket boat ride and Hoi An visit."
+        },
+        {
+          day: 5,
+          title: "Ba Na Hills and the Golden Bridge",
+          image: "https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg",
+          paragraphs: [
+            "After breakfast, head to Ba Na Hills, a mountain resort offering impressive views of the surrounding coastline and mountains.",
+            "Enjoy the cable car journey to the top of the hill. Explore the attractions, including the famous Golden Bridge, Linh Ung Pagoda and Fantasy Park.",
+            "Spend time enjoying the park's attractions and activities before returning to the foothills by cable car later in the afternoon.",
+            "Return to Da Nang City in the evening and enjoy your overnight stay at the hotel."
+          ],
+          accommodation: "Overnight stay in Da Nang. Hotel name not specified in the source.",
+          meals: "Breakfast.",
+          travel: "Road transfer to Ba Na Hills and return; cable car rides."
+        }
+      ]
+    },
+    {
+      id: "southern-vietnam",
+      country: "Southern Vietnam",
+      dayRange: "Days 6–7",
+      image: "https://images.pexels.com/photos/4350057/pexels-photo-4350057.jpeg",
+      imageAlt: "Street scene in Ho Chi Minh City",
+      intro:
+        "Conclude your Vietnam journey in Ho Chi Minh City with time to explore at your own pace and a guided visit to the historic Cu Chi Tunnels.",
+      days: [
+        {
+          day: 6,
+          title: "Da Nang to Ho Chi Minh City",
+          image: "https://images.pexels.com/photos/4350057/pexels-photo-4350057.jpeg",
+          paragraphs: [
+            "After breakfast, transfer to Da Nang Airport for your domestic flight to Ho Chi Minh City, also known as Saigon.",
+            "On arrival, meet your local English-speaking guide and transfer to your hotel.",
+            "Complete the check-in formalities and spend the rest of the day at leisure. Relax at the hotel or explore nearby places and sample local dishes.",
+            "Return to your hotel for the overnight stay."
+          ],
+          accommodation: "Overnight stay in Ho Chi Minh City. Hotel name not specified in the source.",
+          meals: "Breakfast.",
+          travel: "Domestic flight from Da Nang to Ho Chi Minh City and airport transfers."
+        },
+        {
+          day: 7,
+          title: "Cu Chi Tunnels and Departure",
+          image: "https://images.pexels.com/photos/161154/cave-underground-tunnel-dark-161154.jpeg",
+          paragraphs: [
+            "Begin the final day with breakfast at the hotel. After checking out, travel to the historic Cu Chi Tunnels.",
+            "Discover the underground tunnel network used during the Vietnam War. Your guide will explain its history and significance, and visitors may also have the opportunity to crawl through sections of the tunnels.",
+            "After the visit, transfer to the airport. The source itinerary specifies an airport drop-off by 14:30 for your onward flight."
+          ],
+          accommodation: "No overnight stay; departure day.",
+          meals: "Breakfast.",
+          travel: "Cu Chi Tunnels excursion and airport transfer."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "Half-day Hanoi City Tour.",
+    "Ha Long Bay day tour with onboard cruise lunch and kayaking.",
+    "Full-day Ba Na Hills tour with cable car and tickets to the Golden Bridge, French Village and Fantasy Park rides.",
+    "Hoi An Ancient Town Tour.",
+    "Basket Boat Ride in the Coconut Forest.",
+    "Lantern boat ride on the Hoai River.",
+    "Cu Chi Tunnels Tour.",
+    "Domestic flights from Hanoi to Da Nang and Da Nang to Ho Chi Minh City.",
+    "Entrance fees and sightseeing as mentioned in the programme.",
+    "Air-conditioned transportation as per the itinerary.",
+    "Local English-speaking guides in Vietnam.",
+    "Bottles of mineral water on tour days."
+  ],
+
+  includedNote:
+    "The source does not specify hotel names, hotel categories, or a complete hotel-night breakdown. The itinerary mentions breakfast on several days, but does not provide a full meal plan. Confirm these details before publishing.",
+
+  excluded: [
+    "Tours not included in the package.",
+    "Meals not specifically mentioned in the programme.",
+    "International flights and airport taxes.",
+    "Single supplement charges.",
+    "Early check-in, late check-out and hotel or room upgrades.",
+    "Drinks, personal expenses and services not clearly mentioned in the programme.",
+    "Travel insurance.",
+    "GST and TCS as applicable.",
+    "Wax Museum, cotton animal game and carnival skill tickets at Fantasy Park."
+  ],
+
+  travelInfo: [
+    {
+      country: "Vietnam",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The local currency is the Vietnamese Dong (VND). Carry some local currency for small purchases and personal expenses."
+        },
+        {
+          icon: "shield",
+          title: "Travel Essentials",
+          body: "Carry your passport, travel documents and booking confirmations. Keep personal belongings secure while exploring busy city areas."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Visa arrangements are not detailed in the source itinerary. Check the applicable Vietnam entry requirements before travelling."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "February to April and August to October are commonly considered favourable periods for exploring multiple regions of Vietnam."
+        },
+        {
+          icon: "heart",
+          title: "Local Experiences",
+          body: "Enjoy Vietnamese cuisine, historic pagodas, traditional boat rides, lantern experiences and the country's varied landscapes."
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote:
+    "Visa requirements and seasonal travel conditions should be reconfirmed for the traveller's nationality and travel dates.",
+
+  relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
+},
+{
+  slug: "egypt",
+  title: "Egypt: A Journey Through Ancient Wonders",
+  titleAccent: "Ancient Wonders",
+  headingBefore: "Explore",
+  headingAccent: "Egypt",
+  eyebrow: "NORTH AFRICA · ANCIENT HISTORY · NILE CRUISE",
+  durationDays: 8,
+  nights: 6,
+  countries: 1,
+  price: 150000,
+  priceNote: "Price on request",
+  bestTime: "October to April",
+  heroImage: "https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg",
+  heroAlt: "The Great Pyramids of Giza in Egypt",
+
+  overview: [
+    "Step into the world of ancient Egypt on a journey through its legendary monuments, historic cities and the timeless River Nile. Begin in Cairo, where the Great Pyramids of Giza, the Sphinx, the Egyptian Museum and the bustling Khan El Khalili Bazaar reveal the country's extraordinary heritage.",
+    "Continue to Aswan and embark on a Nile River cruise, discovering remarkable temples along the river before exploring Luxor's celebrated ancient sites. Return to Cairo for a leisure day and an excursion to Alexandria, completing a journey through Egypt's history and culture."
+  ],
+
+  highlights: [
+    {
+      icon: "days",
+      value: "8",
+      label: "Days",
+      note: "An eight-day Egypt journey"
+    },
+    {
+      icon: "countries",
+      value: "1",
+      label: "Country",
+      note: "Explore Egypt"
+    },
+    {
+      icon: "cities",
+      value: "4",
+      label: "Key destinations",
+      note: "Cairo, Aswan, Luxor and Alexandria"
+    },
+    {
+      icon: "heritage",
+      value: "Pyramids",
+      label: "Ancient heritage",
+      note: "Giza Pyramids and the Sphinx"
+    },
+    {
+      icon: "mountain",
+      value: "Nile",
+      label: "River cruise",
+      note: "Three nights aboard a Nile cruise"
+    },
+    {
+      icon: "yurt",
+      value: "Temples",
+      label: "Historic sites",
+      note: "Philae, Kom Ombo, Edfu, Karnak and Luxor"
+    }
+  ],
+
+  summary: [
+    {
+      days: "Days 1–2",
+      country: "Egypt",
+      places: "Cairo · Giza Pyramids · Egyptian Museum · Khan El Khalili",
+      stay: "Cairo"
+    },
+    {
+      days: "Days 3–5",
+      country: "Egypt",
+      places: "Aswan · Abu Simbel · Kom Ombo · Edfu · Nile River",
+      stay: "Nile Cruise"
+    },
+    {
+      days: "Day 6",
+      country: "Egypt",
+      places: "Luxor · Valley of the Kings · Karnak · Luxor Temple",
+      stay: "Cairo"
+    },
+    {
+      days: "Days 7–8",
+      country: "Egypt",
+      places: "Cairo · Alexandria",
+      stay: "Cairo, subject to the confirmed departure schedule"
+    }
+  ],
+
+  routeStops: [
+    {
+      label: "Cairo",
+      country: "Egypt",
+      dayRange: "Days 1–2 and 6–8",
+      coords: [30.0444, 31.2357]
+    },
+    {
+      label: "Giza Pyramids",
+      country: "Egypt",
+      dayRange: "Day 2",
+      coords: [29.9792, 31.1342]
+    },
+    {
+      label: "Aswan",
+      country: "Egypt",
+      dayRange: "Day 3",
+      coords: [24.0889, 32.8998]
+    },
+    {
+      label: "Philae Temple",
+      country: "Egypt",
+      dayRange: "Day 3",
+      coords: [24.0258, 32.8842]
+    },
+    {
+      label: "Abu Simbel",
+      country: "Egypt",
+      dayRange: "Day 4",
+      coords: [22.3372, 31.6258]
+    },
+    {
+      label: "Kom Ombo",
+      country: "Egypt",
+      dayRange: "Day 4",
+      coords: [24.4521, 32.9284]
+    },
+    {
+      label: "Edfu",
+      country: "Egypt",
+      dayRange: "Day 5",
+      coords: [24.9780, 32.8732]
+    },
+    {
+      label: "Luxor",
+      country: "Egypt",
+      dayRange: "Day 6",
+      coords: [25.6872, 32.6396]
+    },
+    {
+      label: "Valley of the Kings",
+      country: "Egypt",
+      dayRange: "Day 6",
+      coords: [25.7402, 32.6014]
+    },
+    {
+      label: "Alexandria",
+      country: "Egypt",
+      dayRange: "Day 8",
+      coords: [31.2001, 29.9187]
+    }
+  ],
+
+  routeTitle: "A Journey Along the Nile",
+  routeDescription:
+    "Begin in Cairo, fly south to Aswan and follow the Nile by cruise through the historic temples of Upper Egypt. Continue to Luxor before returning to Cairo and visiting the Mediterranean city of Alexandria.",
+  routeNote:
+    "The programme includes domestic flights between Cairo and Aswan and between Luxor and Cairo. The Nile cruise connects the main sightseeing destinations between Aswan and Luxor.",
+
+  chapters: [
+    {
+      id: "cairo",
+      country: "Cairo",
+      dayRange: "Days 1–2",
+      image: "https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg",
+      imageAlt: "The Great Pyramids of Giza",
+      intro:
+        "Begin your Egyptian adventure in Cairo, exploring the country's iconic pyramids, ancient collections, traditional markets and cultural landmarks.",
+      days: [
+        {
+          day: 1,
+          title: "Arrival in Cairo",
+          image: "https://images.pexels.com/photos/161901/cairo-egypt-city-architecture-161901.jpeg",
+          paragraphs: [
+            "Arrive at Cairo International Airport, where a representative will welcome you and assist with immigration and customs formalities.",
+            "Transfer by private vehicle to your hotel in Cairo and complete the check-in process.",
+            "The evening is free for you to explore the city independently and experience its nightlife. The source specifies that the hotel is located in the city centre.",
+            "Overnight stay in Cairo."
+          ],
+          accommodation: "Overnight in Cairo. Hotel name not specified in the source.",
+          meals: "Not specified in the source.",
+          travel: "Airport assistance and private transfer to the hotel."
+        },
+        {
+          day: 2,
+          title: "Giza Pyramids and Cairo City Experiences",
+          image: "https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg",
+          paragraphs: [
+            "After breakfast, set out for a full-day excursion to the Great Pyramids of Giza and the Sphinx, some of the most recognisable landmarks of ancient Egypt.",
+            "Continue to a papyrus fair, perfume factory and cotton shop to discover traditional Egyptian crafts and products.",
+            "Visit the Egyptian Museum and explore its remarkable collection of ancient artefacts.",
+            "Later, experience the lively atmosphere of Khan El Khalili Bazaar, known for its traditional shops and local character.",
+            "Return to your hotel for an overnight stay in Cairo."
+          ],
+          accommodation: "Overnight in Cairo. Hotel name not specified in the source.",
+          meals: "Breakfast.",
+          travel: "Full-day sightseeing by private vehicle."
+        }
+      ]
+    },
+    {
+      id: "aswan-and-nile-cruise",
+      country: "Aswan and the Nile Cruise",
+      dayRange: "Days 3–5",
+      image: "https://images.pexels.com/photos/1653823/pexels-photo-1653823.jpeg",
+      imageAlt: "A traditional Nile River cruise in Egypt",
+      intro:
+        "Fly to Aswan and board your Nile River cruise. Discover ancient temples, monumental architecture and the landscapes along one of the world's most historic rivers.",
+      days: [
+        {
+          day: 3,
+          title: "Cairo to Aswan and Nile Cruise",
+          image: "https://images.pexels.com/photos/1653823/pexels-photo-1653823.jpeg",
+          paragraphs: [
+            "After breakfast at the hotel, transfer to Cairo Domestic Airport for your flight to Aswan.",
+            "On arrival, meet the local representative and begin sightseeing with a visit to Philae Temple, followed by the High Dam and the Unfinished Obelisk.",
+            "After completing the visits, transfer to your Nile cruise vessel and check in.",
+            "Enjoy lunch and dinner on board before settling in for your overnight cruise stay."
+          ],
+          accommodation: "Overnight aboard the Nile cruise.",
+          meals: "Breakfast, lunch and dinner.",
+          travel: "Domestic flight from Cairo to Aswan, local sightseeing and transfer to the cruise."
+        },
+        {
+          day: 4,
+          title: "Abu Simbel and Kom Ombo Temple",
+          image: "https://images.pexels.com/photos/267684/pexels-photo-267684.jpeg",
+          paragraphs: [
+            "Begin early with a breakfast box before travelling by air-conditioned vehicle to Abu Simbel.",
+            "Visit the magnificent Abu Simbel Temple, renowned for its monumental statues and remarkable ancient architecture.",
+            "In the afternoon, return to the Nile cruise and sail towards Kom Ombo.",
+            "Visit Kom Ombo Temple before continuing the cruise towards Edfu. Enjoy lunch and dinner on board and spend the night aboard the vessel."
+          ],
+          accommodation: "Overnight aboard the Nile cruise.",
+          meals: "Breakfast box, lunch and dinner.",
+          travel: "Early-morning road excursion to Abu Simbel followed by Nile cruise sailing."
+        },
+        {
+          day: 5,
+          title: "Edfu Temple and Sailing to Luxor",
+          image: "https://images.pexels.com/photos/262780/pexels-photo-262780.jpeg",
+          paragraphs: [
+            "Enjoy breakfast on board before visiting Edfu Temple, one of the important ancient temples along the Nile.",
+            "After the visit, continue sailing towards Luxor.",
+            "Lunch and dinner are served on board. Enjoy the cruise experience and an overnight stay aboard the vessel."
+          ],
+          accommodation: "Overnight aboard the Nile cruise.",
+          meals: "Breakfast, lunch and dinner.",
+          travel: "Edfu Temple excursion and Nile cruise sailing to Luxor."
+        }
+      ]
+    },
+    {
+      id: "luxor",
+      country: "Luxor",
+      dayRange: "Day 6",
+      image: "https://images.pexels.com/photos/3355732/pexels-photo-3355732.jpeg",
+      imageAlt: "Ancient columns at a temple in Luxor",
+      intro:
+        "Explore the extraordinary ancient monuments of Luxor, including the royal burial grounds and celebrated temples, before flying back to Cairo.",
+      days: [
+        {
+          day: 6,
+          title: "Luxor Sightseeing and Return to Cairo",
+          image: "https://images.pexels.com/photos/3355732/pexels-photo-3355732.jpeg",
+          paragraphs: [
+            "After breakfast on board, visit the Valley of the Kings, the Temple of Queen Hatshepsut and the Colossi of Memnon.",
+            "Continue to Karnak Temple and Luxor Temple, two of the region's most celebrated historic landmarks.",
+            "After sightseeing, transfer to Luxor Airport for your domestic flight to Cairo.",
+            "On arrival in Cairo, transfer to your hotel for check-in and an overnight stay."
+          ],
+          accommodation: "Overnight in Cairo. Hotel name not specified in the source.",
+          meals: "Breakfast.",
+          travel: "Luxor sightseeing, airport transfer and domestic flight from Luxor to Cairo."
+        }
+      ]
+    },
+    {
+      id: "cairo-and-alexandria",
+      country: "Cairo and Alexandria",
+      dayRange: "Days 7–8",
+      image: "https://images.pexels.com/photos/1796730/pexels-photo-1796730.jpeg",
+      imageAlt: "Historic architecture in Alexandria, Egypt",
+      intro:
+        "Enjoy free time in Cairo before taking a day trip to Alexandria, a historic Mediterranean city associated with Alexander the Great and its ancient heritage.",
+      days: [
+        {
+          day: 7,
+          title: "Cairo at Leisure",
+          image: "https://images.pexels.com/photos/1796730/pexels-photo-1796730.jpeg",
+          paragraphs: [
+            "Enjoy a relaxed day in Cairo, with time available for independent exploration.",
+            "Discover the city at your own pace, revisit favourite places or enjoy its local atmosphere.",
+            "The source describes this as a free day for self-exploration and does not list any scheduled sightseeing."
+          ],
+          accommodation: "Overnight accommodation is not clearly specified for this day in the source.",
+          meals: "Not specified in the source.",
+          travel: "No scheduled transfers or sightseeing specified."
+        },
+        {
+          day: 8,
+          title: "Alexandria Excursion and Departure",
+          image: "https://images.pexels.com/photos/1796730/pexels-photo-1796730.jpeg",
+          paragraphs: [
+            "After breakfast, travel to Alexandria, a historic city located on the Nile Delta and associated with the legacy of Alexander the Great.",
+            "Visit the Catacombs of Kom El Shoqafa, an underground burial complex dating to the Ptolemaic period.",
+            "Continue to Pompey's Pillar, a monumental granite column surrounded by archaeological remains.",
+            "Explore Fort Qaitbay, built on the site associated with the ancient Lighthouse of Alexandria, followed by the Mosque of Abu al-Abbas al-Mursi.",
+            "Visit Bibliotheca Alexandrina, the modern library built near the location of the ancient Library of Alexandria.",
+            "At the end of the excursion, return to Cairo International Airport for your onward flight to India."
+          ],
+          accommodation: "No overnight stay specified; the source itinerary proceeds to the airport after the Alexandria excursion.",
+          meals: "Breakfast.",
+          travel: "Day trip to Alexandria and transfer to Cairo International Airport."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "All sightseeing tours by private vehicle as per the itinerary.",
+    "Basic entrance fees and qualified English-speaking guide as per the itinerary.",
+    "Transfers in Cairo, Luxor and Aswan, including airport, hotel and cruise transfers.",
+    "Sightseeing entrances as specified in the programme.",
+    "Medical insurance.",
+    "Domestic flight from Cairo to Aswan.",
+    "Domestic flight from Luxor to Cairo.",
+    "3-star hotels with breakfast.",
+    "Nile River Cruise."
+  ],
+
+  includedNote:
+    "The source states that monuments and museums are viewed from outside unless specifically mentioned in the inclusions. The sightseeing list and cost-inclusion wording should be checked together before confirming which sites include interior entry. The source also describes the itinerary as two nights in Cairo, three nights on the Nile cruise and one night in Cairo, but the day-wise schedule appears to leave the Day 7 overnight arrangement unclear.",
+
+  excluded: [
+    "International airfare.",
+    "5% GST on the total tour cost.",
+    "5% TCS. The source notes that TCS may be 10% if PAN and Aadhaar are not linked.",
+    "Visa charges.",
+    "Meals not mentioned in the itinerary.",
+    "Tourist city tax, payable directly by passengers at each hotel.",
+    "Personal expenses, including laundry, tips, telephone calls, beverages and drinks.",
+    "Mineral water during meals.",
+    "Services not specifically mentioned in the inclusions.",
+    "Any surcharge applicable during the travel dates.",
+    "Entrance inside the Pyramids."
+  ],
+
+  travelInfo: [
+    {
+      country: "Egypt",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The local currency is the Egyptian Pound (EGP). Keep some local currency available for personal purchases and small expenses."
+        },
+        {
+          icon: "shield",
+          title: "Travel Essentials",
+          body: "Carry your passport, travel documents and booking confirmations. Comfortable walking shoes and sun protection are useful for temple and archaeological visits."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Visa charges are excluded from the package. Check the applicable Egyptian entry requirements before travelling."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "October to April is generally a comfortable period for exploring Egypt's historic sites and travelling through the Nile region."
+        },
+        {
+          icon: "heart",
+          title: "Local Experiences",
+          body: "Discover ancient temples, traditional bazaars, Egyptian cuisine and the landscapes of the Nile through a memorable river cruise."
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote:
+    "The itinerary is based on the January 2025 programme. Flight timings, entry arrangements, taxes and travel requirements should be reconfirmed for new travel dates.",
+
+  relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
 }
 ];
 
