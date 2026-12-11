@@ -759,6 +759,9 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
       'The route includes an Almaty–Dushanbe flight, a Tashkent–Samarkand train journey and three land-border crossings at Kegen, Oybek and Shavat. Map data © OpenStreetMap contributors.',
     relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
   },
+
+
+
  {
   slug: 'classic-japan-tokyo-to-hiroshima',
   title: 'Classic Japan: Tokyo to Hiroshima',
@@ -1820,7 +1823,6 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
     relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
 
 },
-
 {
   slug: 'bali',
   title: 'Bali: Dream, Discover & Explore',
@@ -2161,8 +2163,6 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
 
    relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
 },
-
-
 {
   slug: 'turkey',
   title: 'Turkey: Where History Meets Paradise',
@@ -2826,6 +2826,9 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
 
   relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
 },
+
+
+
 {
   slug: "vietnam",
   title: "Vietnam: A Journey Through Timeless Wonders",
@@ -3548,6 +3551,480 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
     "The itinerary is based on the January 2025 programme. Flight timings, entry arrangements, taxes and travel requirements should be reconfirmed for new travel dates.",
 
   relatedPackageIds: ['five-stans', 'ultimate-five-stans', 'silk-road-adventure'],
+},
+{
+  slug: "new-zealand",
+  title: "New Zealand: The Land of Natural Wonders",
+  titleAccent: "Natural Wonders",
+  headingBefore: "Discover",
+  headingAccent: "New Zealand",
+  eyebrow: "OCEANIA · NATURE · ADVENTURE · CULTURE",
+  durationDays: 11,
+  nights: 10,
+  countries: 1,
+  price: 700000,
+  priceNote: "Price on request",
+  bestTime: "November to April",
+  heroImage: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+  heroAlt: "New Zealand's spectacular mountain and lake landscapes",
+
+  overview: [
+    "Adventure awaits in the land of the long white cloud. New Zealand is a nation of breathtaking landscapes, towering mountains, geothermal valleys and charming towns that offer something unique and exciting.",
+    "This 11-day journey explores both the North and South Islands, beginning in Auckland. Discover the iconic Hobbiton Movie Set, experience the natural geothermal wonders of Rotorua and immerse yourself in the warmth of Maori culture and hospitality.",
+    "Continue to the spectacular South Island, where Franz Josef Glacier, scenic rail journeys and extraordinary alpine landscapes await. Marvel at the beauty of Mount Cook, New Zealand's highest peak, and the turquoise waters of its glacial lakes.",
+    "As the Maori would say, 'Nau Mai Haere Mai Ki Aotearoa' — Welcome to New Zealand."
+  ],
+
+  highlights: [
+    {
+      icon: "days",
+      value: "11",
+      label: "Days",
+      note: "An 11-day New Zealand journey"
+    },
+    {
+      icon: "countries",
+      value: "1",
+      label: "Country",
+      note: "Explore New Zealand"
+    },
+    {
+      icon: "cities",
+      value: "7+",
+      label: "Destinations",
+      note: "Auckland, Rotorua, Christchurch, Franz Josef, Queenstown and more"
+    },
+    {
+      icon: "heritage",
+      value: "Maori",
+      label: "Culture",
+      note: "Experience traditional Maori hospitality"
+    },
+    {
+      icon: "mountain",
+      value: "Mt. Cook",
+      label: "Alpine beauty",
+      note: "Discover New Zealand's highest mountain"
+    },
+    {
+      icon: "yurt",
+      value: "Hobbiton",
+      label: "Movie magic",
+      note: "Explore the famous Lord of the Rings movie set"
+    }
+  ],
+
+  summary: [
+    {
+      days: "Days 1–2",
+      country: "New Zealand",
+      places: "Auckland · Hobbiton Movie Set · Rotorua",
+      stay: "Auckland / Rotorua"
+    },
+    {
+      days: "Day 3",
+      country: "New Zealand",
+      places: "Wai-O-Tapu · Waimangu Volcanic Rift Valley · Te Pa Tu",
+      stay: "Rotorua"
+    },
+    {
+      days: "Days 4–5",
+      country: "New Zealand",
+      places: "Christchurch · TranzAlpine Railway · Arthur's Pass · Franz Josef",
+      stay: "Christchurch / Franz Josef"
+    },
+    {
+      days: "Day 6",
+      country: "New Zealand",
+      places: "Franz Josef Glacier",
+      stay: "Franz Josef"
+    },
+    {
+      days: "Days 7–8",
+      country: "New Zealand",
+      places: "Haast · Wanaka · Queenstown",
+      stay: "Queenstown"
+    },
+    {
+      days: "Days 9–10",
+      country: "New Zealand",
+      places: "Mount Cook · Lake Pukaki · Lake Tekapo · Christchurch",
+      stay: "Mount Cook / Christchurch"
+    },
+    {
+      days: "Day 11",
+      country: "New Zealand",
+      places: "Christchurch · Departure",
+      stay: "Departure"
+    }
+  ],
+
+  routeStops: [
+    {
+      label: "Auckland",
+      country: "New Zealand",
+      dayRange: "Day 1",
+      coords: [-36.8509, 174.7645]
+    },
+    {
+      label: "Hobbiton Movie Set",
+      country: "New Zealand",
+      dayRange: "Day 2",
+      coords: [-37.8721, 175.6835]
+    },
+    {
+      label: "Rotorua",
+      country: "New Zealand",
+      dayRange: "Days 2–4",
+      coords: [-38.1368, 176.2497]
+    },
+    {
+      label: "Wai-O-Tapu",
+      country: "New Zealand",
+      dayRange: "Day 3",
+      coords: [-38.3552, 176.3667]
+    },
+    {
+      label: "Christchurch",
+      country: "New Zealand",
+      dayRange: "Days 4–5 and 10–11",
+      coords: [-43.5321, 172.6362]
+    },
+    {
+      label: "Arthur's Pass",
+      country: "New Zealand",
+      dayRange: "Day 5",
+      coords: [-42.9395, 171.5652]
+    },
+    {
+      label: "Franz Josef Glacier",
+      country: "New Zealand",
+      dayRange: "Days 5–6",
+      coords: [-43.4654, 170.1819]
+    },
+    {
+      label: "Wanaka",
+      country: "New Zealand",
+      dayRange: "Day 7",
+      coords: [-44.6946, 169.1362]
+    },
+    {
+      label: "Queenstown",
+      country: "New Zealand",
+      dayRange: "Days 7–8",
+      coords: [-45.0312, 168.6626]
+    },
+    {
+      label: "Mount Cook",
+      country: "New Zealand",
+      dayRange: "Day 9",
+      coords: [-43.7345, 170.0965]
+    },
+    {
+      label: "Lake Pukaki",
+      country: "New Zealand",
+      dayRange: "Day 9",
+      coords: [-44.1628, 170.1583]
+    },
+    {
+      label: "Lake Tekapo",
+      country: "New Zealand",
+      dayRange: "Day 10",
+      coords: [-44.0047, 170.477]
+    }
+  ],
+
+  routeTitle: "A Journey Through New Zealand",
+  routeDescription:
+    "Explore the highlights of both islands, beginning in Auckland and travelling through Rotorua's geothermal landscapes before discovering the glaciers, alpine scenery and turquoise lakes of the South Island.",
+  routeNote:
+    "The first three days follow the uploaded programme. The remaining South Island route is a suggested continuation designed around the destinations mentioned in the PDF. Transport and flight arrangements should be confirmed before booking.",
+
+  chapters: [
+    {
+      id: "north-island",
+      country: "North Island",
+      dayRange: "Days 1–3",
+      image: "https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg",
+      imageAlt: "Beautiful New Zealand landscape",
+      intro:
+        "Begin your adventure in Auckland before travelling through the scenic countryside to Hobbiton and Rotorua. Discover the country's famous movie landscapes, colourful geothermal attractions and Maori culture.",
+      days: [
+        {
+          day: 1,
+          title: "Arrival in Auckland",
+          image: "https://images.pexels.com/photos/3889855/pexels-photo-3889855.jpeg",
+          paragraphs: [
+            "Arrive in Auckland, New Zealand, and complete the immigration formalities at the airport.",
+            "Board your transfer to the hotel after completing the arrival procedures.",
+            "After completing the check-in formalities, take some time to rest following your long flight. Use this opportunity to adjust to the different time zone.",
+            "Enjoy the remainder of the day at leisure."
+          ],
+          accommodation: "Overnight stay in Auckland. Hotel name not specified in the source.",
+          meals: "Not specified in the source.",
+          travel: "Airport arrival and hotel transfer."
+        },
+        {
+          day: 2,
+          title: "Transfer to Rotorua via Hobbiton Movie Set",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Wake up and enjoy breakfast at the hotel before getting ready for the day's journey.",
+            "Board your transfer and enjoy a scenic drive through the beautiful landscapes of New Zealand until you reach the Hobbiton Movie Set in Waikato.",
+            "Spend approximately 30–45 minutes at the official Hobbiton Gift Shop, where you can browse souvenirs or enjoy a drink or bite at the famous Shire's Rest Café.",
+            "Begin a two-hour guided tour of the 1,250-acre sheep farm, surrounded by the magnificent views of the Kaimai Ranges.",
+            "During the tour, explore iconic locations including the Hobbit Holes, the Old Mill and the Double-Arched Bridge.",
+            "Enjoy a complimentary drink at the Green Dragon Inn before continuing your journey to Rotorua."
+          ],
+          accommodation: "Overnight stay in Rotorua. Hotel name not specified in the source.",
+          meals: "Breakfast. Complimentary drink at the Green Dragon Inn.",
+          travel: "Road transfer to Rotorua via Hobbiton Movie Set."
+        },
+        {
+          day: 3,
+          title: "Wai-O-Tapu Thermal Wonderland and Te Pa Tu Cultural Evening",
+          image: "https://images.pexels.com/photos/221471/pexels-photo-221471.jpeg",
+          paragraphs: [
+            "After breakfast at your hotel, get ready for another exciting day exploring the natural wonders of New Zealand.",
+            "Board your transfer and enjoy a scenic drive through forests and farmlands.",
+            "Arrive at Wai-O-Tapu Thermal Wonderland, home to some of New Zealand's largest boiling mud pools and spectacular geothermal formations.",
+            "Enjoy an approximately one-hour guided tour through the colourful hot springs and remarkable thermal landscape.",
+            "If the timing permits, witness the spectacular eruption of the Lady Knox Geyser.",
+            "Continue to Waimangu Volcanic Rift Valley to discover the story of the 1886 Mount Tarawera eruption, which created this extraordinary geothermal landscape.",
+            "In the evening, experience Te Pa Tu, a Maori cultural experience offering an introduction to indigenous traditions, performances, storytelling and hospitality."
+          ],
+          accommodation: "Overnight stay in Rotorua. Hotel name not specified in the source.",
+          meals: "Breakfast. Other meals not specified in the source.",
+          travel: "Guided geothermal sightseeing and evening cultural experience."
+        }
+      ]
+    },
+    {
+      id: "south-island-west-coast",
+      country: "South Island – West Coast",
+      dayRange: "Days 4–6",
+      image: "https://images.pexels.com/photos/2444429/pexels-photo-2444429.jpeg",
+      imageAlt: "New Zealand's spectacular Southern Alps",
+      intro:
+        "Continue to the South Island and discover dramatic mountain scenery, spectacular rail journeys and the magnificent Franz Josef Glacier. This region showcases some of New Zealand's most impressive natural landscapes.",
+      days: [
+        {
+          day: 4,
+          title: "Rotorua to Christchurch",
+          image: "https://images.pexels.com/photos/2104882/pexels-photo-2104882.jpeg",
+          paragraphs: [
+            "Enjoy breakfast at your hotel before completing the check-out formalities.",
+            "Transfer to the airport for your journey to the South Island.",
+            "Fly to Christchurch, the largest city in the South Island, known for its gardens, heritage architecture and relaxed atmosphere.",
+            "On arrival, transfer to your hotel and check in.",
+            "Spend the remainder of the day at leisure, enjoying the city's atmosphere and surroundings."
+          ],
+          accommodation: "Overnight stay in Christchurch. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Transfer to the airport, domestic flight and hotel transfer. Flight routing to be confirmed."
+        },
+        {
+          day: 5,
+          title: "Scenic TranzAlpine Train and Journey to Franz Josef",
+          image: "https://images.pexels.com/photos/163753/railway-train-railroad-transportation-163753.jpeg",
+          paragraphs: [
+            "After breakfast, make your way to the railway station for a memorable scenic rail journey through the Southern Alps.",
+            "Board the famous TranzAlpine train and travel through some of New Zealand's most spectacular landscapes, including wide open plains, dramatic gorges, rivers and mountain scenery.",
+            "Arrive in Greymouth and continue by road along the beautiful West Coast.",
+            "Travel through forests, coastal landscapes and small settlements before reaching Franz Josef, a village renowned for its nearby glacier.",
+            "Check in at your hotel and enjoy the evening at leisure."
+          ],
+          accommodation: "Overnight stay in Franz Josef. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "TranzAlpine scenic train journey followed by road transfer to Franz Josef."
+        },
+        {
+          day: 6,
+          title: "Explore Franz Josef Glacier",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Enjoy breakfast before setting out to explore the spectacular Franz Josef region.",
+            "Discover the dramatic alpine environment surrounding Franz Josef Glacier, one of the most famous natural attractions on New Zealand's West Coast.",
+            "Enjoy the remarkable views of the surrounding mountains, glacier valleys and native rainforest.",
+            "Spend time exploring the designated walking tracks and viewpoints, depending on weather and local conditions.",
+            "Return to your accommodation and enjoy a relaxing evening."
+          ],
+          accommodation: "Overnight stay in Franz Josef. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Local sightseeing and transfers around Franz Josef."
+        }
+      ]
+    },
+    {
+      id: "south-island-lakes-and-alps",
+      country: "South Island – Lakes and Mountains",
+      dayRange: "Days 7–10",
+      image: "https://images.pexels.com/photos/2440024/pexels-photo-2440024.jpeg",
+      imageAlt: "Turquoise alpine lake surrounded by mountains in New Zealand",
+      intro:
+        "Travel through the scenic landscapes of the South Island, passing beautiful lakes and mountain valleys. Discover Queenstown, admire the spectacular views around Mount Cook and experience the turquoise waters that make this region so memorable.",
+      days: [
+        {
+          day: 7,
+          title: "Franz Josef to Queenstown via Wanaka",
+          image: "https://images.pexels.com/photos/2104882/pexels-photo-2104882.jpeg",
+          paragraphs: [
+            "After breakfast, check out from your hotel and begin your scenic journey towards Queenstown.",
+            "Travel through the spectacular West Coast landscapes, crossing the Haast Pass and enjoying views of mountains, forests and rivers along the way.",
+            "Continue towards Wanaka, a charming lakeside town surrounded by mountain scenery.",
+            "Enjoy time to appreciate the beautiful lake views and explore the town before continuing towards Queenstown.",
+            "Arrive in Queenstown, check in at your hotel and enjoy the evening at leisure."
+          ],
+          accommodation: "Overnight stay in Queenstown. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Scenic road journey from Franz Josef to Queenstown via Wanaka."
+        },
+        {
+          day: 8,
+          title: "Discover Queenstown",
+          image: "https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg",
+          paragraphs: [
+            "Enjoy breakfast at your hotel before exploring Queenstown, one of New Zealand's most scenic resort towns.",
+            "Discover the beautiful waterfront and enjoy views of Lake Wakatipu, surrounded by the Remarkables mountain range.",
+            "Spend time exploring the town centre, local shops and scenic viewpoints.",
+            "You may choose to enjoy optional activities such as a gondola ride, lake cruise or adventure experiences, subject to availability and additional cost.",
+            "Return to your hotel for a relaxing evening."
+          ],
+          accommodation: "Overnight stay in Queenstown. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Local sightseeing in Queenstown."
+        },
+        {
+          day: 9,
+          title: "Queenstown to Mount Cook via Lake Pukaki",
+          image: "https://images.pexels.com/photos/2440024/pexels-photo-2440024.jpeg",
+          paragraphs: [
+            "After breakfast, check out and begin your journey towards Mount Cook National Park.",
+            "Travel through the beautiful landscapes of the South Island, enjoying the dramatic scenery of mountain ranges and open countryside.",
+            "Stop near Lake Pukaki, famous for its striking turquoise-blue waters and magnificent views of Aoraki / Mount Cook.",
+            "Continue towards Mount Cook Village, situated in the heart of the Southern Alps.",
+            "Enjoy the remarkable alpine surroundings and spend the evening at your accommodation."
+          ],
+          accommodation: "Overnight stay near Mount Cook. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Scenic road transfer from Queenstown to Mount Cook via Lake Pukaki."
+        },
+        {
+          day: 10,
+          title: "Mount Cook to Christchurch via Lake Tekapo",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Wake up to the spectacular mountain scenery of Mount Cook and enjoy breakfast.",
+            "Spend some time appreciating the beauty of Aoraki / Mount Cook, the highest peak in New Zealand.",
+            "Continue your journey towards Lake Tekapo, known for its vivid turquoise waters and beautiful mountain backdrop.",
+            "Enjoy a stop at the famous Church of the Good Shepherd and take in the surrounding alpine scenery.",
+            "Continue to Christchurch, where you will check in at your hotel and enjoy your final evening in New Zealand."
+          ],
+          accommodation: "Overnight stay in Christchurch. Hotel name not specified in the source.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Road transfer from Mount Cook to Christchurch via Lake Tekapo."
+        }
+      ]
+    },
+    {
+      id: "departure",
+      country: "New Zealand",
+      dayRange: "Day 11",
+      image: "https://images.pexels.com/photos/3889855/pexels-photo-3889855.jpeg",
+      imageAlt: "New Zealand city and waterfront scenery",
+      intro:
+        "Conclude your memorable New Zealand journey with beautiful memories of its landscapes, culture, glaciers, mountains and turquoise lakes.",
+      days: [
+        {
+          day: 11,
+          title: "Departure from Christchurch",
+          image: "https://images.pexels.com/photos/3889855/pexels-photo-3889855.jpeg",
+          paragraphs: [
+            "Enjoy breakfast at your hotel and complete the check-out formalities.",
+            "Depending on your flight schedule, spend some free time exploring the surroundings or relaxing at the hotel.",
+            "Board your transfer to Christchurch International Airport for your onward journey.",
+            "Depart New Zealand with wonderful memories of your 11-day adventure."
+          ],
+          accommodation: "No overnight stay. Departure day.",
+          meals: "Breakfast, subject to hotel arrangements.",
+          travel: "Hotel check-out and airport transfer."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "Airport arrival and hotel transfer in Auckland.",
+    "Accommodation during the tour.",
+    "Breakfast as per the hotel arrangements.",
+    "Transfer from Auckland towards Rotorua via Hobbiton.",
+    "Hobbiton Movie Set guided tour.",
+    "Complimentary drink at the Green Dragon Inn.",
+    "Wai-O-Tapu Thermal Wonderland visit.",
+    "Waimangu Volcanic Rift Valley visit.",
+    "Te Pa Tu Maori cultural evening.",
+    "Transfers and sightseeing as per the confirmed itinerary.",
+    "Scenic TranzAlpine train journey.",
+    "Franz Josef Glacier region visit.",
+    "Sightseeing around Queenstown, Wanaka, Mount Cook and Lake Tekapo as per the final programme.",
+    "Airport transfers for departure."
+  ],
+
+  includedNote:
+    "The uploaded PDF explicitly describes the Auckland arrival transfer, Hobbiton guided experience, Green Dragon Inn complimentary drink, Wai-O-Tapu guided tour, Waimangu visit and Te Pa Tu cultural evening. The remaining South Island arrangements are suggested additions to complete the 11-day journey. Accommodation categories, hotel names, flight arrangements, meals and attraction tickets must be confirmed with the supplier.",
+
+  excluded: [
+    "International airfare.",
+    "Domestic airfare unless specifically included in the confirmed package.",
+    "Visa charges and applicable travel documentation fees.",
+    "Travel insurance.",
+    "Meals and beverages not specifically mentioned.",
+    "Optional activities and adventure experiences.",
+    "Personal expenses, laundry, telephone calls and shopping.",
+    "Tips and gratuities.",
+    "Early check-in and late check-out charges.",
+    "Hotel room upgrades and additional accommodation.",
+    "Additional sightseeing not mentioned in the confirmed itinerary.",
+    "Any additional charges arising from changes in travel arrangements or weather conditions."
+  ],
+
+  travelInfo: [
+    {
+      country: "New Zealand",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The local currency is the New Zealand Dollar (NZD). Carry a suitable payment method and some local currency for personal expenses."
+        },
+        {
+          icon: "shield",
+          title: "Travel Essentials",
+          body: "Carry your passport, travel documents and booking confirmations. Pack comfortable walking shoes, layered clothing and weather-appropriate outerwear for changing conditions."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Check New Zealand's current visa or travel authorisation requirements based on your nationality before departure."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "November to April is generally a pleasant period for exploring New Zealand, with warmer weather suitable for outdoor sightseeing."
+        },
+        {
+          icon: "heart",
+          title: "Local Experiences",
+          body: "Experience Maori traditions, explore the famous Hobbiton movie landscape, discover geothermal wonders and enjoy the glaciers, alpine lakes and mountain scenery of the South Island."
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote:
+    "New Zealand's weather can change quickly, especially around glacier and alpine regions. Outdoor activities, scenic train services and glacier access are subject to local operating conditions.",
+
+  relatedPackageIds: ['classic-japan-tokyo-to-hiroshima', 'ultimate-five-stans', 'silk-road-adventure'],
 }
 ];
 

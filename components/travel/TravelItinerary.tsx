@@ -283,6 +283,9 @@ export const TravelItinerary: React.FC<{ itinerary: Itinerary }> = ({ itinerary 
                 : itinerary.chapters.map((item, index) => {
                     const isActive = index === active;
                     const isPassed = index < active;
+                    const rangeValue = item.dayRange.replace(/^Days?\s*/i, '').trim();
+                    const isSingleDay = !/[-–—]|\bto\b|,|\band\b/i.test(rangeValue);
+                    const rangeLabel = `${isSingleDay ? 'Day' : 'Days'} ${rangeValue}`;
 
                     return (
                       <button
@@ -346,7 +349,7 @@ export const TravelItinerary: React.FC<{ itinerary: Itinerary }> = ({ itinerary 
                               : 'font-normal text-stone-600 group-hover:text-stone-900'
                           }`}
                         >
-                          Days {item.dayRange.replace(/^Days\s*/i, '')}
+                          {rangeLabel}
                         </span>
 
                         <span

@@ -3,12 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ChevronDown } from 'lucide-react';
-import {
-  DESTINATIONS_DATA,
-  DESTINATIONS_FAQS,
-  type DestinationCategory,
-  type DestinationPlace,
-} from '../../lib/destinationsPageData';
+import { DESTINATIONS_FAQS } from '../../lib/destinationsPageData';
+import { TRAVEL_ITINERARIES } from '../../lib/travel';
 import { Faq } from './Faq';
 
 const Kicker: React.FC<{ children: React.ReactNode; center?: boolean }> = ({
@@ -75,47 +71,81 @@ const Select: React.FC<{
   </div>
 );
 
-interface DestinationItemWithCategory extends DestinationPlace {
-  categoryId: string;
-  categoryName: string;
+interface DestinationItem {
+  id: string;
+  name: string;
+  location: string;
+  description: string;
+  days: number;
+  priceFrom: number;
+  image: string;
+  regionId: string;
+  regionName: string;
+  href: string;
 }
+
+const toRegionId = (value: string) =>
+  value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
 
 export const DestinationsExplorePage: React.FC = () => {
   const [draft, setDraft] = useState<Filters>(EMPTY_FILTERS);
   const [applied, setApplied] = useState<Filters>(EMPTY_FILTERS);
   const [visibleCount, setVisibleCount] = useState<number>(9);
 
-  // Flatten all destinations with their category info
-  const allDestinations = useMemo(() => {
-    const list: DestinationItemWithCategory[] = [];
-    DESTINATIONS_DATA.forEach((cat) => {
-      cat.destinations.forEach((dest) => {
-        list.push({
-          ...dest,
-          categoryId: cat.id,
-          categoryName: cat.name,
-        });
-      });
+  // Map travel itineraries into destination cards
+  const allDestinations = useMemo<DestinationItem[]>(() => {
+    return TRAVEL_ITINERARIES.map((item) => {
+      const regionName = item.eyebrow.split('·')[0].trim() || 'Other';
+
+      return {
+        id: item.slug,
+        name: item.title,
+        location:
+          item.countries === 1
+            ? item.chapters[0]?.country ?? regionName
+            : `${item.countries} countries`,
+        description: item.overview[0] ?? item.eyebrow,
+        days: item.durationDays,
+        priceFrom: item.price,
+        image: item.heroImage,
+        regionId: toRegionId(regionName),
+        regionName,
+        href: `/luxury-travel/${item.slug}`,
+      };
     });
-    return list;
   }, []);
+
+  const categoryOptions = useMemo(() => {
+    const regions = new Map<string, string>();
+    allDestinations.forEach((item) => {
+      if (!regions.has(item.regionId)) regions.set(item.regionId, item.regionName);
+    });
+
+    return [
+      { value: 'all', label: 'All Destinations & Collections' },
+      ...Array.from(regions, ([value, label]) => ({ value, label })),
+    ];
+  }, [allDestinations]);
 
   // Filter logic
   const filtered = useMemo(() => {
     return allDestinations.filter((item) => {
-      if (applied.category !== 'all' && item.categoryId !== applied.category) {
+      if (applied.category !== 'all' && item.regionId !== applied.category) {
         return false;
       }
-      if (applied.duration !== 'any' && item.days !== undefined) {
-        if (applied.duration === 'short' && item.days > 6) return false;
-        if (applied.duration === 'medium' && (item.days < 7 || item.days > 10)) return false;
-        if (applied.duration === 'long' && item.days < 11) return false;
-      }
-      if (applied.budget !== 'any' && item.priceFrom !== undefined) {
-        if (applied.budget === 'under-350k' && item.priceFrom >= 350000) return false;
-        if (applied.budget === '350k-500k' && (item.priceFrom < 350000 || item.priceFrom > 500000)) return false;
-        if (applied.budget === 'over-500k' && item.priceFrom <= 500000) return false;
-      }
+      if (applied.duration === 'short' && item.days > 6) return false;
+      if (applied.duration === 'medium' && (item.days < 7 || item.days > 10)) return false;
+      if (applied.duration === 'long' && item.days < 11) return false;
+      if (applied.budget === 'under-350k' && item.priceFrom >= 350000) return false;
+      if (
+        applied.budget === '350k-500k' &&
+        (item.priceFrom < 350000 || item.priceFrom > 500000)
+      )
+        return false;
+      if (applied.budget === 'over-500k' && item.priceFrom <= 500000) return false;
       return true;
     });
   }, [allDestinations, applied]);
@@ -129,11 +159,6 @@ export const DestinationsExplorePage: React.FC = () => {
     setApplied(EMPTY_FILTERS);
     setVisibleCount(9);
   };
-
-  const categoryOptions = [
-    { value: 'all', label: 'All Destinations & Collections' },
-    ...DESTINATIONS_DATA.map((c) => ({ value: c.id, label: c.name })),
-  ];
 
   return (
     <div className="bg-[#f0f0f0]">
@@ -281,15 +306,22 @@ export const DestinationsExplorePage: React.FC = () => {
           {applied.category !== 'all' && (
             <div className="mt-8 rounded-none border border-[#fba500]/20 bg-[#f0f0f0] p-5">
               {(() => {
-                const activeCat = DESTINATIONS_DATA.find((c) => c.id === applied.category);
-                if (!activeCat) return null;
+                const activeRegion = allDestinations.find(
+                  (item) => item.regionId === applied.category
+                );
+                if (!activeRegion) return null;
                 return (
                   <div>
                     <span className="font-sans text-[10px] font-semibold uppercase tracking-widest text-[#e69500]">
-                      Featured Collection
+                      Featured Region
                     </span>
-                    <h2 className="mt-1 font-serif text-2xl text-[#081726]">{activeCat.name}</h2>
-                    <p className="mt-1 text-sm font-light text-stone-600">{activeCat.tagline}</p>
+                    <h2 className="mt-1 font-serif text-2xl text-[#081726]">
+                      {activeRegion.regionName}
+                    </h2>
+                    <p className="mt-1 text-sm font-light text-stone-600">
+                      {filtered.length} {filtered.length === 1 ? 'journey' : 'journeys'} in this
+                      region
+                    </p>
                   </div>
                 );
               })()}
@@ -302,9 +334,9 @@ export const DestinationsExplorePage: React.FC = () => {
               <div className="mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8">
                 {filtered.slice(0, visibleCount).map((dest) => (
                   <Link
-                    key={`${dest.categoryId}-${dest.id}`}
-                    href="/enquiry"
-                    aria-label={`Enquire about ${dest.name}`}
+                    key={dest.id}
+                    href={dest.href}
+                    aria-label={`View ${dest.name}`}
                     className="group relative block h-[480px] overflow-hidden rounded-none bg-stone-900 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#fba500]"
                   >
                     {dest.image && (
@@ -342,7 +374,7 @@ export const DestinationsExplorePage: React.FC = () => {
                         {dest.description}
                       </p>
                       <span className="inline-flex items-center gap-2 font-sans text-[11px] font-semibold uppercase tracking-widest text-[#ffd166]">
-                        Plan journey
+                        View journey
                         <ArrowRight
                           className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
                           aria-hidden="true"
