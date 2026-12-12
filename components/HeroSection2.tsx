@@ -177,14 +177,14 @@ export const HeroSection2: React.FC<HeroSectionProps> = ({
                   className="hero2-image h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#04101b]/60 via-transparent to-transparent" />
-                {/* <div className="absolute inset-x-0 bottom-[26%] px-6 text-center sm:bottom-[20%] sm:px-10">
+                <div className="absolute inset-x-0 bottom-[26%] px-6 text-center sm:bottom-[20%] sm:px-10">
                   <p className="hidden text-[8px] uppercase tracking-[0.3em] text-white/65 sm:block">
                     The world, made personal
                   </p>
                   <p className="font-serif text-base leading-snug text-white/95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] sm:mt-1.5 sm:text-xl lg:text-2xl">
                     Begin somewhere extraordinary.
                   </p>
-                </div> */}
+                </div>
               </div>
 
               <div className="hero2-float absolute -left-3 top-[10%] flex items-center gap-2.5 rounded-full border border-white/60 bg-[#f8f6f1]/95 px-3.5 py-2.5 shadow-[0_20px_40px_-20px_rgba(8,23,38,0.5)] backdrop-blur-sm sm:-left-6 sm:px-5 sm:py-3">
