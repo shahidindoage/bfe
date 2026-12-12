@@ -154,15 +154,15 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
     return (
       <div
         ref={cardRef}
-        className="max-w-7xl mx-auto rounded-none border border-stone-200/80 bg-white shadow-[0_24px_60px_-40px_rgba(63,63,63,0.4)] px-6 sm:px-10 py-12 sm:py-16 text-center"
+        className="max-w-7xl mx-auto rounded-none border border-white/15 bg-white/5 shadow-[0_24px_60px_-40px_rgba(0,0,0,0.5)] px-6 sm:px-10 py-12 sm:py-16 text-center"
       >
         <div className="w-14 h-14 rounded-full border border-[#fba500] bg-[#fba500]/10 flex items-center justify-center mx-auto">
-          <Check className="w-6 h-6 text-[#e69500] stroke-[2.25]" />
+          <Check className="w-6 h-6 text-[#ffd166] stroke-[2.25]" />
         </div>
-        <h3 className="mt-6 font-serif text-3xl sm:text-4xl text-[#081726] tracking-tight">
+        <h3 className="mt-6 font-serif text-3xl sm:text-4xl text-white tracking-tight">
           Your bucket list is saved.
         </h3>
-        <p className="mt-4 text-sm text-stone-500 leading-relaxed font-light max-w-md mx-auto">
+        <p className="mt-4 text-sm text-white/75 leading-relaxed font-light max-w-md mx-auto">
           {selected ? `${selected.destination.name} is now waiting in your account.` : 'Your journey is now waiting in your account.'} Our
           travel designers will review it and reach out with a tailored plan.
         </p>
@@ -177,7 +177,7 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
           <button
             type="button"
             onClick={reset}
-            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-none border border-stone-300 text-[#081726] hover:border-[#fba500] hover:text-[#e69500] text-[11px] sm:text-xs font-bold tracking-[0.18em] uppercase transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-none border border-white/25 text-white hover:border-[#ffd166] hover:text-[#ffd166] text-[11px] sm:text-xs font-bold tracking-[0.18em] uppercase transition-colors cursor-pointer"
           >
             <span>Create Another</span>
           </button>
@@ -189,24 +189,24 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
   return (
     <div
       ref={cardRef}
-      className="max-w-7xl mx-auto rounded-none border border-stone-200/80 bg-white shadow-[0_24px_60px_-40px_rgba(63,63,63,0.4)] overflow-hidden scroll-mt-24"
+      className="max-w-7xl mx-auto rounded-none border border-white/15 bg-white/5 shadow-[0_24px_60px_-40px_rgba(0,0,0,0.5)] overflow-hidden scroll-mt-24"
     >
-      <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-stone-100">
+      <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-white/10">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <span className="text-[10px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+            <span className="text-[10px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
               Travel Wishlist
             </span>
-            <h3 className="mt-1 font-serif text-xl sm:text-2xl text-[#081726] tracking-tight">
+            <h3 className="mt-1 font-serif text-xl sm:text-2xl text-white tracking-tight">
               {userName ? `${userName}’s bucket list` : 'Build your bucket list'}
             </h3>
           </div>
-          <span className="text-[10px] sm:text-[11px] tracking-[0.28em] uppercase text-stone-400 tabular-nums">
+          <span className="text-[10px] sm:text-[11px] tracking-[0.28em] uppercase text-white/65 tabular-nums">
             0{step} / 04
           </span>
         </div>
 
-        <div className="mt-5 h-1 w-full rounded-full bg-stone-100 overflow-hidden">
+        <div className="mt-5 h-1 w-full rounded-full bg-white/10 overflow-hidden">
           <div
             className="h-full rounded-full bg-[#fba500] transition-all duration-500 ease-out"
             style={{ width: `${(step / 4) * 100}%` }}
@@ -222,7 +222,7 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
               <span
                 key={label}
                 className={`flex items-center gap-2 text-[10px] tracking-[0.18em] uppercase font-semibold ${
-                  active ? 'text-[#081726]' : complete ? 'text-[#e69500]' : 'text-stone-400'
+                  active ? 'text-white' : complete ? 'text-[#ffd166]' : 'text-white/65'
                 }`}
               >
                 <span
@@ -230,8 +230,8 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                     active
                       ? 'bg-[#3f3f3f] border-[#3f3f3f] text-white'
                       : complete
-                        ? 'bg-[#fba500]/15 border-[#fba500]/40 text-[#e69500]'
-                        : 'border-stone-200 text-stone-400'
+                        ? 'bg-[#fba500]/15 border-[#fba500]/40 text-[#ffd166]'
+                        : 'border-white/20 text-white/65'
                   }`}
                 >
                   {complete ? <Check className="w-3 h-3" /> : number}
@@ -246,10 +246,10 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
       <div className="px-5 sm:px-8 py-6 sm:py-8 min-h-[360px]">
         {step === 1 && (
           <div>
-            <h4 className="font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight">
+            <h4 className="font-serif text-2xl sm:text-3xl text-white tracking-tight">
               Choose your destination
             </h4>
-            <p className="mt-2 text-sm text-stone-500 font-light leading-relaxed">
+            <p className="mt-2 text-sm text-white/75 font-light leading-relaxed">
               Begin with a category, then choose the experience you have been dreaming about.
             </p>
 
@@ -265,20 +265,20 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                     className={`flex items-start justify-between gap-3 rounded-none border p-3.5 text-left transition-all cursor-pointer ${
                       active
                         ? 'border-[#fba500] bg-[#fba500]/10 shadow-[0_8px_24px_-18px_rgba(251,165,0,0.8)]'
-                        : 'border-stone-200 bg-white hover:border-[#fba500]/50'
+                        : 'border-white/15 bg-white/5 hover:border-[#ffd166]/60'
                     }`}
                   >
                     <span>
-                      <span className="block text-xs sm:text-[13px] font-semibold text-[#081726] leading-snug">
+                      <span className="block text-xs sm:text-[13px] font-semibold text-white leading-snug">
                         {item.name}
                       </span>
-                      <span className="mt-1 block text-[10px] uppercase tracking-[0.16em] text-stone-400">
+                      <span className="mt-1 block text-[10px] uppercase tracking-[0.16em] text-white/65">
                         {item.destinations.length} experiences
                       </span>
                     </span>
                     <span
                       className={`w-5 h-5 rounded-full border flex items-center justify-center shrink-0 mt-0.5 ${
-                        active ? 'border-[#fba500] bg-[#fba500] text-white' : 'border-stone-300'
+                        active ? 'border-[#fba500] bg-[#fba500] text-white' : 'border-white/25'
                       }`}
                     >
                       {active && <Check className="w-3 h-3" />}
@@ -288,12 +288,12 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
               })}
             </div>
 
-            <div className="mt-6 border-t border-stone-200 pt-5">
+            <div className="mt-6 border-t border-white/15 pt-5">
               <div className="flex items-start justify-between gap-3">
-                <p className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#fba500]">
+                <p className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#ffd166]">
                   {category.name}
                 </p>
-                <p className="text-[10px] text-stone-400 hidden sm:block">{category.tagline}</p>
+                <p className="text-[10px] text-white/65 hidden sm:block">{category.tagline}</p>
               </div>
 
               <div className="mt-3 max-h-[330px] overflow-y-auto pr-1 grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -311,27 +311,27 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                       className={`group relative flex gap-3 rounded-none border p-3 text-left transition-all cursor-pointer ${
                         active
                           ? 'border-[#fba500] bg-[#fba500]/5 shadow-[0_8px_24px_-18px_rgba(251,165,0,0.8)]'
-                          : 'border-stone-200 bg-white hover:border-[#fba500]/50'
+                          : 'border-white/15 bg-white/5 hover:border-[#ffd166]/60'
                       }`}
                     >
                       <span
                         className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 text-[10px] font-semibold border ${
                           active
                             ? 'bg-[#fba500] border-[#fba500] text-[#081726]'
-                            : 'border-stone-200 text-stone-400 bg-white'
+                            : 'border-white/15 text-white/65 bg-white/10'
                         }`}
                       >
                         {String(index + 1).padStart(2, '0')}
                       </span>
                       <span className="min-w-0">
-                        <span className="block font-serif text-[15px] sm:text-base text-[#081726] leading-snug">
+                        <span className="block font-serif text-[15px] sm:text-base text-white leading-snug">
                           {destination.name}
                         </span>
-                        <span className="mt-0.5 flex items-center gap-1 text-[10px] uppercase tracking-[0.14em] text-[#e69500]">
+                        <span className="mt-0.5 flex items-center gap-1 text-[10px] uppercase tracking-[0.14em] text-[#ffd166]">
                           <MapPin className="w-3 h-3 shrink-0" />
                           {destination.location}
                         </span>
-                        <span className="mt-1.5 block text-xs text-stone-500 leading-relaxed font-light line-clamp-2">
+                        <span className="mt-1.5 block text-xs text-white/75 leading-relaxed font-light line-clamp-2">
                           {destination.description}
                         </span>
                       </span>
@@ -345,56 +345,56 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
 
         {step === 2 && selected && (
           <div>
-            <h4 className="font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight">
+            <h4 className="font-serif text-2xl sm:text-3xl text-white tracking-tight">
               A closer look
             </h4>
-            <p className="mt-2 text-sm text-stone-500 font-light leading-relaxed">
+            <p className="mt-2 text-sm text-white/75 font-light leading-relaxed">
               Every journey is ten days, privately designed and paced around you.
             </p>
 
             <div className="mt-6 grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)] gap-5">
               <div className="rounded-none border border-[#fba500]/20 bg-[#fba500]/5 p-5 sm:p-6">
-                <span className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#fba500]">
+                <span className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#ffd166]">
                   {selected.category.name}
                 </span>
-                <h5 className="mt-3 font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight leading-tight">
+                <h5 className="mt-3 font-serif text-2xl sm:text-3xl text-white tracking-tight leading-tight">
                   {selected.destination.name}
                 </h5>
-                <p className="mt-1.5 flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-[#e69500]">
+                <p className="mt-1.5 flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-[#ffd166]">
                   <MapPin className="w-3.5 h-3.5" />
                   {selected.destination.location}
                 </p>
-                <p className="mt-4 text-sm text-stone-600 leading-[1.85] font-light">
+                <p className="mt-4 text-sm text-white/85 leading-[1.85] font-light">
                   {selected.destination.description}
                 </p>
 
                 <div className="mt-6 grid grid-cols-2 gap-3">
-                  <div className="rounded-none border border-stone-200 bg-white p-4">
-                    <Clock className="w-4 h-4 text-[#fba500]" />
-                    <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-stone-400">
+                  <div className="rounded-none border border-white/15 bg-white/5 p-4">
+                    <Clock className="w-4 h-4 text-[#ffd166]" />
+                    <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-white/65">
                       Duration
                     </p>
-                    <p className="mt-0.5 font-serif text-lg text-[#081726]">
+                    <p className="mt-0.5 font-serif text-lg text-white">
                       {BUCKET_LIST_DAYS} days
                     </p>
-                    <p className="text-[11px] text-stone-400">{BUCKET_LIST_DAYS - 1} nights</p>
+                    <p className="text-[11px] text-white/65">{BUCKET_LIST_DAYS - 1} nights</p>
                   </div>
-                  <div className="rounded-none border border-stone-200 bg-white p-4">
-                    <Wallet className="w-4 h-4 text-[#fba500]" />
-                    <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-stone-400">
+                  <div className="rounded-none border border-white/15 bg-white/5 p-4">
+                    <Wallet className="w-4 h-4 text-[#ffd166]" />
+                    <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-white/65">
                       Indicative from
                     </p>
-                    <p className="mt-0.5 font-serif text-lg text-[#081726]">
+                    <p className="mt-0.5 font-serif text-lg text-white">
                       {formatBucketPrice(BUCKET_LIST_PRICE)}
                     </p>
-                    <p className="text-[11px] text-stone-400">per person</p>
+                    <p className="text-[11px] text-white/65">per person</p>
                   </div>
                 </div>
               </div>
 
               <aside className="rounded-none bg-[#3f3f3f] text-white p-5 sm:p-6">
-                <Sparkles className="w-4 h-4 text-[#fba500]" />
-                <p className="mt-3 text-[10px] tracking-[0.2em] uppercase text-[#fba500] font-semibold">
+                <Sparkles className="w-4 h-4 text-[#ffd166]" />
+                <p className="mt-3 text-[10px] tracking-[0.2em] uppercase text-[#ffd166] font-semibold">
                   Included in the idea
                 </p>
                 <ul className="mt-4 space-y-3 text-[13px] text-stone-300 font-light leading-relaxed">
@@ -405,12 +405,12 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                     'Flexible dates and room preferences',
                   ].map((item) => (
                     <li key={item} className="flex gap-2.5">
-                      <Check className="w-3.5 h-3.5 mt-0.5 shrink-0 text-[#fba500]" />
+                      <Check className="w-3.5 h-3.5 mt-0.5 shrink-0 text-[#ffd166]" />
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
-                <p className="mt-6 pt-4 border-t border-white/10 text-[11px] text-stone-400 leading-relaxed">
+                <p className="mt-6 pt-4 border-t border-white/10 text-[11px] text-white/65 leading-relaxed">
                   Final pricing is tailored to your dates, season and preferred style of travel.
                 </p>
               </aside>
@@ -420,26 +420,26 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
 
         {step === 3 && (
           <div>
-            <h4 className="font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight">
+            <h4 className="font-serif text-2xl sm:text-3xl text-white tracking-tight">
               Choose your ten days
             </h4>
-            <p className="mt-2 text-sm text-stone-500 font-light leading-relaxed">
+            <p className="mt-2 text-sm text-white/75 font-light leading-relaxed">
               Select a start date. We will reserve ten days from that day onward.
             </p>
 
             <div className="mt-6 grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] gap-5">
-              <div className="rounded-none border border-stone-200/80 bg-white p-4 sm:p-5">
+              <div className="rounded-none border border-white/15 bg-white/5 p-4 sm:p-5">
                 <div className="flex items-center justify-between">
                   <button
                     type="button"
                     onClick={() => changeMonth(-1)}
                     disabled={!canGoPrev}
                     aria-label="Previous month"
-                    className="w-8 h-8 rounded-full border border-stone-200 flex items-center justify-center text-stone-500 hover:border-[#fba500] hover:text-[#e69500] disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                    className="w-8 h-8 rounded-full border border-white/15 flex items-center justify-center text-white/75 hover:border-[#ffd166] hover:text-[#ffd166] disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="w-4 h-4" />
                   </button>
-                  <p className="font-serif text-lg text-[#081726]">
+                  <p className="font-serif text-lg text-white">
                     {monthCursor
                       ? monthCursor.toLocaleString('en-GB', { month: 'long', year: 'numeric' })
                       : ''}
@@ -448,7 +448,7 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                     type="button"
                     onClick={() => changeMonth(1)}
                     aria-label="Next month"
-                    className="w-8 h-8 rounded-full border border-stone-200 flex items-center justify-center text-stone-500 hover:border-[#fba500] hover:text-[#e69500] transition-colors cursor-pointer"
+                    className="w-8 h-8 rounded-full border border-white/15 flex items-center justify-center text-white/75 hover:border-[#ffd166] hover:text-[#ffd166] transition-colors cursor-pointer"
                   >
                     <ChevronRight className="w-4 h-4" />
                   </button>
@@ -458,7 +458,7 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                   {WEEKDAYS.map((day, index) => (
                     <span
                       key={`${day}-${index}`}
-                      className="h-7 flex items-center justify-center text-[10px] uppercase tracking-wider text-stone-400 font-semibold"
+                      className="h-7 flex items-center justify-center text-[10px] uppercase tracking-wider text-white/65 font-semibold"
                     >
                       {day}
                     </span>
@@ -495,10 +495,10 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
                             isStart || isEnd
                               ? 'bg-[#fba500] text-[#081726] font-semibold'
                               : inRange
-                                ? 'bg-[#fba500]/15 text-[#081726]'
+                                ? 'bg-[#fba500]/15 text-white'
                                 : disabled
                                   ? 'text-stone-300 cursor-not-allowed'
-                                  : 'text-stone-600 hover:bg-[#fba500]/10 hover:text-[#081726] cursor-pointer'
+                                  : 'text-white/85 hover:bg-[#ffd166]/15 hover:text-white cursor-pointer'
                           }`}
                         >
                           {dayNumber}
@@ -509,28 +509,28 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
               </div>
 
               <div className="rounded-none border border-[#fba500]/20 bg-[#fba500]/5 p-5 sm:p-6">
-                <CalendarDays className="w-4 h-4 text-[#fba500]" />
-                <p className="mt-3 text-[10px] tracking-[0.2em] uppercase text-stone-400 font-semibold">
+                <CalendarDays className="w-4 h-4 text-[#ffd166]" />
+                <p className="mt-3 text-[10px] tracking-[0.2em] uppercase text-white/65 font-semibold">
                   Your dates
                 </p>
                 {startDate && endDate ? (
                   <>
-                    <p className="mt-2 font-serif text-xl text-[#081726] leading-snug">
+                    <p className="mt-2 font-serif text-xl text-white leading-snug">
                       {formatBucketDate(startDate)}
                     </p>
-                    <p className="text-[11px] uppercase tracking-[0.18em] text-stone-400 my-1">
+                    <p className="text-[11px] uppercase tracking-[0.18em] text-white/65 my-1">
                       to
                     </p>
-                    <p className="font-serif text-xl text-[#081726] leading-snug">
+                    <p className="font-serif text-xl text-white leading-snug">
                       {formatBucketDate(endDate)}
                     </p>
-                    <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#fba500]/30 bg-white px-3 py-1.5 text-[11px] text-[#e69500]">
+                    <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#ffd166]/40 bg-white/10 px-3 py-1.5 text-[11px] text-[#ffd166]">
                       <Clock className="w-3.5 h-3.5" />
                       {BUCKET_LIST_DAYS} days · {BUCKET_LIST_DAYS - 1} nights
                     </div>
                   </>
                 ) : (
-                  <p className="mt-2 text-sm text-stone-500 leading-relaxed font-light">
+                  <p className="mt-2 text-sm text-white/75 leading-relaxed font-light">
                     Choose a start date on the calendar and your ten-day window will appear here.
                   </p>
                 )}
@@ -541,58 +541,58 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
 
         {step === 4 && selected && startDate && endDate && (
           <div>
-            <h4 className="font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight">
+            <h4 className="font-serif text-2xl sm:text-3xl text-white tracking-tight">
               The finishing touch
             </h4>
-            <p className="mt-2 text-sm text-stone-500 font-light leading-relaxed">
+            <p className="mt-2 text-sm text-white/75 font-light leading-relaxed">
               Add anything you would like us to know, then send your bucket list to our designers.
             </p>
 
             <div className="mt-6 grid lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] gap-5">
               <div>
-                <label htmlFor="bucket-list-message" className="block text-[10px] tracking-[0.18em] uppercase text-stone-500 font-semibold mb-2">
+                <label htmlFor="bucket-list-message" className="block text-[10px] tracking-[0.18em] uppercase text-white/75 font-semibold mb-2">
                   Any query or special request
                 </label>
                 <div className="relative">
-                  <MessageSquare className="absolute left-4 top-4 w-4 h-4 text-stone-400" />
+                  <MessageSquare className="absolute left-4 top-4 w-4 h-4 text-white/65" />
                   <textarea
                     id="bucket-list-message"
                     value={message}
                     onChange={(event) => setMessage(event.target.value)}
                     rows={6}
                     placeholder="Celebrating an anniversary, travelling with family, a room with a view, a slower pace…"
-                    className="w-full rounded-none border border-stone-300 bg-white pl-11 pr-4 py-4 text-sm text-stone-800 placeholder:text-stone-400 focus:outline-none focus:border-[#3f3f3f] transition-colors resize-none"
+                    className="w-full rounded-none border border-white/25 bg-white/5 pl-11 pr-4 py-4 text-sm text-white placeholder:text-white/50 focus:outline-none focus:border-[#ffd166] transition-colors resize-none"
                   />
                 </div>
-                <p className="mt-2 text-[11px] text-stone-400">
+                <p className="mt-2 text-[11px] text-white/65">
                   Optional — a sentence is enough.
                 </p>
               </div>
 
               <div className="rounded-none border border-[#fba500]/20 bg-[#fba500]/5 p-5 sm:p-6">
-                <span className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#fba500]">
+                <span className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#ffd166]">
                   Your bucket list
                 </span>
-                <h5 className="mt-2 font-serif text-xl text-[#081726] tracking-tight leading-snug">
+                <h5 className="mt-2 font-serif text-xl text-white tracking-tight leading-snug">
                   {selected.destination.name}
                 </h5>
-                <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-[#e69500]">
+                <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-[#ffd166]">
                   {selected.destination.location}
                 </p>
                 <dl className="mt-5 space-y-3 text-sm">
                   <div className="flex items-start justify-between gap-3">
-                    <dt className="text-stone-400 text-xs uppercase tracking-[0.14em]">Dates</dt>
-                    <dd className="text-right text-[#081726]">
+                    <dt className="text-white/65 text-xs uppercase tracking-[0.14em]">Dates</dt>
+                    <dd className="text-right text-white">
                       {formatBucketDate(startDate)} – {formatBucketDate(endDate)}
                     </dd>
                   </div>
                   <div className="flex items-start justify-between gap-3">
-                    <dt className="text-stone-400 text-xs uppercase tracking-[0.14em]">Duration</dt>
-                    <dd className="text-[#081726]">{BUCKET_LIST_DAYS} days</dd>
+                    <dt className="text-white/65 text-xs uppercase tracking-[0.14em]">Duration</dt>
+                    <dd className="text-white">{BUCKET_LIST_DAYS} days</dd>
                   </div>
                   <div className="flex items-start justify-between gap-3">
-                    <dt className="text-stone-400 text-xs uppercase tracking-[0.14em]">From</dt>
-                    <dd className="text-[#081726]">{formatBucketPrice(BUCKET_LIST_PRICE)}</dd>
+                    <dt className="text-white/65 text-xs uppercase tracking-[0.14em]">From</dt>
+                    <dd className="text-white">{formatBucketPrice(BUCKET_LIST_PRICE)}</dd>
                   </div>
                 </dl>
               </div>
@@ -601,19 +601,19 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
         )}
 
         {error && (
-          <p className="mt-5 text-xs text-red-600" role="alert">
+          <p className="mt-5 text-xs text-red-400" role="alert">
             {error}
           </p>
         )}
       </div>
 
-      <div className="px-5 sm:px-8 py-5 border-t border-stone-100 flex items-center justify-between gap-3">
+      <div className="px-5 sm:px-8 py-5 border-t border-white/10 flex items-center justify-between gap-3">
         {step > 1 ? (
           <button
             type="button"
             onClick={back}
             disabled={saving}
-            className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-stone-500 hover:text-[#081726] disabled:opacity-50 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-white/75 hover:text-white disabled:opacity-50 transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-4 h-4" />
             <span>Back</span>
@@ -626,7 +626,7 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
           <button
             type="button"
             onClick={next}
-            className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold tracking-[0.24em] uppercase text-[#081726] hover:text-[#e69500] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold tracking-[0.24em] uppercase text-[#ffd166] hover:text-white transition-colors cursor-pointer"
           >
             <span>Continue</span>
             <ArrowRight className="w-4 h-4" />
@@ -636,7 +636,7 @@ export const BucketListWizard: React.FC<BucketListWizardProps> = ({ userName }) 
             type="submit"
             onClick={submit}
             disabled={saving}
-            className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold tracking-[0.24em] uppercase text-[#081726] hover:text-[#e69500] disabled:opacity-50 disabled:cursor-wait transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold tracking-[0.24em] uppercase text-[#ffd166] hover:text-white disabled:opacity-50 disabled:cursor-wait transition-colors cursor-pointer"
           >
             {saving ? <Loader2 className="w-4 h-4 animate-spin" /> : null}
             <span>{saving ? 'Saving' : 'Submit'}</span>

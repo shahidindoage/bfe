@@ -12,14 +12,14 @@ const Inline: React.FC<{ text: string }> = ({ text }) => {
     <>
       {segments.map((segment, index) => {
         if (segment.type === 'strong') {
-          return <strong key={index} className="font-semibold text-[#081726]">{segment.text}</strong>;
+          return <strong key={index} className="font-semibold text-white">{segment.text}</strong>;
         }
         if (segment.type === 'emphasis') {
           return <em key={index}>{segment.text}</em>;
         }
         if (segment.type === 'code') {
           return (
-            <code key={index} className="px-1.5 py-0.5 rounded-none bg-stone-100 text-[0.9em] text-[#e69500]">
+            <code key={index} className="px-1.5 py-0.5 rounded-none bg-white/10 text-[0.9em] text-[#ffd166]">
               {segment.text}
             </code>
           );
@@ -32,7 +32,7 @@ const Inline: React.FC<{ text: string }> = ({ text }) => {
               href={segment.href}
               target={external ? '_blank' : undefined}
               rel={external ? 'noopener noreferrer' : undefined}
-              className="text-[#e69500] underline decoration-[#fba500]/50 underline-offset-4 hover:decoration-[#fba500] transition-colors"
+              className="text-[#ffd166] underline decoration-[#ffd166]/50 underline-offset-4 hover:decoration-[#ffd166] transition-colors"
             >
               {segment.text}
             </a>
@@ -48,17 +48,17 @@ const Block: React.FC<{ block: BlogBlock }> = ({ block }) => {
   switch (block.type) {
     case 'heading':
       return block.level === 3 ? (
-        <h3 className="font-serif text-2xl sm:text-[26px] text-[#081726] leading-snug mt-10 mb-4">
+        <h3 className="font-serif text-2xl sm:text-[26px] text-white leading-snug mt-10 mb-4">
           <Inline text={block.text} />
         </h3>
       ) : (
-        <h2 className="font-serif text-3xl sm:text-4xl text-[#081726] leading-tight mt-12 mb-5">
+        <h2 className="font-serif text-3xl sm:text-4xl text-white leading-tight mt-12 mb-5">
           <Inline text={block.text} />
         </h2>
       );
     case 'list':
       return block.ordered ? (
-        <ol className="list-decimal pl-5 sm:pl-6 space-y-2.5 my-6 text-stone-700">
+        <ol className="list-decimal pl-5 sm:pl-6 space-y-2.5 my-6 text-white/90">
           {block.items.map((item, index) => (
             <li key={index} className="pl-1 leading-relaxed">
               <Inline text={item} />
@@ -66,7 +66,7 @@ const Block: React.FC<{ block: BlogBlock }> = ({ block }) => {
           ))}
         </ol>
       ) : (
-        <ul className="list-disc pl-5 sm:pl-6 space-y-2.5 my-6 text-stone-700 marker:text-[#fba500]">
+        <ul className="list-disc pl-5 sm:pl-6 space-y-2.5 my-6 text-white/90 marker:text-[#ffd166]">
           {block.items.map((item, index) => (
             <li key={index} className="pl-1 leading-relaxed">
               <Inline text={item} />
@@ -77,16 +77,16 @@ const Block: React.FC<{ block: BlogBlock }> = ({ block }) => {
     case 'quote':
       return (
         <blockquote className="my-10 border-l-2 border-[#fba500] pl-6 sm:pl-8">
-          <p className="font-serif text-2xl sm:text-[28px] italic text-[#081726] leading-snug">
+          <p className="font-serif text-2xl sm:text-[28px] italic text-white leading-snug">
             <Inline text={block.text} />
           </p>
         </blockquote>
       );
     case 'divider':
-      return <hr className="my-10 border-stone-200" />;
+      return <hr className="my-10 border-white/15" />;
     default:
       return (
-        <p className="text-[15px] sm:text-base text-stone-600 leading-[1.85] my-5">
+        <p className="text-[15px] sm:text-base text-white/85 leading-[1.85] my-5">
           <Inline text={block.text} />
         </p>
       );

@@ -29,26 +29,26 @@ export const ExpertPicksSection2: React.FC<ExpertPicksSectionProps> = ({
   return (
     <section
       id="picks"
-      className="py-24 sm:py-28 lg:py-32 bg-[#f0f0f0] relative overflow-hidden border-t border-stone-200/60"
+      className="py-24 sm:py-28 lg:py-32 bg-[#686868] relative overflow-hidden border-t border-white/10"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header matching PackagesSection header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 sm:mb-16">
           <div>
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Expert Picks
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#081726] leading-[1.08]">
-              Destinations to <span className="italic font-normal text-[#fba500]">Inspire You</span>
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
+              Destinations to <span className="italic font-normal text-[#ffd166]">Inspire You</span>
             </h2>
           </div>
 
           <div className="max-w-sm md:text-right">
-            <p className="text-xs sm:text-[13px] font-sans text-stone-500 font-light leading-relaxed">
+            <p className="text-xs sm:text-[13px] font-sans text-white/90 font-light leading-relaxed">
               Handpicked by our destination specialists — each one becomes a private journey shaped around you.
             </p>
           </div>
@@ -64,7 +64,7 @@ export const ExpertPicksSection2: React.FC<ExpertPicksSectionProps> = ({
               className="group text-left cursor-pointer focus-visible:outline-none"
               aria-label={`Explore journeys in ${pick.name}`}
             >
-              <div className="relative h-[380px] sm:h-[420px] lg:h-[460px]  overflow-hidden bg-stone-200">
+              <div className="relative h-[380px] sm:h-[420px] lg:h-[460px] overflow-hidden bg-white/10 border border-white/15">
                 <img
                   src={pick.image}
                   alt={pick.name}
@@ -77,10 +77,10 @@ export const ExpertPicksSection2: React.FC<ExpertPicksSectionProps> = ({
 
               {/* Name only */}
               <div className="flex items-center justify-center gap-2.5 mt-5">
-                <h3 className="font-serif text-2xl sm:text-[28px] text-[#081726] tracking-tight group-hover:text-[#e69500] transition-colors">
+                <h3 className="font-serif text-2xl sm:text-[28px] text-white tracking-tight group-hover:text-[#ffd166] transition-colors">
                   {pick.name}
                 </h3>
-                <ArrowRight className="w-4 h-4 text-[#fba500] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
+                <ArrowRight className="w-4 h-4 text-[#ffd166] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
               </div>
             </button>
           ))}

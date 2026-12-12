@@ -20,7 +20,7 @@ export const PlannerModal: React.FC<PlannerModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/70 backdrop-blur-sm animate-in fade-in duration-200">
       <div
-        className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden max-h-[90vh] flex flex-col font-sans"
+        className="relative w-full max-w-2xl bg-[#686868] rounded-2xl shadow-2xl border border-white/15 overflow-hidden max-h-[90vh] flex flex-col font-sans"
         role="dialog"
         aria-modal="true"
       >

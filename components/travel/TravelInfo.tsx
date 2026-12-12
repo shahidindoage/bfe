@@ -26,18 +26,18 @@ export const TravelInfo: React.FC<{ itinerary: TravelItinerary }> = ({ itinerary
   );
 
   return (
-    <section id="information" className="scroll-mt-[132px] bg-[#ededed] py-16 sm:py-20 lg:py-24 border-t border-stone-200/70">
+    <section id="information" className="scroll-mt-[132px] bg-[#686868] py-16 sm:py-20 lg:py-24 border-t border-white/15">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="max-w-2xl">
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
-            <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold text-[#fba500] uppercase font-sans">
+            <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
+            <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold text-[#ffd166] uppercase font-sans">
               Essential Travel Information
             </span>
           </div>
 
-          <h2 className="font-serif text-4xl sm:text-5xl tracking-tight text-[#081726] leading-[1.08]">
-            Know before <span className="italic text-[#fba500]">you go</span>
+          <h2 className="font-serif text-4xl sm:text-5xl tracking-tight text-white leading-[1.08]">
+            Know before <span className="italic text-[#ffd166]">you go</span>
           </h2>
 
           {/* <p className="mt-4 text-sm sm:text-[15px] text-stone-500 leading-[1.9] font-light">
@@ -52,19 +52,19 @@ export const TravelInfo: React.FC<{ itinerary: TravelItinerary }> = ({ itinerary
             return (
               <div
                 key={country.country}
-                className="overflow-hidden rounded-none border border-stone-200/80 bg-white"
+                className="overflow-hidden rounded-none border border-white/15 bg-white/5"
               >
                 <button
                   type="button"
                   onClick={() => setOpenCountry(isOpen ? null : country.country)}
                   aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left cursor-pointer transition-colors hover:bg-[#ededed]/60 sm:px-7"
+                  className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left cursor-pointer transition-colors hover:bg-white/5 sm:px-7"
                 >
-                  <span className="font-serif text-xl sm:text-2xl tracking-tight text-[#081726]">
+                  <span className="font-serif text-xl sm:text-2xl tracking-tight text-white">
                     {country.country}
                   </span>
                   <ChevronDown
-                    className={`w-4 h-4 shrink-0 text-[#fba500] transition-transform duration-300 ${
+                    className={`w-4 h-4 shrink-0 text-[#ffd166] transition-transform duration-300 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                     aria-hidden="true"
@@ -72,17 +72,17 @@ export const TravelInfo: React.FC<{ itinerary: TravelItinerary }> = ({ itinerary
                 </button>
 
                 {isOpen && (
-                  <div className="border-t border-stone-100 px-5 py-6 sm:px-7 sm:py-8">
+                  <div className="border-t border-white/10 px-5 py-6 sm:px-7 sm:py-8">
                     <div className="grid gap-7 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-8">
                       {country.blocks.map((block) => {
                         const Icon = INFO_ICONS[block.icon];
                         return (
                           <div key={block.title}>
-                            <p className="flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] font-semibold text-[#e69500]">
+                            <p className="flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] font-semibold text-[#ffd166]">
                               <Icon className="w-3.5 h-3.5" strokeWidth={1.6} aria-hidden="true" />
                               {block.title}
                             </p>
-                            <p className="mt-2.5 text-[13.5px] text-stone-600 leading-[1.85] font-light">
+                            <p className="mt-2.5 text-[13.5px] text-white/85 leading-[1.85] font-light">
                               {block.body}
                             </p>
                           </div>

@@ -14,20 +14,20 @@ export const PlanTripCard: React.FC<{ itinerary: TravelItinerary }> = ({ itinera
     <div>
       <Link
         href="/create-the-bucketlist"
-        className="flex w-full items-center justify-center gap-2 rounded-none border border-stone-300 bg-white px-5 py-3.5 text-[10px] font-bold uppercase tracking-[0.18em] text-[#081726] transition-colors hover:border-[#fba500] hover:text-[#e69500] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
+        className="flex w-full items-center justify-center gap-2 rounded-none border border-white/25 bg-white/5 px-5 py-3.5 text-[10px] font-bold uppercase tracking-[0.18em] text-white transition-colors hover:border-[#fba500] hover:text-[#ffd166] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
       >
-        <Star className="w-3.5 h-3.5 text-[#fba500]" />
+        <Star className="w-3.5 h-3.5 text-[#ffd166]" />
         <span>Add to Bucket List</span>
       </Link>
 
       <div className="relative mt-3 overflow-hidden rounded-none border border-white/10 bg-[#3f3f3f] p-6 sm:p-7 text-white shadow-[0_30px_60px_-40px_rgba(63,63,63,0.85)]">
         <div
-          className="absolute -top-16 -right-12 w-44 h-44 rounded-full bg-[#fba500]/20 blur-[70px] pointer-events-none"
+          className="absolute -top-16 -right-12 w-44 h-44 rounded-full bg-[#ffd166]/20 blur-[70px] pointer-events-none"
           aria-hidden="true"
         />
 
         <div className="relative">
-          <span className="text-[9px] sm:text-[10px] tracking-[0.28em] font-semibold uppercase text-[#fba500] font-sans">
+          <span className="text-[9px] sm:text-[10px] tracking-[0.28em] font-semibold uppercase text-[#ffd166] font-sans">
             Private Advisory
           </span>
           <h3 className="mt-2 font-serif text-2xl sm:text-[28px] font-normal tracking-tight text-white">

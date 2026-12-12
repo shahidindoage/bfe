@@ -260,6 +260,14 @@ export const Navbar2: React.FC = () => {
     route.startsWith('/blogs') ||
     route.startsWith('/account');
 
+  // Every public page is on the dark grey theme, so its chrome (bar + full-screen menu) darkens to match;
+  // the admin area keeps the lighter grey.
+  const darkChrome = !route.startsWith('/admin');
+  const chromeBg = darkChrome ? 'bg-[#595959]' : 'bg-[#808080]';
+  // Search dropdown stays one step darker than the bar on both themes.
+  const searchPanelBg = darkChrome ? 'bg-[#4d4d4d]/97' : 'bg-[#737373]/97';
+  const searchResultsBg = darkChrome ? 'bg-[#3f3f3f]/80' : 'bg-[#5f5f5f]/80';
+
   const closeSearch = () => {
     setSearchOpen(false);
     setSearchQuery('');
@@ -296,8 +304,8 @@ export const Navbar2: React.FC = () => {
           hideChrome ? '-translate-y-full' : 'translate-y-0'
         } ${
           solidHeader
-            ? 'bg-[#808080] backdrop-blur-md shadow-lg py-3 sm:py-3.5 border-b border-white/10'
-            : 'bg-[#808080] backdrop-blur-md shadow-lg py-3 sm:py-3.5 border-b border-white/10'
+            ? chromeBg + ' backdrop-blur-md shadow-lg py-3 sm:py-3.5 border-b border-white/10'
+            : chromeBg + ' backdrop-blur-md shadow-lg py-3 sm:py-3.5 border-b border-white/10'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -483,13 +491,13 @@ export const Navbar2: React.FC = () => {
         {searchOpen && (
           <div
             ref={searchPanelRef}
-            className="animate-search-panel absolute left-0 right-0 top-full border-t border-white/10 bg-[#737373]/97 backdrop-blur-xl shadow-2xl"
+            className={`animate-search-panel absolute left-0 right-0 top-full border-t border-white/10 ${searchPanelBg} backdrop-blur-xl shadow-2xl`}
           >
             <div className="max-w-3xl mx-auto px-4 sm:px-6 py-4 sm:py-5">
               {searchTerm ? (
                 <div
                   data-lenis-prevent
-                  className="max-h-[55vh] overflow-y-auto border border-white/10 bg-[#5f5f5f]/80 p-2"
+                  className={`max-h-[55vh] overflow-y-auto border border-white/10 ${searchResultsBg} p-2`}
                 >
                   {searchResults.length > 0 ? (
                     searchResults.slice(0, 6).map((pkg, index) => (
@@ -551,7 +559,7 @@ export const Navbar2: React.FC = () => {
           role="dialog"
           aria-modal="true"
           data-lenis-prevent
-          className="fixed inset-0 z-[100] bg-[#808080] text-white overflow-y-auto animate-in fade-in duration-300 flex flex-col justify-between"
+          className={`fixed inset-0 z-[100] ${chromeBg} text-white overflow-y-auto animate-in fade-in duration-300 flex flex-col justify-between`}
         >
           {/* Full Screen Menu Top Header Bar */}
           <div className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 flex items-center justify-between border-b border-white/10">
@@ -580,7 +588,7 @@ export const Navbar2: React.FC = () => {
                 aria-label="Beyond Forever Earth Home"
               >
                 <img
-                  src="https://res.cloudinary.com/dnm6dyuaw/image/upload/v1795173543/beyond_logo_1_1_yjlxq8.png"
+                  src="logo.png"
                   alt="Beyond Forever Earth"
                   className={`w-auto object-contain transition-all duration-300 ${
                     solidHeader ? 'h-7 sm:h-10' : 'h-9 sm:h-14'

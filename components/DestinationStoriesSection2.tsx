@@ -46,34 +46,34 @@ export const DestinationStoriesSection2: React.FC<DestinationStoriesSectionProps
   return (
     <section
       id="stories"
-      className="py-24 sm:py-28 lg:py-32 bg-[#f0f0f0] relative overflow-hidden border-t border-stone-200/60"
+      className="py-24 sm:py-28 lg:py-32 bg-[#686868] relative overflow-hidden border-t border-white/10"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header matching PackagesSection header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
           <div>
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Editor&rsquo;s Notebook
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#081726] leading-[1.08]">
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
               More Travel{' '}
-              <span className="italic font-normal text-[#fba500]">Inspiration</span>
+              <span className="italic font-normal text-[#ffd166]">Inspiration</span>
             </h2>
           </div>
 
           <div className="max-w-sm md:text-right">
-            <p className="text-xs sm:text-[13px] font-sans text-stone-500 font-light leading-relaxed">
+            <p className="text-xs sm:text-[13px] font-sans text-white/90 font-light leading-relaxed">
               Longer reads for slower evenings — planning guides, seasonal notes and places our team can&rsquo;t stop talking about.
             </p>
           </div>
         </div>
 
         {/* Editorial rows: image left, text right, hairline separated */}
-        <div className="divide-y divide-stone-200/80 border-t border-stone-200/80">
+        <div className="divide-y divide-white/15 border-t border-white/15">
           {STORIES.map((story, index) => (
             <Link
               key={story.title}
@@ -83,7 +83,7 @@ export const DestinationStoriesSection2: React.FC<DestinationStoriesSectionProps
               aria-label={`Read the story: ${story.title}`}
             >
               {/* Image */}
-              <div className="md:col-span-4 relative h-56 sm:h-64 overflow-hidden bg-stone-200">
+              <div className="md:col-span-4 relative h-56 sm:h-64 overflow-hidden bg-white/10 border border-white/15">
                 <img
                   src={story.image}
                   alt={story.title}
@@ -95,27 +95,27 @@ export const DestinationStoriesSection2: React.FC<DestinationStoriesSectionProps
               {/* Copy */}
               <div className="md:col-span-8">
                 <div className="flex items-center gap-3 mb-3">
-                  <span className="font-mono text-xs text-[#fba500] tracking-widest tabular-nums">
+                  <span className="font-mono text-xs text-[#ffd166] tracking-widest tabular-nums">
                     {String(index + 1).padStart(2, '0')}
                   </span>
-                  <span className="text-[10px] sm:text-[11px] tracking-[0.24em] uppercase font-semibold text-[#fba500] font-sans">
+                  <span className="text-[10px] sm:text-[11px] tracking-[0.24em] uppercase font-semibold text-[#ffd166] font-sans">
                     {story.tag}
                   </span>
-                  <span className="w-8 h-[1px] bg-stone-300" />
-                  <span className="text-[10px] sm:text-[11px] tracking-[0.16em] text-stone-400 font-sans">
+                  <span className="w-8 h-[1px] bg-white/40" />
+                  <span className="text-[10px] sm:text-[11px] tracking-[0.16em] text-white/70 font-sans">
                     {story.readTime}
                   </span>
                 </div>
 
-                <h3 className="font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight leading-snug mb-3 group-hover:text-[#e69500] transition-colors max-w-2xl">
+                <h3 className="font-serif text-2xl sm:text-3xl text-white tracking-tight leading-snug mb-3 group-hover:text-[#ffd166] transition-colors max-w-2xl">
                   {story.title}
                 </h3>
 
-                <p className="text-sm sm:text-[15px] text-stone-500 font-light leading-relaxed max-w-xl mb-5">
+                <p className="text-sm sm:text-[15px] text-white/90 font-light leading-relaxed max-w-xl mb-5">
                   {story.excerpt}
                 </p>
 
-                <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-widest uppercase text-[#fba500] font-sans">
+                <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-widest uppercase text-[#ffd166] font-sans">
                   Read the Story
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </span>

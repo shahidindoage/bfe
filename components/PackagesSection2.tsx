@@ -128,29 +128,29 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
   const [flagship, ...rest] = PACKAGES_DATA;
 
   return (
-    <section id="destinations" className="py-24 sm:py-32 lg:py-36 bg-[#f0f0f0] relative overflow-hidden border-t border-stone-200/80">
+    <section id="destinations" className="py-24 sm:py-32 lg:py-36 bg-[#686868] relative overflow-hidden border-t border-white/10">
       {/* Delicate ambient gold glow */}
-      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#fba500]/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/3 left-0 w-[450px] h-[450px] bg-stone-300/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#ffd166]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/3 left-0 w-[450px] h-[450px] bg-white/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
         {/* Editorial Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 sm:mb-20">
           <div>
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Curated Journeys
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#081726] leading-[1.08]">
-              Journeys We <span className="italic font-normal text-[#fba500]">Dream Of</span>
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
+              Journeys We <span className="italic font-normal text-[#ffd166]">Dream Of</span>
             </h2>
           </div>
 
           <div className="max-w-sm md:text-right">
-            <p className="text-xs sm:text-[13px] font-sans text-stone-500 font-light leading-relaxed">
+            <p className="text-xs sm:text-[13px] font-sans text-white/90 font-light leading-relaxed">
               Discover the trips our travellers dream about the most — then make them entirely your own.
             </p>
           </div>
@@ -162,7 +162,7 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
           {flagship && (
             <div
               onClick={() => onSelectPackage(flagship)}
-              className="group cursor-pointer relative h-[480px] sm:h-[600px] lg:h-[680px] w-full  overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900"
+              className="group cursor-pointer relative h-[480px] sm:h-[600px] lg:h-[680px] w-full border border-white/15  overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900"
             >
               <img
                 src={flagship.image}
@@ -203,7 +203,7 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
               <div
                 key={pkg.id}
                 onClick={() => onSelectPackage(pkg)}
-                className="group cursor-pointer relative h-[440px] sm:h-[520px] lg:h-[580px] overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900"
+                className="group cursor-pointer relative h-[440px] sm:h-[520px] lg:h-[580px] overflow-hidden border border-white/15 shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900"
               >
                 <img
                   src={pkg.image}

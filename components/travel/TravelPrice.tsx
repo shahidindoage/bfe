@@ -8,33 +8,33 @@ export const TravelPrice: React.FC<{ itinerary: TravelItinerary }> = ({ itinerar
   const [open, setOpen] = useState(true);
 
   return (
-    <section id="price" className="scroll-mt-[132px] bg-[#ededed] py-16 sm:py-20 lg:py-24 border-t border-stone-200/70">
+    <section id="price" className="scroll-mt-[132px] bg-[#686868] py-16 sm:py-20 lg:py-24 border-t border-white/15">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="max-w-2xl">
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
-            <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold text-[#fba500] uppercase font-sans">
+            <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
+            <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold text-[#ffd166] uppercase font-sans">
               Price &amp; Inclusions
             </span>
           </div>
 
-          <h2 className="font-serif text-4xl sm:text-5xl tracking-tight text-[#081726] leading-[1.08]">
-            What this journey <span className="italic text-[#fba500]">includes</span>
+          <h2 className="font-serif text-4xl sm:text-5xl tracking-tight text-white leading-[1.08]">
+            What this journey <span className="italic text-[#ffd166]">includes</span>
           </h2>
         </div>
 
-        <div className="mt-9 overflow-hidden rounded-none border border-stone-200/80 bg-white shadow-[0_18px_40px_-36px_rgba(63,63,63,0.35)]">
+        <div className="mt-9 overflow-hidden rounded-none border border-white/15 bg-white/5 shadow-[0_18px_40px_-36px_rgba(63,63,63,0.35)]">
           <button
             type="button"
             onClick={() => setOpen((prev) => !prev)}
             aria-expanded={open}
-            className="flex w-full items-center justify-between gap-4 px-6 py-6 text-left cursor-pointer transition-colors hover:bg-[#ededed]/60 sm:px-8"
+            className="flex w-full items-center justify-between gap-4 px-6 py-6 text-left cursor-pointer transition-colors hover:bg-white/5 sm:px-8"
           >
             <div>
               <span className="text-[9px] uppercase tracking-[0.24em] font-semibold text-stone-400">
                 From
               </span>
-              <p className="mt-1 font-serif text-3xl sm:text-4xl tracking-tight text-[#081726]">
+              <p className="mt-1 font-serif text-3xl sm:text-4xl tracking-tight text-white">
                 {formatTravelPrice(itinerary.price)}
                 <span className="ml-2 font-sans text-xs tracking-normal text-stone-400">
                   / person
@@ -47,7 +47,7 @@ export const TravelPrice: React.FC<{ itinerary: TravelItinerary }> = ({ itinerar
                 {open ? 'Hide detail' : 'Show detail'}
               </span>
               <ChevronDown
-                className={`w-4 h-4 text-[#fba500] transition-transform duration-300 ${
+                className={`w-4 h-4 text-[#ffd166] transition-transform duration-300 ${
                   open ? 'rotate-180' : ''
                 }`}
                 aria-hidden="true"
@@ -56,36 +56,36 @@ export const TravelPrice: React.FC<{ itinerary: TravelItinerary }> = ({ itinerar
           </button>
 
           {open && (
-            <div className="border-t border-stone-100 px-6 py-7 sm:px-8 sm:py-9">
-              <p className="max-w-3xl text-sm text-stone-600 leading-[1.9] font-light">
+            <div className="border-t border-white/10 px-6 py-7 sm:px-8 sm:py-9">
+              <p className="max-w-3xl text-sm text-white/85 leading-[1.9] font-light">
                 {itinerary.priceNote}
               </p>
 
               <div className="mt-9 grid gap-10 lg:grid-cols-2 lg:gap-14">
                 <div>
-                  <h3 className="font-serif text-2xl tracking-tight text-[#081726] pb-4 border-b border-[#fba500]/30">
+                  <h3 className="font-serif text-2xl tracking-tight text-white pb-4 border-b border-[#ffd166]/30">
                     What&rsquo;s Included
                   </h3>
                   <ul className="mt-5 space-y-3">
                     {itinerary.included.map((item) => (
-                      <li key={item} className="flex gap-3 text-[13.5px] text-stone-600 leading-[1.75] font-light">
-                        <Check className="w-4 h-4 mt-0.5 shrink-0 text-[#fba500]" aria-hidden="true" />
+                      <li key={item} className="flex gap-3 text-[13.5px] text-white/85 leading-[1.75] font-light">
+                        <Check className="w-4 h-4 mt-0.5 shrink-0 text-[#ffd166]" aria-hidden="true" />
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-6 rounded-none border border-[#e0e0e0] bg-[#ededed] px-4 py-3 text-xs text-stone-600 leading-relaxed font-light">
+                  <p className="mt-6 rounded-none border border-white/15 bg-white/5 px-4 py-3 text-xs text-white/85 leading-relaxed font-light">
                     {itinerary.includedNote}
                   </p>
                 </div>
 
                 <div>
-                  <h3 className="font-serif text-2xl tracking-tight text-[#081726] pb-4 border-b border-stone-200">
+                  <h3 className="font-serif text-2xl tracking-tight text-white pb-4 border-b border-white/15">
                     What&rsquo;s Not Included
                   </h3>
                   <ul className="mt-5 space-y-3">
                     {itinerary.excluded.map((item) => (
-                      <li key={item} className="flex gap-3 text-[13.5px] text-stone-600 leading-[1.75] font-light">
+                      <li key={item} className="flex gap-3 text-[13.5px] text-white/85 leading-[1.75] font-light">
                         <Minus className="w-4 h-4 mt-0.5 shrink-0 text-stone-400" aria-hidden="true" />
                         <span>{item}</span>
                       </li>

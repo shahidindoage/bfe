@@ -10,12 +10,12 @@ interface AssessmentWizardProps {
 }
 
 const inputClass =
-  'w-full bg-transparent border-0 border-b border-stone-300 rounded-none px-0 py-3 text-base sm:text-lg text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-[#fba500] transition-colors';
-const labelClass = 'block text-sm sm:text-base font-semibold text-stone-900 mb-1.5';
+  'w-full bg-transparent border-0 border-b border-white/25 rounded-none px-0 py-3 text-base sm:text-lg text-white placeholder:text-white/65 focus:outline-none focus:border-[#fba500] transition-colors';
+const labelClass = 'block text-sm sm:text-base font-semibold text-white mb-1.5';
 const errorClass = 'mt-1.5 text-xs sm:text-sm text-red-600';
 
 const optionRowClass =
-  'flex items-center gap-4 px-2 sm:px-3 py-4 last:border-0 hover:bg-[#fba500]/5 has-checked:bg-[#fba500]/5 has-checked:text-stone-900 cursor-pointer transition-colors text-stone-600';
+  'flex items-center gap-4 px-2 sm:px-3 py-4 last:border-0 hover:bg-[#ffd166]/5 has-checked:bg-[#ffd166]/5 has-checked:text-white cursor-pointer transition-colors text-white/85';
 
 export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => {
   const [step, setStep] = useState(0);
@@ -118,13 +118,13 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
   if (submitted) {
     return (
       <div className="text-center py-10 space-y-5">
-        <div className="w-16 h-16 rounded-none bg-[#fba500]/15 text-[#fba500] flex items-center justify-center mx-auto">
+        <div className="w-16 h-16 rounded-none bg-[#ffd166]/15 text-[#ffd166] flex items-center justify-center mx-auto">
           <Check className="w-8 h-8 stroke-[2.5]" />
         </div>
-        <h2 className="font-serif text-2xl sm:text-3xl text-stone-900 font-normal">
+        <h2 className="font-serif text-2xl sm:text-3xl text-white font-normal">
           Thank You — Your Assessment Is With Us
         </h2>
-        <p className="text-base text-stone-600 max-w-md mx-auto leading-relaxed">
+        <p className="text-base text-white/85 max-w-md mx-auto leading-relaxed">
           Thank you{contact.firstName ? `, ${contact.firstName}` : ''}. Your travel assessment
           has been received. A dedicated travel specialist will reach out within one business
           day with personalised recommendations.
@@ -150,14 +150,14 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
       {/* Progress */}
       <div className="pt-2">
         <div className="flex items-center justify-between gap-4 mb-2.5">
-          <p className="text-[10px] sm:text-[11px] tracking-[0.24em] uppercase text-stone-500 font-semibold">
-            Step <span className="text-[#e69500]">{step + 1}</span> / {totalSteps}
+          <p className="text-[10px] sm:text-[11px] tracking-[0.24em] uppercase text-white/75 font-semibold">
+            Step <span className="text-[#ffd166]">{step + 1}</span> / {totalSteps}
           </p>
           <p className="text-[10px] sm:text-[11px] tracking-[0.18em] uppercase text-stone-400">
             {Math.round(progress)}% Complete
           </p>
         </div>
-        <div className="h-px bg-stone-300">
+        <div className="h-px bg-white/25">
           <div
             className="h-[3px] -mt-[1px] bg-gradient-to-r from-[#ffd166] via-[#fba500] to-[#e69500] transition-all duration-500"
             style={{ width: `${progress}%` }}
@@ -167,7 +167,7 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
 
       <div
         key={step}
-        className="animate-in fade-in slide-in-from-right-1 duration-300 divide-y divide-stone-200"
+        className="animate-in fade-in slide-in-from-right-1 duration-300 divide-y divide-white/15"
       >
         {currentQuestions.map((q, index) => (
           <div
@@ -175,12 +175,12 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
             className="py-7 flex flex-col gap-4"
           >
             <label htmlFor={`question-${q.id}`} className="flex items-start gap-5 sm:gap-7">
-              <span className="font-serif italic text-2xl sm:text-3xl text-[#fba500]/90 font-light leading-none w-10 sm:w-12 shrink-0 select-none">
+              <span className="font-serif italic text-2xl sm:text-3xl text-[#ffd166]/90 font-light leading-none w-10 sm:w-12 shrink-0 select-none">
                 {String(offset + index + 1).padStart(2, '0')}
               </span>
-              <span className="font-serif text-xl sm:text-2xl text-stone-900 tracking-tight leading-snug">
+              <span className="font-serif text-xl sm:text-2xl text-white tracking-tight leading-snug">
                 {q.title}
-                {q.required && <span className="text-[#e69500]"> *</span>}
+                {q.required && <span className="text-[#ffd166]"> *</span>}
               </span>
             </label>
 
@@ -239,7 +239,7 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
 
         {isFinal && (
           <div className=" pt-6 mt-2">
-            <p className="text-[11px] tracking-[0.22em] text-[#fba500] uppercase font-semibold mb-4 font-sans">
+            <p className="text-[11px] tracking-[0.22em] text-[#ffd166] uppercase font-semibold mb-4 font-sans">
               Almost Done — Your Details
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -314,12 +314,12 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
       </div>
 
       {/* Navigation */}
-      <div className={`pt-2 border-0 ${isFinal ? '' : 'border-t'} border-stone-200 flex items-center justify-between gap-3`}>
+      <div className={`pt-2 border-0 ${isFinal ? '' : 'border-t'} border-white/15 flex items-center justify-between gap-3`}>
         {step > 0 ? (
           <button
             type="button"
             onClick={goBack}
-            className="inline-flex items-center gap-1.5 text-sm text-stone-500 hover:text-stone-900 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-sm text-white/75 hover:text-white transition-colors cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>Back</span>
@@ -332,7 +332,7 @@ export const AssessmentWizard: React.FC<AssessmentWizardProps> = ({ steps }) => 
           <button
             type="button"
             onClick={goNext}
-            className="inline-flex items-center gap-1.5 px-7 py-3 bg-[#3f3f3f] hover:bg-[#2f2f2f] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase rounded-none transition-all cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-7 py-3 border border-white/30 hover:border-[#ffd166] hover:text-[#ffd166] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase rounded-none transition-all cursor-pointer"
           >
             <span>Next Step</span>
             <ArrowRight className="w-4 h-4" />

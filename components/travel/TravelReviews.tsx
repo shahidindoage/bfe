@@ -27,18 +27,18 @@ export const TravelReviews: React.FC = () => {
   if (!active) return null;
 
   return (
-    <section id="reviews" className="scroll-mt-[132px] relative overflow-hidden bg-[#3f3f3f] py-20 sm:py-24 lg:py-28">
+    <section id="reviews" className="scroll-mt-[132px] relative overflow-hidden bg-[#595959] py-20 sm:py-24 lg:py-28">
       <div
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[320px] bg-[#fba500]/10 rounded-full blur-[130px] pointer-events-none"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[320px] bg-[#ffd166]/10 rounded-full blur-[130px] pointer-events-none"
         aria-hidden="true"
       />
       <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center">
         <div className="flex items-center justify-center gap-3 mb-5">
-          <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
-          <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold text-[#fba500] uppercase font-sans">
+          <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
+          <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold text-[#ffd166] uppercase font-sans">
             Guest Reviews
           </span>
-          <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
+          <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
         </div>
 
         <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl tracking-tight text-white leading-[1.12]">
@@ -48,7 +48,7 @@ export const TravelReviews: React.FC = () => {
         <div key={active.id} className="mt-10">
           <span
             aria-hidden="true"
-            className="block font-serif text-5xl leading-none text-[#fba500]/60 select-none"
+            className="block font-serif text-5xl leading-none text-[#ffd166]/60 select-none"
           >
             &ldquo;
           </span>

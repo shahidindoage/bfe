@@ -50,7 +50,7 @@ export const TravelStickyCta: React.FC = () => {
   return (
     <div
       aria-hidden={!visible}
-      className={`fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#3f3f3f]/95 backdrop-blur-md transition-all duration-500 motion-reduce:transition-none ${
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#595959]/95 backdrop-blur-md transition-all duration-500 motion-reduce:transition-none ${
         visible
           ? 'visible translate-y-0 opacity-100 shadow-[0_-16px_40px_-34px_rgba(63,63,63,0.6)]'
           : 'invisible translate-y-full opacity-0'
@@ -60,7 +60,7 @@ export const TravelStickyCta: React.FC = () => {
         <Link
           href="/create-the-bucketlist"
           aria-label="Create your bucket list"
-          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/5 text-[#fba500] transition-colors hover:border-[#fba500] hover:text-[#ffd166] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/5 text-[#ffd166] transition-colors hover:border-[#fba500] hover:text-[#ffd166] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
         >
           <Star className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
         </Link>

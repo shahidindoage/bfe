@@ -13,7 +13,7 @@ const ListEntry: React.FC<{ text: string }> = ({ text }) => {
     <>
       {hasLabel ? (
         <>
-          <span className="font-semibold text-[#081726]">{text.slice(0, separator)}:</span>{' '}
+          <span className="font-semibold text-white">{text.slice(0, separator)}:</span>{' '}
           {text.slice(separator + 2)}
         </>
       ) : (
@@ -63,10 +63,10 @@ export const FaqSection2: React.FC = () => {
   }, [activeTab]);
 
   return (
-    <section className="py-24 sm:py-32 lg:py-36 bg-[#f0f0f0] border-t border-stone-200/80 relative overflow-hidden">
+    <section className="py-24 sm:py-32 lg:py-36 bg-[#686868] border-t border-white/10 relative overflow-hidden">
       {/* Delicate ambient gold & warm glows */}
-      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#fba500]/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/3 left-0 w-[450px] h-[450px] bg-stone-300/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#ffd166]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/3 left-0 w-[450px] h-[450px] bg-white/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
         {/* Editorial Section Header */}
@@ -74,21 +74,21 @@ export const FaqSection2: React.FC = () => {
           <div>
             {/* Gold Kicker */}
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Travel Planning FAQs
               </span>
             </div>
 
             {/* Heading */}
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#081726] leading-[1.08]">
-              Frequently Asked <span className="italic font-normal text-[#fba500]">Questions</span>
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
+              Frequently Asked <span className="italic font-normal text-[#ffd166]">Questions</span>
             </h2>
           </div>
 
           {/* Right Description */}
           <div className="max-w-sm md:text-right">
-            <p className="text-xs sm:text-[13px] font-sans text-stone-500 font-light leading-relaxed">
+            <p className="text-xs sm:text-[13px] font-sans text-white/90 font-light leading-relaxed">
               Clear answers, bespoke arrangements, and transparent guidance to help you plan your journey with effortless confidence.
             </p>
           </div>
@@ -110,11 +110,11 @@ export const FaqSection2: React.FC = () => {
                 className={`inline-flex items-center gap-2 px-5 py-2.5  border text-[11px] sm:text-xs font-semibold tracking-widest uppercase font-sans transition-all cursor-pointer ${
                   isActive
                     ? 'bg-[#fba500] border-[#fba500] text-[#081726] shadow-md'
-                    : 'border-stone-200 text-stone-500 hover:border-[#fba500]/60 hover:text-[#fba500] bg-white/60'
+                    : 'border-white/25 text-white/85 hover:border-[#ffd166]/80 hover:text-[#ffd166] bg-white/5'
                 }`}
               >
                 <span>{tab.label}</span>
-                <span className={`text-[9px] ${isActive ? 'text-[#081726]/70' : 'text-stone-400'}`}>
+                <span className={`text-[9px] ${isActive ? 'text-[#081726]/70' : 'text-white/60'}`}>
                   {tab.count}
                 </span>
               </button>
@@ -131,10 +131,10 @@ export const FaqSection2: React.FC = () => {
             return (
               <div
                 key={item.id}
-                className={`bg-[#f3f3f3] border  transition-all duration-300 overflow-hidden ${
+                className={`bg-white/5 border transition-all duration-300 overflow-hidden ${
                   isOpen
-                    ? 'border-[#fba500]/60 shadow-[0_10px_30px_rgba(251,165,0,0.12)] ring-1 ring-[#fba500]/20'
-                    : 'border-stone-200/80 hover:border-stone-300 shadow-[0_2px_12px_rgba(0,0,0,0.02)]'
+                    ? 'border-[#ffd166]/70 shadow-[0_10px_30px_rgba(0,0,0,0.2)] ring-1 ring-[#ffd166]/20'
+                    : 'border-white/15 hover:border-white/35 shadow-[0_2px_12px_rgba(0,0,0,0.1)]'
                 }`}
               >
                 <button
@@ -143,10 +143,10 @@ export const FaqSection2: React.FC = () => {
                   className="w-full px-6 py-5 sm:px-8 sm:py-6 text-left flex items-center justify-between gap-6 cursor-pointer group"
                 >
                   <div className="flex items-center gap-4 sm:gap-6 flex-1 min-w-0">
-                    <span className="font-serif text-xs sm:text-sm tracking-wider text-[#fba500] font-medium shrink-0 select-none">
+                    <span className="font-serif text-xs sm:text-sm tracking-wider text-[#ffd166] font-medium shrink-0 select-none">
                       {itemNumber}
                     </span>
-                    <span className="font-serif text-lg sm:text-xl lg:text-2xl text-[#081726] group-hover:text-[#e69500] transition-colors leading-snug tracking-tight">
+                    <span className="font-serif text-lg sm:text-xl lg:text-2xl text-white group-hover:text-[#ffd166] transition-colors leading-snug tracking-tight">
                       {item.question}
                     </span>
                   </div>
@@ -154,8 +154,8 @@ export const FaqSection2: React.FC = () => {
                   <span
                     className={`w-9 h-9 sm:w-10 sm:h-10 rounded-none border bg-transparent hover:bg-transparent flex items-center justify-center shrink-0 transition-all duration-300 ${
                       isOpen
-                        ? 'border-[#fba500] text-[#fba500]'
-                        : 'border-stone-200 text-stone-400 group-hover:border-[#fba500] group-hover:text-[#fba500]'
+                        ? 'border-[#ffd166] text-[#ffd166]'
+                        : 'border-white/25 text-white/70 group-hover:border-[#ffd166] group-hover:text-[#ffd166]'
                     }`}
                   >
                     {isOpen ? (
@@ -167,14 +167,14 @@ export const FaqSection2: React.FC = () => {
                 </button>
 
                 {isOpen && (
-                  <div className="px-6 pb-6 pt-1 sm:px-8 sm:pb-8 sm:pt-2 border-t border-stone-100/80">
+                  <div className="px-6 pb-6 pt-1 sm:px-8 sm:pb-8 sm:pt-2 border-t border-white/10">
                     <div className="pl-0 sm:pl-10 lg:pl-12 space-y-4">
                       {item.blocks.map((block, bIdx) => {
                         if (block.type === 'paragraph') {
                           return (
                             <p
                               key={bIdx}
-                              className="font-sans text-sm sm:text-base lg:text-[17px] text-stone-600 font-light leading-relaxed"
+                              className="font-sans text-sm sm:text-base lg:text-[17px] text-white/85 font-light leading-relaxed"
                             >
                               {block.text}
                             </p>
@@ -182,11 +182,11 @@ export const FaqSection2: React.FC = () => {
                         }
                         if (block.type === 'list') {
                           return (
-                            <ul key={bIdx} className="space-y-2 text-stone-600 font-light pl-4 sm:pl-5">
+                            <ul key={bIdx} className="space-y-2 text-white/85 font-light pl-4 sm:pl-5">
                               {block.items.map((line, lIdx) => (
                                 <li
                                   key={lIdx}
-                                  className="list-disc font-sans text-sm sm:text-base lg:text-[17px] leading-relaxed marker:text-[#fba500]"
+                                  className="list-disc font-sans text-sm sm:text-base lg:text-[17px] leading-relaxed marker:text-[#ffd166]"
                                 >
                                   <ListEntry text={line} />
                                 </li>
@@ -213,7 +213,7 @@ export const FaqSection2: React.FC = () => {
             <span>Show More FAQs</span>
             <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
-          <p className="mt-3 font-sans text-[11px] sm:text-xs text-stone-400 font-light">
+          <p className="mt-3 font-sans text-[11px] sm:text-xs text-white/70 font-light">
             Explore all {FAQ_ITEMS.length} detailed questions and guidance
           </p>
         </div>

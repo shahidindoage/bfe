@@ -91,8 +91,8 @@ export const TravelSectionNav: React.FC = () => {
       aria-label="Itinerary sections"
       className={`sticky z-40 border-y backdrop-blur-md transition-colors duration-300 ${
         compact
-          ? 'top-0 border-white/10 bg-[#3f3f3f]/95 shadow-[0_16px_40px_-30px_rgba(0,0,0,0.9)]'
-          : 'top-[60px] border-stone-200/80 bg-[#ededed]/95 sm:top-[64px]'
+          ? 'top-0 border-white/10 bg-[#595959]/95 shadow-[0_16px_40px_-30px_rgba(0,0,0,0.9)]'
+          : 'top-[60px] border-white/10 bg-[#595959]/95 sm:top-[64px]'
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
@@ -112,8 +112,8 @@ export const TravelSectionNav: React.FC = () => {
                       ? 'text-[#ffd166]'
                       : 'text-stone-400 hover:text-white'
                     : isActive
-                      ? 'text-[#081726]'
-                      : 'text-stone-400 hover:text-[#e69500]'
+                      ? 'text-white'
+                      : 'text-white/65 hover:text-[#ffd166]'
                 }`}
               >
                 {section.label}

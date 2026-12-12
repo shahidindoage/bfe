@@ -3,14 +3,14 @@ import type { TravelItinerary } from '../../lib/travel';
 import { formatTravelPrice } from '../../lib/travel';
 
 const Dot: React.FC = () => (
-  <span aria-hidden="true" className="w-1 h-1 rotate-45 bg-[#fba500]/80" />
+  <span aria-hidden="true" className="w-1 h-1 rotate-45 bg-[#ffd166]/80" />
 );
 
 export const TravelHero: React.FC<{ itinerary: TravelItinerary }> = ({ itinerary }) => {
   const [before, after] = itinerary.title.split(itinerary.titleAccent);
 
   return (
-    <section className="relative overflow-hidden bg-[#3a3a3a] flex items-center min-h-[600px] sm:min-h-[760px]">
+    <section className="relative overflow-hidden bg-[#595959] flex items-center min-h-[600px] sm:min-h-[760px]">
       <div className="absolute inset-0" aria-hidden="true">
         <img
           src={itinerary.heroImage}
@@ -23,11 +23,11 @@ export const TravelHero: React.FC<{ itinerary: TravelItinerary }> = ({ itinerary
 
       <div className="relative z-10 w-full max-w-5xl mx-auto px-5 sm:px-8 pt-32 sm:pt-40 pb-20 sm:pb-24 text-center">
         <div className="flex items-center justify-center gap-3 mb-6">
-          <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
-          <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold uppercase text-[#fba500] font-sans">
+          <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
+          <span className="text-[10px] sm:text-[11px] tracking-[0.32em] font-semibold uppercase text-[#ffd166] font-sans">
             {itinerary.eyebrow}
           </span>
-          <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
+          <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
         </div>
 
         <h1 className="font-serif font-normal text-white tracking-tight leading-[1.05] text-[38px] sm:text-6xl lg:text-[65px] drop-shadow-lg">

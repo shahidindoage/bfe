@@ -15,9 +15,9 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ content }) => {
   const { sections } = content;
 
   return (
-    <div className="bg-[#ededed] pt-[60px] sm:pt-[84px]">
+    <div className="bg-[#686868] pt-[60px] sm:pt-[84px]">
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <section className="relative overflow-hidden bg-[#3a3a3a] pt-20 pb-24 sm:pt-24 sm:pb-32">
+      <section className="relative overflow-hidden bg-[#595959] pt-20 pb-24 sm:pt-24 sm:pb-32">
         <div className="absolute inset-0" aria-hidden="true">
           <img
             src={`https://res.cloudinary.com/dnm6dyuaw/image/upload/v1794056940/Untitled-1.jpg_dmaxg6.jpg`}
@@ -31,8 +31,8 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ content }) => {
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="max-w-3xl">
             <div className="flex items-center gap-3">
-              <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-              <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.32em] text-[#fba500] sm:text-[11px]">
+              <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+              <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.32em] text-[#ffd166] sm:text-[11px]">
                 Your Privacy
               </span>
             </div>
@@ -52,23 +52,23 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ content }) => {
       {/* ── Policy ───────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden py-20 sm:py-24 lg:py-28">
         <div
-          className="pointer-events-none absolute right-0 top-1/4 h-[500px] w-[500px] rounded-full bg-[#fba500]/5 blur-3xl"
+          className="pointer-events-none absolute right-0 top-1/4 h-[500px] w-[500px] rounded-full bg-[#ffd166]/5 blur-3xl"
           aria-hidden="true"
         />
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-          <div className="mb-10 flex flex-wrap items-center gap-x-3 gap-y-2 font-sans text-[10px] font-semibold uppercase tracking-[0.24em] text-[#e69500]">
+          <div className="mb-10 flex flex-wrap items-center gap-x-3 gap-y-2 font-sans text-[10px] font-semibold uppercase tracking-[0.24em] text-[#ffd166]">
             <span>Privacy Policy</span>
             <span className="text-stone-300" aria-hidden="true">
               /
             </span>
-            <a href="#cookie-policy" className="transition-colors hover:text-[#081726]">
+            <a href="#cookie-policy" className="transition-colors hover:text-white">
               Cookie Policy
             </a>
             <span className="text-stone-300" aria-hidden="true">
               /
             </span>
-            <a href="#terms-of-use" className="transition-colors hover:text-[#081726]">
+            <a href="#terms-of-use" className="transition-colors hover:text-white">
               Terms of Use
             </a>
             <span className="ml-auto font-medium tracking-[0.18em] text-stone-400">
@@ -78,8 +78,8 @@ export const PrivacyPage: React.FC<PrivacyPageProps> = ({ content }) => {
 
           <LegalSectionList sections={sections} />
 
-          <div className="mt-16 overflow-hidden rounded-none bg-[#3f3f3f] p-7 text-white sm:p-10">
-            <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-[#fba500]">
+          <div className="mt-16 overflow-hidden rounded-none bg-[#595959] p-7 text-white sm:p-10">
+            <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-[#ffd166]">
               Privacy questions?
             </p>
             <h2 className="mt-4 font-serif text-3xl leading-tight tracking-tight sm:text-4xl">

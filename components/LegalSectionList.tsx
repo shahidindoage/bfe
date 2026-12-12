@@ -8,7 +8,7 @@ const LegalBlocks: React.FC<{ section: LegalSection }> = ({ section }) => (
         return (
           <p
             key={blockIndex}
-            className="font-sans text-sm font-light leading-[1.9] text-stone-600 sm:text-[15px]"
+            className="font-sans text-sm font-light leading-[1.9] text-white/85 sm:text-[15px]"
           >
             {block.text}
           </p>
@@ -19,7 +19,7 @@ const LegalBlocks: React.FC<{ section: LegalSection }> = ({ section }) => (
         return (
           <h3
             key={blockIndex}
-            className="pt-4 font-sans text-[10px] font-semibold uppercase tracking-[0.26em] text-[#e69500] sm:text-[11px]"
+            className="pt-4 font-sans text-[10px] font-semibold uppercase tracking-[0.26em] text-[#ffd166] sm:text-[11px]"
           >
             {block.text}
           </h3>
@@ -32,9 +32,9 @@ const LegalBlocks: React.FC<{ section: LegalSection }> = ({ section }) => (
             {block.items.map((item, itemIndex) => (
               <li
                 key={itemIndex}
-                className="flex gap-4 font-sans text-sm font-light leading-[1.9] text-stone-600 sm:text-[15px]"
+                className="flex gap-4 font-sans text-sm font-light leading-[1.9] text-white/85 sm:text-[15px]"
               >
-                <span className="shrink-0 select-none font-serif text-xs font-medium leading-7 text-[#e69500]">
+                <span className="shrink-0 select-none font-serif text-xs font-medium leading-7 text-[#ffd166]">
                   {String(itemIndex + 1).padStart(2, '0')}
                 </span>
                 <span>{item}</span>
@@ -49,7 +49,7 @@ const LegalBlocks: React.FC<{ section: LegalSection }> = ({ section }) => (
           {block.items.map((item, itemIndex) => (
             <li
               key={itemIndex}
-              className="flex gap-3 font-sans text-sm font-light leading-[1.9] text-stone-600 sm:text-[15px]"
+              className="flex gap-3 font-sans text-sm font-light leading-[1.9] text-white/85 sm:text-[15px]"
             >
               <span
                 className="mt-[11px] h-1.5 w-1.5 shrink-0 rotate-45 bg-[#e69500]"
@@ -72,13 +72,13 @@ export const LegalSectionList: React.FC<{ sections: LegalSection[] }> = ({
       <section
         key={section.id}
         id={section.id}
-        className="scroll-mt-28 border-t border-stone-200/80 pt-10 first:border-t-0 first:pt-0"
+        className="scroll-mt-28 border-t border-white/15 pt-10 first:border-t-0 first:pt-0"
       >
         <div className="flex items-baseline gap-4">
-          <span className="shrink-0 select-none font-serif text-xs font-medium tracking-wider text-[#e69500] sm:text-sm">
+          <span className="shrink-0 select-none font-serif text-xs font-medium tracking-wider text-[#ffd166] sm:text-sm">
             {String(index + 1).padStart(2, '0')}
           </span>
-          <h2 className="font-serif text-2xl leading-snug tracking-tight text-[#081726] sm:text-3xl">
+          <h2 className="font-serif text-2xl leading-snug tracking-tight text-white sm:text-3xl">
             {section.title}
           </h2>
         </div>

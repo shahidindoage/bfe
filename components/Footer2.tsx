@@ -48,7 +48,7 @@ export const Footer2: React.FC = () => {
   return (
     <footer
       onClick={handleFooterLink}
-      className="relative bg-[#808080] text-stone-200 pt-16 sm:pt-20 pb-12 font-sans border-t border-white/10 overflow-hidden"
+      className={`relative ${!route.startsWith('/admin') ? 'bg-[#595959]' : 'bg-[#808080]'} text-stone-200 pt-16 sm:pt-20 pb-12 font-sans border-t border-white/10 overflow-hidden`}
     >
       {/* Background world map watermark overlay */}
    

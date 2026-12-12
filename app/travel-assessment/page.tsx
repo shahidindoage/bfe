@@ -33,9 +33,9 @@ export default async function TravelAssessmentPage() {
   const wizardSteps = steps.length > 0 ? steps : [[]];
 
   return (
-    <div className="bg-[#f0f0f0] pt-[60px] sm:pt-[84px]">
+    <div className="bg-[#686868] pt-[60px] sm:pt-[84px]">
       {/* Page hero */}
-      <section className="relative overflow-hidden bg-[#3a3a3a] pt-20 pb-16 sm:pt-24 sm:pb-20">
+      <section className="relative overflow-hidden bg-[#595959] pt-20 pb-16 sm:pt-24 sm:pb-20">
         <div className="absolute inset-0 z-0">
           <img
             src="https://res.cloudinary.com/dnm6dyuaw/image/upload/v1794056940/Untitled-1.jpg_dmaxg6.jpg"
@@ -48,8 +48,8 @@ export default async function TravelAssessmentPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[1px] bg-[#fba500]" />
-            <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+            <span className="w-8 h-[1px] bg-[#ffd166]" />
+            <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
               Bespoke Journey Design
             </span>
           </div>

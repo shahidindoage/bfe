@@ -102,10 +102,10 @@ const Kicker: React.FC<{ children: React.ReactNode; center?: boolean; onDark?: b
   onDark = false,
 }) => (
   <div className={`flex items-center gap-3 ${center ? 'justify-center' : ''}`}>
-    <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
+    <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
     <span
       className={`font-sans text-[10px] uppercase tracking-[0.32em] font-semibold sm:text-[11px] ${
-        onDark ? 'text-[#ffd166]' : 'text-[#fba500]'
+        onDark ? 'text-[#ffd166]' : 'text-[#ffd166]'
       }`}
     >
       {children}
@@ -122,7 +122,7 @@ const SectionHeading: React.FC<{
     <Kicker onDark={onDark}>{kicker}</Kicker>
     <h2
       className={`mt-5 font-serif text-3xl leading-[1.14] tracking-tight sm:text-4xl lg:text-[46px] ${
-        onDark ? 'text-white' : 'text-[#081726]'
+        onDark ? 'text-white' : 'text-white'
       }`}
     >
       {children}
@@ -134,13 +134,13 @@ export const AboutPage: React.FC = () => {
   const { openPlanner } = useSite();
 
   return (
-    <div className="bg-[#f0f0f0] pt-[60px] sm:pt-[84px]">
+    <div className="bg-[#686868] pt-[60px] sm:pt-[84px]">
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <section className="relative overflow-hidden bg-[#3a3a3a] pt-20 pb-24 sm:pt-24 sm:pb-32">
+      <section className="relative overflow-hidden bg-[#595959] pt-20 pb-24 sm:pt-24 sm:pb-32">
         <div className="absolute inset-0" aria-hidden="true">
           <img src={HERO_IMAGE} alt="" className="h-full w-full object-cover opacity-55" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#2f2f2f]/95 via-[#2f2f2f]/70 to-[#2f2f2f]/25" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#3a3a3a] via-transparent to-black/25" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#595959] via-transparent to-black/25" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
@@ -160,67 +160,67 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* ── 02 · Who we are ──────────────────────────────────────────────── */}
-      <section id="who-we-are" className="scroll-mt-[120px] py-20 sm:py-24 lg:py-28">
+      <section id="who-we-are" className="scroll-mt-[120px] border-t border-white/10 py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="order-2 lg:order-1 lg:col-span-5">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-none bg-stone-200 sm:aspect-[16/10] lg:aspect-[4/5] lg:rounded-none">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-none border border-white/15 bg-white/10 sm:aspect-[16/10] lg:aspect-[4/5] lg:rounded-none">
                 <img
                   src="/travel/tajikistan.jpg"
                   alt="An alpine lake beneath the Fann Mountains at first light"
                   loading="lazy"
                   className="h-full w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#3f3f3f]/35 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#595959]/35 via-transparent to-transparent" />
               </div>
             </div>
 
             <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">
               <SectionHeading kicker="Who We Are">
-                Curated by <span className="italic text-[#fba500]">seasoned</span> travellers
+                Curated by <span className="italic text-[#ffd166]">seasoned</span> travellers
               </SectionHeading>
 
-              <p className="mt-7 text-[15px] font-light leading-[1.95] text-stone-700 sm:text-[17px]">
+              <p className="mt-7 text-[15px] font-light leading-[1.95] text-white/90 sm:text-[17px]">
                 We curate bespoke travel experiences, to help travellers create unforgettable
                 holidays. Itineraries crafted with passion, curated by seasoned travellers —
                 making sure your every trip feels personal and memorable.
               </p>
 
-              <p className="mt-5 text-sm font-light leading-[1.95] text-stone-600 sm:text-[15px]">
+              <p className="mt-5 text-sm font-light leading-[1.95] text-white/85 sm:text-[15px]">
                 As part of The Independent Travel Consultants, we provide full financial
                 protection on every booking, giving our clients complete peace of mind. Our
                 one-of-a-kind collaboration with travel-preneurs and influencers alters the
                 experience of a vacation for you.
               </p>
 
-              <dl className="mt-9 divide-y divide-stone-200/90 border-t border-stone-200/90">
+              <dl className="mt-9 divide-y divide-white/15 border-t border-white/15">
                 <div className="grid gap-1 py-4 sm:grid-cols-[150px_minmax(0,1fr)] sm:gap-6">
-                  <dt className="text-[10px] uppercase tracking-[0.22em] font-semibold text-[#e69500]">
+                  <dt className="text-[10px] uppercase tracking-[0.22em] font-semibold text-[#ffd166]">
                     Protection
                   </dt>
-                  <dd className="text-[13px] font-light leading-relaxed text-stone-600">
+                  <dd className="text-[13px] font-light leading-relaxed text-white/85">
                     Full financial protection on every booking, through The Independent Travel
                     Consultants.
                   </dd>
                 </div>
                 <div className="grid gap-1 py-4 sm:grid-cols-[150px_minmax(0,1fr)] sm:gap-6">
-                  <dt className="text-[10px] uppercase tracking-[0.22em] font-semibold text-[#e69500]">
+                  <dt className="text-[10px] uppercase tracking-[0.22em] font-semibold text-[#ffd166]">
                     Collaborations
                   </dt>
-                  <dd className="text-[13px] font-light leading-relaxed text-stone-600">
+                  <dd className="text-[13px] font-light leading-relaxed text-white/85">
                     Selected partnerships with travel-preneurs and creators who open doors a
                     standard itinerary cannot.
                   </dd>
                 </div>
               </dl>
 
-              <p className="mt-7 text-[13px] font-light leading-[1.9] text-stone-500">
+              <p className="mt-7 text-[13px] font-light leading-[1.9] text-white/70">
                 Let’s chat about your next holiday — WhatsApp us at{' '}
                 <a
                   href={whatsappLink()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#081726] underline decoration-[#fba500]/60 underline-offset-4 transition-colors hover:text-[#e69500]"
+                  className="text-white underline decoration-[#ffd166]/60 underline-offset-4 transition-colors hover:text-[#ffd166]"
                 >
                   {CONTACT.phoneDisplay}
                 </a>
@@ -230,7 +230,7 @@ export const AboutPage: React.FC = () => {
                     'A conversation about my next journey',
                     'Hello Beyond Forever Earth, I would like to talk about my next holiday.'
                   )}
-                  className="text-[#081726] underline decoration-[#fba500]/60 underline-offset-4 transition-colors hover:text-[#e69500]"
+                  className="text-white underline decoration-[#ffd166]/60 underline-offset-4 transition-colors hover:text-[#ffd166]"
                 >
                   {CONTACT.email}
                 </a>
@@ -244,7 +244,7 @@ export const AboutPage: React.FC = () => {
       {/* ── 03 · What we do ────────────────────────────────────────── */}
       <section
         id="what-we-do"
-        className="relative scroll-mt-[120px] overflow-hidden bg-[#3f3f3f] py-20 sm:py-24 lg:py-28"
+        className="relative scroll-mt-[120px] overflow-hidden bg-[#595959] py-20 sm:py-24 lg:py-28"
       >
         <div className="absolute inset-0" aria-hidden="true">
           <img
@@ -253,9 +253,9 @@ export const AboutPage: React.FC = () => {
             loading="lazy"
             className="h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-[#3f3f3f]/75" />
-          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#3f3f3f] via-[#3f3f3f]/60 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#3f3f3f] via-[#3f3f3f]/60 to-transparent" />
+          <div className="absolute inset-0 bg-[#595959]/75" />
+          <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#595959] via-[#595959]/60 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#595959] via-[#595959]/60 to-transparent" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
@@ -277,7 +277,7 @@ export const AboutPage: React.FC = () => {
                 key={item.number}
                 className="grid gap-2 py-7 sm:grid-cols-[48px_minmax(0,0.85fr)_minmax(0,1.15fr)] sm:gap-8"
               >
-                <span className="font-serif text-sm italic text-[#fba500]">{item.number}</span>
+                <span className="font-serif text-sm italic text-[#ffd166]">{item.number}</span>
                 <h3 className="font-serif text-xl leading-snug tracking-tight text-white sm:text-[22px]">
                   {item.title}
                 </h3>
@@ -304,15 +304,15 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* ── 04 · Who it’s for ────────────────────────────────────────────── */}
-      <section id="who-are-we-for" className="scroll-mt-[120px] py-20 sm:py-24 lg:py-28">
+      <section id="who-are-we-for" className="scroll-mt-[120px] border-t border-white/10 py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-4">
               <SectionHeading kicker="Who It’s For">
                 AI gives you information. We give you{' '}
-                <span className="italic text-[#fba500]">decisions.</span>
+                <span className="italic text-[#ffd166]">decisions.</span>
               </SectionHeading>
-              <p className="mt-6 max-w-sm text-sm font-light leading-[1.9] text-stone-600">
+              <p className="mt-6 max-w-sm text-sm font-light leading-[1.9] text-white/85">
                 There’s a difference between knowing a place exists and knowing whether it
                 belongs on your trip, in your sequence, at your pace — before you waste money
                 booking it in the wrong order.
@@ -320,17 +320,17 @@ export const AboutPage: React.FC = () => {
             </div>
 
             <div className="lg:col-span-7 lg:col-start-6">
-              <p className="text-[10px] uppercase tracking-[0.28em] font-semibold text-[#e69500] sm:text-[11px]">
+              <p className="text-[10px] uppercase tracking-[0.28em] font-semibold text-[#ffd166] sm:text-[11px]">
                 This is for you if…
               </p>
 
-              <ul className="mt-4 divide-y divide-stone-200/90 border-t border-stone-200/90">
+              <ul className="mt-4 divide-y divide-white/15 border-t border-white/15">
                 {FOR_YOU_IF.map((item, index) => (
                   <li key={item} className="flex gap-5 py-5">
-                    <span className="mt-0.5 font-serif text-xs italic text-[#e69500]/80">
+                    <span className="mt-0.5 font-serif text-xs italic text-[#ffd166]/80">
                       {String(index + 1).padStart(2, '0')}
                     </span>
-                    <span className="text-sm font-light leading-[1.8] text-stone-600 sm:text-[15px]">
+                    <span className="text-sm font-light leading-[1.8] text-white/85 sm:text-[15px]">
                       {item}
                     </span>
                   </li>
@@ -344,14 +344,14 @@ export const AboutPage: React.FC = () => {
       {/* ── 05 · What to expect ──────────────────────────────────────────── */}
       <section
         id="what-to-expect"
-        className="scroll-mt-[120px] bg-[#f3f3f3] py-20 sm:py-24 lg:py-28"
+        className="scroll-mt-[120px] border-t border-white/10 bg-[#686868] py-20 sm:py-24 lg:py-28"
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl">
             <SectionHeading kicker="What To Expect">
-              What you receive, <span className="italic text-[#fba500]">before you go</span>
+              What you receive, <span className="italic text-[#ffd166]">before you go</span>
             </SectionHeading>
-            <p className="mt-5 text-sm font-light leading-[1.9] text-stone-600 sm:text-[15px]">
+            <p className="mt-5 text-sm font-light leading-[1.9] text-white/85 sm:text-[15px]">
               Five deliverables, prepared for your trip specifically — the architecture behind the
               itinerary, not decoration around it.
             </p>
@@ -359,15 +359,15 @@ export const AboutPage: React.FC = () => {
 
           <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-7">
-              <div className="divide-y divide-stone-300/60 border-y border-stone-300/60">
+              <div className="divide-y divide-white/15 border-y border-white/15">
                 {TO_EXPECT.map((item) => (
                   <div key={item.number} className="grid gap-1 py-5 sm:grid-cols-[48px_minmax(0,1fr)] sm:gap-6">
-                    <span className="font-serif text-sm italic text-[#e69500]">{item.number}</span>
+                    <span className="font-serif text-sm italic text-[#ffd166]">{item.number}</span>
                     <div>
-                      <h3 className="font-serif text-lg leading-snug tracking-tight text-[#081726] sm:text-xl">
+                      <h3 className="font-serif text-lg leading-snug tracking-tight text-white sm:text-xl">
                         {item.title}
                       </h3>
-                      <p className="mt-1 text-[13px] font-light leading-relaxed text-stone-600 sm:text-sm">
+                      <p className="mt-1 text-[13px] font-light leading-relaxed text-white/85 sm:text-sm">
                         {item.copy}
                       </p>
                     </div>
@@ -375,21 +375,21 @@ export const AboutPage: React.FC = () => {
                 ))}
               </div>
 
-              <p className="mt-7 text-xs font-light italic leading-relaxed text-stone-500">
+              <p className="mt-7 text-xs font-light italic leading-relaxed text-white/70">
                 Please note, there is no fee to submit a travel query. We shall reach out after
                 reviewing your travel query.
               </p>
             </div>
 
             <div className="lg:col-span-4 lg:col-start-9">
-              <div className="relative h-[260px] overflow-hidden rounded-none bg-stone-200 sm:h-[340px] lg:h-full lg:min-h-[420px] lg:rounded-none">
+              <div className="relative h-[260px] overflow-hidden rounded-none border border-white/15 bg-white/10 sm:h-[340px] lg:h-full lg:min-h-[420px] lg:rounded-none">
                 <img
                   src="/travel/kyrgyzstan.jpg"
                   alt="Yurts on a lakeside meadow beneath snow-covered peaks"
                   loading="lazy"
                   className="h-full w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#3f3f3f]/30 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#595959]/30 via-transparent to-transparent" />
               </div>
             </div>
           </div>
@@ -397,29 +397,29 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* ── 06 · How we work ─────────────────────────────────────────────── */}
-      <section id="how-we-work" className="scroll-mt-[120px] py-20 sm:py-24 lg:py-28">
+      <section id="how-we-work" className="scroll-mt-[120px] border-t border-white/10 py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl">
             <SectionHeading kicker="How We Work">
-              Six steps, <span className="italic text-[#fba500]">one considered journey</span>
+              Six steps, <span className="italic text-[#ffd166]">one considered journey</span>
             </SectionHeading>
-            <p className="mt-5 text-sm font-light leading-[1.9] text-stone-600 sm:text-[15px]">
+            <p className="mt-5 text-sm font-light leading-[1.9] text-white/85 sm:text-[15px]">
               From the first conversation to the flight home — exactly how the work moves.
             </p>
           </div>
 
           <ol className="mt-12 grid gap-x-14 gap-y-9 sm:grid-cols-2">
             {HOW_WE_WORK.map((step) => (
-              <li key={step.number} className="border-t border-stone-200/90 pt-5">
+              <li key={step.number} className="border-t border-white/15 pt-5">
                 <div className="flex items-baseline gap-4">
-                  <span className="font-serif text-xs italic text-[#e69500]/80">
+                  <span className="font-serif text-xs italic text-[#ffd166]/80">
                     {step.number}
                   </span>
-                  <h3 className="font-serif text-xl leading-snug tracking-tight text-[#081726] sm:text-[22px]">
+                  <h3 className="font-serif text-xl leading-snug tracking-tight text-white sm:text-[22px]">
                     {step.title}
                   </h3>
                 </div>
-                <p className="mt-2 max-w-md text-[13px] font-light leading-[1.8] text-stone-600 sm:text-sm">
+                <p className="mt-2 max-w-md text-[13px] font-light leading-[1.8] text-white/85 sm:text-sm">
                   {step.copy}
                 </p>
               </li>
@@ -429,9 +429,9 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* ── Closing — the single call to action ──────────────────────────── */}
-      <section className="relative overflow-hidden bg-[#3f3f3f] py-20 sm:py-24 lg:py-28">
+      <section className="relative overflow-hidden bg-[#595959] py-20 sm:py-24 lg:py-28">
         <div
-          className="pointer-events-none absolute left-1/2 top-0 h-[320px] w-[680px] -translate-x-1/2 rounded-full bg-[#fba500]/10 blur-[130px]"
+          className="pointer-events-none absolute left-1/2 top-0 h-[320px] w-[680px] -translate-x-1/2 rounded-full bg-[#ffd166]/10 blur-[130px]"
           aria-hidden="true"
         />
         <div className="relative z-10 mx-auto max-w-3xl px-5 text-center sm:px-8">
@@ -451,7 +451,7 @@ export const AboutPage: React.FC = () => {
             <Link
               type="button"
            href={`/enquiry`}
-              className="group inline-flex items-center justify-center gap-2.5 rounded-none bg-gradient-to-r from-[#ffd166] via-[#fba500] to-[#e69500] px-8 py-3.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#081726] shadow-[0_8px_20px_-10px_rgba(251,165,0,0.7)] transition-all hover:from-[#ffd166] hover:via-[#e69500] hover:to-[#fba500] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166] focus-visible:ring-offset-2 focus-visible:ring-offset-[#3f3f3f] sm:text-xs"
+              className="group inline-flex items-center justify-center gap-2.5 rounded-none bg-gradient-to-r from-[#ffd166] via-[#fba500] to-[#e69500] px-8 py-3.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#081726] shadow-[0_8px_20px_-10px_rgba(251,165,0,0.7)] transition-all hover:from-[#ffd166] hover:via-[#e69500] hover:to-[#fba500] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166] focus-visible:ring-offset-2 focus-visible:ring-offset-[#595959] sm:text-xs"
             >
               <span>Travel Quote</span>
               <ArrowRight
@@ -465,7 +465,7 @@ export const AboutPage: React.FC = () => {
             Or write to{' '}
             <a
               href={mailtoLink('Travel query', 'Hello Beyond Forever Earth, I would like to plan a journey.')}
-              className="text-stone-300 underline decoration-[#fba500]/50 underline-offset-4 transition-colors hover:text-[#ffd166]"
+              className="text-stone-300 underline decoration-[#ffd166]/50 underline-offset-4 transition-colors hover:text-[#ffd166]"
             >
               {CONTACT.email}
             </a>

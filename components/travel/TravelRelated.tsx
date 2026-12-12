@@ -23,21 +23,21 @@ export const TravelRelated: React.FC<{ currentSlug: string }> = ({ currentSlug }
   return (
     <section
       id="related"
-      className="scroll-mt-[132px] relative overflow-hidden bg-[#ededed] py-20 sm:py-24 lg:py-28 border-t border-stone-200/70"
+      className="scroll-mt-[132px] relative overflow-hidden bg-[#686868] py-20 sm:py-24 lg:py-28 border-t border-white/15"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between mb-12 sm:mb-16">
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Other Itineraries
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#081726] leading-[1.08]">
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
               You might also{' '}
-              <span className="italic font-normal text-[#fba500]">like</span>
+              <span className="italic font-normal text-[#ffd166]">like</span>
             </h2>
           </div>
 
@@ -55,7 +55,7 @@ export const TravelRelated: React.FC<{ currentSlug: string }> = ({ currentSlug }
                 type="button"
                 onClick={() => scrollSlider(-1)}
                 aria-label="Previous itineraries"
-                className="flex h-9 w-9 items-center justify-center rounded-none border border-stone-300 bg-white text-stone-600 transition hover:border-[#fba500] hover:text-[#e69500] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
+                className="flex h-9 w-9 items-center justify-center rounded-none border border-white/25 bg-white/5 text-white/85 transition hover:border-[#fba500] hover:text-[#ffd166] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -63,7 +63,7 @@ export const TravelRelated: React.FC<{ currentSlug: string }> = ({ currentSlug }
                 type="button"
                 onClick={() => scrollSlider(1)}
                 aria-label="Next itineraries"
-                className="flex h-9 w-9 items-center justify-center rounded-none border border-stone-300 bg-white text-stone-600 transition hover:border-[#fba500] hover:text-[#e69500] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
+                className="flex h-9 w-9 items-center justify-center rounded-none border border-white/25 bg-white/5 text-white/85 transition hover:border-[#fba500] hover:text-[#ffd166] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500]"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>

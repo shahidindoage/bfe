@@ -81,18 +81,18 @@ export const TestimonialsSection2: React.FC = () => {
   const current = TESTIMONIALS_DATA[displayIndex];
 
   return (
-    <section id="journal" className="py-24 sm:py-32 lg:py-36 bg-[#808080] relative overflow-hidden" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>
+    <section id="journal" className="py-24 sm:py-32 lg:py-36 bg-[#595959] relative overflow-hidden" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>
       {/* Subtle ambient luxury glows */}
 
        <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
-        <div className="absolute -left-32 top-10 h-[380px] w-[380px] rounded-full border border-[#081726]/[0.2]" />
-        <div className="absolute -left-12 top-40 h-[180px] w-[180px] rounded-full border border-[#8a6a35]/15" />
-        <div className="absolute bottom-[-24%] left-[18%] h-[560px] w-[560px] rounded-full border border-[#081726]/[0.12]" />
-        <div className="absolute right-[-14%] top-1/2 h-[780px] w-[780px] -translate-y-1/2 rounded-full bg-[#c8c8c8]/70 blur-[100px]" />
-        <div className="absolute left-[-8%] top-1/2 h-[420px] w-[420px] -translate-y-1/2 rounded-full bg-white/10 blur-[110px]" />
-        <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-[#c8c8c8]/40 to-transparent" />
+        <div className="absolute -left-32 top-10 h-[380px] w-[380px] rounded-full border border-white/15" />
+        <div className="absolute -left-12 top-40 h-[180px] w-[180px] rounded-full border border-[#ffd166]/25" />
+        <div className="absolute bottom-[-24%] left-[18%] h-[560px] w-[560px] rounded-full border border-white/10" />
+        <div className="absolute right-[-14%] top-1/2 h-[780px] w-[780px] -translate-y-1/2 rounded-full bg-white/10 blur-[100px]" />
+        <div className="absolute left-[-8%] top-1/2 h-[420px] w-[420px] -translate-y-1/2 rounded-full bg-[#ffd166]/10 blur-[110px]" />
+        <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-black/15 to-transparent" />
       </div>
-      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#fba500]/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#ffd166]/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-1/4 left-0 w-[450px] h-[450px] bg-white/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
@@ -101,21 +101,21 @@ export const TestimonialsSection2: React.FC = () => {
           <div>
             {/* Gold Kicker */}
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Client Voices
               </span>
             </div>
 
             {/* Heading */}
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
-              What Our <span className="italic font-normal text-[#fba500]">Guests Say</span>
+              What Our <span className="italic font-normal text-[#ffd166]">Guests Say</span>
             </h2>
           </div>
 
           {/* Right Description matching PackagesSection */}
           <div className="max-w-sm md:text-right">
-            <p className="text-xs sm:text-[13px] font-sans text-white/80 font-light leading-relaxed">
+            <p className="text-xs sm:text-[13px] font-sans text-white/90 font-light leading-relaxed">
               Stories of transcendence, seamless choreography, and lifelong memories from our private clients.
             </p>
           </div>
@@ -153,8 +153,8 @@ export const TestimonialsSection2: React.FC = () => {
                 </span>
                 {current.destination && (
                   <>
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#fba500]/70 hidden sm:inline-block" />
-                    <span className="text-[10px] sm:text-[11px] tracking-[0.16em] text-white/60 font-sans hidden sm:inline-block">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#ffd166]/70 hidden sm:inline-block" />
+                    <span className="text-[10px] sm:text-[11px] tracking-[0.16em] text-white/75 font-sans hidden sm:inline-block">
                       {current.destination}
                     </span>
                   </>
@@ -168,7 +168,7 @@ export const TestimonialsSection2: React.FC = () => {
             {/* Active author portrait */}
             <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[380px] lg:ml-auto lg:mr-0 lg:max-w-[360px] xl:max-w-[400px]">
               <div
-                className="absolute -inset-3 rounded-t-full rounded-b-3xl border border-[#fba500]/30"
+                className="absolute -inset-3 rounded-t-full rounded-b-3xl border border-[#ffd166]/40"
                 aria-hidden="true"
               />
               <div className="relative aspect-[4/5] overflow-hidden rounded-t-full rounded-b-3xl bg-white/10 shadow-[0_35px_70px_-35px_rgba(0,0,0,0.55)]">
@@ -185,7 +185,7 @@ export const TestimonialsSection2: React.FC = () => {
                 ))}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                  <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-[#fba500]">
+                  <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-[#ffd166]">
                     {current.author}
                   </p>
                   {current.destination && (
@@ -217,7 +217,7 @@ export const TestimonialsSection2: React.FC = () => {
                   >
                     <span className="transition-colors duration-300">{item.name}</span>
                     <span
-                      className={`block h-[1.5px] bg-[#fba500] mt-1 transition-all duration-300 ease-out origin-left ${
+                      className={`block h-[1.5px] bg-[#ffd166] mt-1 transition-all duration-300 ease-out origin-left ${
                         isActive ? 'w-full opacity-100 scale-x-100' : 'w-full opacity-0 scale-x-0'
                       }`}
                     />

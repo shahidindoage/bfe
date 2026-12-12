@@ -11,7 +11,7 @@ import { setHasSectionNav, setNavHidden } from '../../lib/chrome';
 import { Faq } from './Faq';
 
 const Dot: React.FC = () => (
-  <span aria-hidden="true" className="h-1 w-1 rotate-45 bg-[#fba500]/80" />
+  <span aria-hidden="true" className="h-1 w-1 rotate-45 bg-[#ffd166]/80" />
 );
 
 const Kicker: React.FC<{ children: React.ReactNode; center?: boolean }> = ({
@@ -19,8 +19,8 @@ const Kicker: React.FC<{ children: React.ReactNode; center?: boolean }> = ({
   center = false,
 }) => (
   <div className={`flex items-center gap-3 ${center ? 'justify-center' : ''}`}>
-    <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-    <span className="font-sans text-[10px] uppercase tracking-[0.28em] font-semibold text-[#fba500] sm:text-[11px]">
+    <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+    <span className="font-sans text-[10px] uppercase tracking-[0.28em] font-semibold text-[#ffd166] sm:text-[11px]">
       {children}
     </span>
   </div>
@@ -37,14 +37,14 @@ const SectionHeader: React.FC<{
       <div className="mb-3.5">
         <Kicker>{kicker}</Kicker>
       </div>
-      <h2 className="font-serif text-4xl leading-[1.08] tracking-tight text-[#081726] sm:text-5xl">
+      <h2 className="font-serif text-4xl leading-[1.08] tracking-tight text-white sm:text-5xl">
         {title}
       </h2>
     </div>
 
     {description && (
       <div className="max-w-sm md:text-right">
-        <p className="font-sans text-xs font-light leading-relaxed text-stone-500 sm:text-[13px]">
+        <p className="font-sans text-xs font-light leading-relaxed text-white/75 sm:text-[13px]">
           {description}
         </p>
       </div>
@@ -126,8 +126,8 @@ const SectionNav: React.FC = () => {
       aria-label="Destination sections"
       className={`sticky z-40 border-y transition-colors duration-300 ${
         compact
-          ? 'top-0 border-white/10 bg-[#3f3f3f]/95 shadow-[0_16px_40px_-30px_rgba(0,0,0,0.9)] backdrop-blur-md'
-          : 'top-[60px] border-stone-200/80 bg-[#f0f0f0]/95 backdrop-blur-md sm:top-[64px]'
+          ? 'top-0 border-white/10 bg-[#595959]/95 shadow-[0_16px_40px_-30px_rgba(0,0,0,0.9)] backdrop-blur-md'
+          : 'top-[60px] border-white/10 bg-[#595959]/95 backdrop-blur-md sm:top-[64px]'
       }`}
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
@@ -147,8 +147,8 @@ const SectionNav: React.FC = () => {
                         ? 'text-[#ffd166]'
                         : 'text-stone-400 hover:text-white'
                       : isActive
-                        ? 'text-[#081726]'
-                        : 'text-stone-400 hover:text-[#e69500]'
+                        ? 'text-white'
+                        : 'text-white/65 hover:text-[#ffd166]'
                   }`}
                 >
                   {item.label}
@@ -173,10 +173,10 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
   const [before, after] = content.heroTitle.split(content.heroAccent);
 
   return (
-    <div className="bg-[#f0f0f0]">
+    <div className="bg-[#686868]">
       {/* Hero — mirrors TravelHero */}
       <section
-        className="relative flex items-center overflow-hidden bg-[#3a3a3a]"
+        className="relative flex items-center overflow-hidden bg-[#595959]"
         style={{ minHeight: 'clamp(560px, 70vh, 760px)' }}
       >
         <div className="absolute inset-0" aria-hidden="true">
@@ -187,11 +187,11 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
 
         <div className="relative z-10 mx-auto w-full max-w-5xl px-5 pb-20 pt-32 text-center sm:px-8 sm:pb-24 sm:pt-40">
           <div className="mb-6 flex items-center justify-center gap-3">
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#fba500] sm:text-[11px]">
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#ffd166] sm:text-[11px]">
               {content.heroKicker}
             </span>
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
           </div>
 
           <h1 className="font-serif text-[38px] font-normal leading-[1.05] tracking-tight text-white drop-shadow-lg sm:text-6xl lg:text-[76px]">
@@ -220,7 +220,7 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
             title={
               <>
                 Experience Luxury Travel in{' '}
-                <span className="italic text-[#fba500]">{content.name}</span>
+                <span className="italic text-[#ffd166]">{content.name}</span>
               </>
             }
             // description={`A considered introduction to travelling ${content.name} with Beyond Forever Earth — the pace, the places, and the people who shape the route.`}
@@ -229,14 +229,14 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
 
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-7">
-              <p className="text-[15px] font-light leading-[1.95] text-stone-700 sm:text-[17px]">
+              <p className="text-[15px] font-light leading-[1.95] text-white/90 sm:text-[17px]">
                 {content.overview[0]}
               </p>
               <div className="mt-6 space-y-5">
                 {content.overview.slice(1).map((paragraph) => (
                   <p
                     key={paragraph.slice(0, 32)}
-                    className="text-sm font-light leading-[1.95] text-stone-600 sm:text-[15px]"
+                    className="text-sm font-light leading-[1.95] text-white/85 sm:text-[15px]"
                   >
                     {paragraph}
                   </p>
@@ -244,8 +244,8 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
               </div>
 
               {content.countries && content.countries.length > 0 && (
-                <div className="mt-8 border-t border-stone-200/90 pt-5">
-                  <p className="font-sans text-[10px] uppercase tracking-[0.22em] font-semibold text-[#e69500]">
+                <div className="mt-8 border-t border-white/15 pt-5">
+                  <p className="font-sans text-[10px] uppercase tracking-[0.22em] font-semibold text-[#ffd166]">
                     Explore {content.name} by country
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
@@ -264,12 +264,12 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
             </div>
 
             <aside className="lg:col-span-4 lg:col-start-9">
-              <div className="rounded-none border border-[#e0e0e0] bg-[#f3f3f3] p-6 sm:p-7">
+              <div className="rounded-none border border-white/15 bg-white/5 p-6 sm:p-7">
                 <Kicker>In a line</Kicker>
-                <p className="mt-4 font-serif text-xl leading-[1.5] tracking-tight text-[#081726] sm:text-[22px]">
+                <p className="mt-4 font-serif text-xl leading-[1.5] tracking-tight text-white sm:text-[22px]">
                   {content.consultantQuote.quote}
                 </p>
-                <p className="mt-5 font-sans text-[10px] uppercase tracking-[0.2em] font-semibold text-[#e69500]">
+                <p className="mt-5 font-sans text-[10px] uppercase tracking-[0.2em] font-semibold text-[#ffd166]">
                   — {content.consultantQuote.author}, {content.consultantQuote.role}
                 </p>
               </div>
@@ -279,7 +279,7 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
       </section>
 
       {/* Itineraries */}
-      <section id="itineraries" className="scroll-mt-[150px] bg-[#f3f3f3] py-20 sm:py-24 lg:py-28">
+      <section id="itineraries" className="scroll-mt-[150px] bg-[#686868] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <SectionHeader
             kicker="Sample Itineraries"
@@ -345,18 +345,18 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
       </section>
 
       {/* Guest review — mirrors TravelReviews */}
-      <section id="reviews" className="relative scroll-mt-[150px] overflow-hidden bg-[#3f3f3f] py-20 sm:py-24">
+      <section id="reviews" className="relative scroll-mt-[150px] overflow-hidden bg-[#595959] py-20 sm:py-24">
         <div
-          className="pointer-events-none absolute left-1/2 top-0 h-[320px] w-[640px] -translate-x-1/2 rounded-full bg-[#fba500]/10 blur-[130px]"
+          className="pointer-events-none absolute left-1/2 top-0 h-[320px] w-[640px] -translate-x-1/2 rounded-full bg-[#ffd166]/10 blur-[130px]"
           aria-hidden="true"
         />
         <div className="relative z-10 mx-auto max-w-4xl px-5 text-center sm:px-8">
           <div className="mb-5 flex items-center justify-center gap-3">
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#fba500] sm:text-[11px]">
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#ffd166] sm:text-[11px]">
               Guest Reviews
             </span>
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
           </div>
 
           <h2 className="font-serif text-3xl leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
@@ -386,32 +386,32 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
             <div className="lg:sticky lg:top-[140px] lg:col-span-4 lg:self-start">
               <Kicker>{content.name}, Considered</Kicker>
 
-              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-tight text-[#081726] sm:text-4xl lg:text-[42px]">
+              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[42px]">
                 {content.differenceHeading}
               </h2>
 
-              <p className="mt-5 max-w-sm text-sm font-light leading-[1.9] text-stone-600">
+              <p className="mt-5 max-w-sm text-sm font-light leading-[1.9] text-white/85">
                 Three things that do not change, whichever journey you choose — the way we
                 design, the people on the ground, and the one person who answers.
               </p>
             </div>
 
             <div className="lg:col-span-7 lg:col-start-6">
-              <ol className="divide-y divide-stone-200/90 border-t border-stone-200/90">
+              <ol className="divide-y divide-white/15 border-t border-white/15">
                 {content.difference.map((item) => (
                   <li
                     key={item.number}
                     className="grid gap-3 py-8 sm:grid-cols-[64px_minmax(0,1fr)] sm:gap-8 sm:py-10"
                   >
-                    <span className="mt-1 font-serif text-2xl leading-none tracking-tight text-[#fba500]/75 sm:mt-1.5">
+                    <span className="mt-1 font-serif text-2xl leading-none tracking-tight text-[#ffd166]/75 sm:mt-1.5">
                       {item.number}
                     </span>
 
                     <div>
-                      <h3 className="font-serif text-2xl leading-snug tracking-tight text-[#081726] sm:text-[26px]">
+                      <h3 className="font-serif text-2xl leading-snug tracking-tight text-white sm:text-[26px]">
                         {item.title}
                       </h3>
-                      <p className="mt-3 max-w-lg text-[13px] font-light leading-[1.9] text-stone-600 sm:text-sm">
+                      <p className="mt-3 max-w-lg text-[13px] font-light leading-[1.9] text-white/85 sm:text-sm">
                         {item.copy}
                       </p>
                     </div>
@@ -424,44 +424,44 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
       </section>
 
       {/* Insider tips */}
-      <section id="tips" className="scroll-mt-[150px] bg-[#f3f3f3] py-20 sm:py-24 lg:py-28">
+      <section id="tips" className="scroll-mt-[150px] bg-[#686868] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-4">
               <Kicker>Insider Tips</Kicker>
 
-              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-tight text-[#081726] sm:text-4xl">
+              <h2 className="mt-4 font-serif text-3xl leading-[1.12] tracking-tight text-white sm:text-4xl">
                 {content.tipsHeading}
               </h2>
 
-              <p className="mt-4 max-w-xs text-[13px] font-light leading-[1.85] text-stone-600">
+              <p className="mt-4 max-w-xs text-[13px] font-light leading-[1.85] text-white/85">
                 The advice our consultants give over coffee — long before an itinerary exists.
               </p>
             </div>
 
             <div className="lg:col-span-7 lg:col-start-6">
-              <figure className="relative overflow-hidden rounded-none border border-[#fba500]/30 bg-white/85 p-7 shadow-[0_24px_60px_-48px_rgba(63,63,63,0.55)] sm:p-9 lg:p-10">
+              <figure className="relative overflow-hidden rounded-none border border-[#ffd166]/30 bg-white/5 p-7 shadow-[0_24px_60px_-48px_rgba(0,0,0,0.5)] sm:p-9 lg:p-10">
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute right-4 -top-8 select-none font-serif text-[140px] leading-none text-[#fba500]/15"
+                  className="pointer-events-none absolute right-4 -top-8 select-none font-serif text-[140px] leading-none text-[#ffd166]/15"
                 >
                   &rdquo;
                 </span>
 
-                <figcaption className="relative font-sans text-[9px] uppercase tracking-[0.28em] font-semibold text-[#e69500]">
+                <figcaption className="relative font-sans text-[9px] uppercase tracking-[0.28em] font-semibold text-[#ffd166]">
                   A note from your consultant
                 </figcaption>
 
-                <blockquote className="relative mt-5 font-serif text-xl leading-[1.6] tracking-tight text-[#081726] sm:text-[22px] lg:text-[26px]">
+                <blockquote className="relative mt-5 font-serif text-xl leading-[1.6] tracking-tight text-white sm:text-[22px] lg:text-[26px]">
                   &ldquo;{content.tips.quote}&rdquo;
                 </blockquote>
 
-                <div className="relative mt-7 flex items-center gap-3 border-t border-stone-200/80 pt-5">
-                  <span className="font-serif text-sm italic text-[#e69500]">
+                <div className="relative mt-7 flex items-center gap-3 border-t border-white/15 pt-5">
+                  <span className="font-serif text-sm italic text-[#ffd166]">
                     {content.tips.author}
                   </span>
-                  <span className="h-3 w-px bg-stone-300" aria-hidden="true" />
-                  <span className="font-sans text-[9px] uppercase tracking-[0.2em] text-stone-500">
+                  <span className="h-3 w-px bg-white/40" aria-hidden="true" />
+                  <span className="font-sans text-[9px] uppercase tracking-[0.2em] text-white/75">
                     {content.tips.role}
                   </span>
                 </div>
@@ -475,7 +475,7 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
       <section className="py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="relative">
-            <div className="relative aspect-[16/11] overflow-hidden rounded-none bg-stone-200 lg:aspect-[21/9] lg:rounded-none">
+            <div className="relative aspect-[16/11] overflow-hidden rounded-none bg-white/10 lg:aspect-[21/9] lg:rounded-none">
               <img
                 src={content.feature.image}
                 alt={content.feature.title}
@@ -489,28 +489,28 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
               </span>
             </div>
 
-            <div className="relative z-10 -mt-14 w-full rounded-none border border-stone-200/80 bg-white/95 p-6 shadow-[0_30px_70px_-50px_rgba(63,63,63,0.6)] backdrop-blur-sm sm:p-8 lg:absolute lg:bottom-10 lg:right-10 lg:mt-0 lg:w-[520px] lg:max-w-[48%] lg:rounded-none lg:p-10">
-              <h2 className="font-serif text-2xl leading-[1.15] tracking-tight text-[#081726] sm:text-3xl lg:text-[38px]">
+            <div className="relative z-10 -mt-14 w-full rounded-none border border-white/15 bg-[#3f3f3f]/95 p-6 shadow-[0_30px_70px_-50px_rgba(0,0,0,0.8)] backdrop-blur-sm sm:p-8 lg:absolute lg:bottom-10 lg:right-10 lg:mt-0 lg:w-[520px] lg:max-w-[48%] lg:rounded-none lg:p-10">
+              <h2 className="font-serif text-2xl leading-[1.15] tracking-tight text-white sm:text-3xl lg:text-[38px]">
                 {content.feature.title}
               </h2>
 
-              <p className="mt-4 text-[13px] font-light leading-[1.9] text-stone-600 sm:text-sm">
+              <p className="mt-4 text-[13px] font-light leading-[1.9] text-white/85 sm:text-sm">
                 {content.feature.copy}
               </p>
 
-              <div className="mt-6 border-t border-stone-200/80 pt-5">
+              <div className="mt-6 border-t border-white/15 pt-5">
                 <div className="flex flex-col items-start gap-2.5">
-                  <p className="font-sans text-[9px] uppercase tracking-[0.18em] font-semibold text-[#e69500] sm:text-[10px]">
+                  <p className="font-sans text-[9px] uppercase tracking-[0.18em] font-semibold text-[#ffd166] sm:text-[10px]">
                     {content.feature.consultant}
                   </p>
 
                   <Link
                     href={content.feature.href}
-                    className="group inline-flex shrink-0 items-center gap-2 font-sans text-[10px] uppercase tracking-[0.18em] font-semibold text-[#081726] transition-colors hover:text-[#e69500]"
+                    className="group inline-flex shrink-0 items-center gap-2 font-sans text-[10px] uppercase tracking-[0.18em] font-semibold text-white transition-colors hover:text-[#ffd166]"
                   >
                     View trip details
                     <ArrowRight
-                      className="h-3.5 w-3.5 text-[#fba500] transition-transform group-hover:translate-x-1"
+                      className="h-3.5 w-3.5 text-[#ffd166] transition-transform group-hover:translate-x-1"
                       aria-hidden="true"
                     />
                   </Link>
@@ -522,37 +522,37 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
       </section>
 
       {/* Experts + the single call to action */}
-      <section className="bg-[#f3f3f3] py-20 sm:py-24 lg:py-28">
+      <section className="bg-[#686868] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-4xl px-5 text-center sm:px-8">
           {/* <Kicker center>Travel With Experts</Kicker> */}
            <div className="mb-6 flex items-center justify-center gap-3">
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#fba500] sm:text-[11px]">
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#ffd166] sm:text-[11px]">
               Travel With Experts
             </span>
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
           </div>
 
-          <h2 className="mx-auto mt-5 max-w-3xl font-serif text-3xl leading-[1.12] tracking-tight text-[#081726] sm:text-4xl lg:text-[44px]">
+          <h2 className="mx-auto mt-5 max-w-3xl font-serif text-3xl leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[44px]">
             {content.expert.title}
           </h2>
 
-          <p className="mx-auto mt-5 max-w-xl text-[13px] font-light leading-[1.9] text-stone-600 sm:text-sm">
+          <p className="mx-auto mt-5 max-w-xl text-[13px] font-light leading-[1.9] text-white/85 sm:text-sm">
             {content.expert.copy}
           </p>
 
           <div className="mt-12">
-            <p className="font-sans text-[9px] uppercase tracking-[0.24em] font-semibold text-[#e69500] sm:text-[10px]">
+            <p className="font-sans text-[9px] uppercase tracking-[0.24em] font-semibold text-[#ffd166] sm:text-[10px]">
               {content.expert.statsLabel}
             </p>
 
-            <div className="mx-auto mt-5 grid max-w-2xl grid-cols-3 divide-x divide-stone-300/70 border-y border-stone-300/70">
+            <div className="mx-auto mt-5 grid max-w-2xl grid-cols-3 divide-x divide-white/15 border-y border-white/25">
               {content.expert.stats.map((stat) => (
                 <div key={stat.label} className="px-3 py-6">
-                  <p className="font-serif text-3xl leading-none tracking-tight text-[#081726] sm:text-4xl">
+                  <p className="font-serif text-3xl leading-none tracking-tight text-white sm:text-4xl">
                     {stat.value}
                   </p>
-                  <p className="mt-2.5 font-sans text-[8px] uppercase tracking-[0.16em] text-stone-500 sm:text-[9px]">
+                  <p className="mt-2.5 font-sans text-[8px] uppercase tracking-[0.16em] text-white/75 sm:text-[9px]">
                     {stat.label}
                   </p>
                 </div>
@@ -563,8 +563,8 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
           <ul className="mx-auto mt-10 grid max-w-2xl gap-3 text-left sm:grid-cols-2 sm:gap-x-10">
             {content.expert.steps.map((step) => (
               <li key={step} className="flex gap-2.5">
-                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#fba500]" aria-hidden="true" />
-                <span className="text-[12px] font-light leading-relaxed text-stone-600 sm:text-[13px]">
+                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#ffd166]" aria-hidden="true" />
+                <span className="text-[12px] font-light leading-relaxed text-white/85 sm:text-[13px]">
                   {step}
                 </span>
               </li>
@@ -586,7 +586,7 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
 
             <a
               href={`tel:${CONTACT.phoneTel}`}
-              className="font-sans text-[9px] uppercase tracking-[0.18em] font-semibold text-stone-500 transition-colors hover:text-[#e69500] sm:text-[10px]"
+              className="font-sans text-[9px] uppercase tracking-[0.18em] font-semibold text-white/75 transition-colors hover:text-[#ffd166] sm:text-[10px]"
             >
               or call {CONTACT.phoneDisplay}
             </a>
@@ -636,7 +636,7 @@ export const DestinationPage: React.FC<{ content: DestinationContent }> = ({ con
             title={
               <>
                 Frequently Asked Questions about{' '}
-                <span className="italic text-[#fba500]">{content.name}</span> Tours
+                <span className="italic text-[#ffd166]">{content.name}</span> Tours
               </>
             }
             description=""

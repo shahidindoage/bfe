@@ -12,11 +12,11 @@ const Kicker: React.FC<{ children: React.ReactNode; center?: boolean }> = ({
   center = false,
 }) => (
   <div className={`flex items-center gap-3 ${center ? 'justify-center' : ''}`}>
-    <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-    <span className="font-sans text-[10px] uppercase tracking-[0.28em] font-semibold text-[#fba500] sm:text-[11px]">
+    <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+    <span className="font-sans text-[10px] uppercase tracking-[0.28em] font-semibold text-[#ffd166] sm:text-[11px]">
       {children}
     </span>
-    {center && <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />}
+    {center && <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />}
   </div>
 );
 
@@ -56,7 +56,7 @@ const Select: React.FC<{
       aria-label={label}
       value={value}
       onChange={(event) => onChange(event.target.value)}
-      className="h-12 w-full appearance-none rounded-none border border-stone-300 bg-white pl-4 pr-10 font-sans text-sm text-[#081726] transition-colors focus:border-[#fba500] focus:outline-none focus:ring-1 focus:ring-[#fba500]/40"
+      className="h-12 w-full appearance-none rounded-none border border-white/25 bg-white/5 pl-4 pr-10 font-sans text-sm text-white transition-colors focus:border-[#fba500] focus:outline-none focus:ring-1 focus:ring-[#fba500]/40"
     >
       {options.map((option) => (
         <option key={option.value} value={option.value}>
@@ -161,10 +161,10 @@ export const DestinationsExplorePage: React.FC = () => {
   };
 
   return (
-    <div className="bg-[#f0f0f0]">
+    <div className="bg-[#686868]">
       {/* Hero */}
       <section
-        className="relative flex items-center overflow-hidden bg-[#3a3a3a]"
+        className="relative flex items-center overflow-hidden bg-[#595959]"
         style={{ minHeight: 'clamp(360px, 46vw, 520px)' }}
       >
         <div className="absolute inset-0" aria-hidden="true">
@@ -179,11 +179,11 @@ export const DestinationsExplorePage: React.FC = () => {
 
         <div className="relative z-10 mx-auto w-full max-w-4xl px-5 pb-16 pt-28 text-center sm:px-8 sm:pb-20 sm:pt-36">
           <div className="mb-5 flex items-center justify-center gap-3">
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
-            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#fba500] sm:text-[11px]">
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
+            <span className="font-sans text-[10px] uppercase tracking-[0.32em] font-semibold text-[#ffd166] sm:text-[11px]">
               Explore The World
             </span>
-            <span className="h-[1px] w-8 bg-[#fba500]" aria-hidden="true" />
+            <span className="h-[1px] w-8 bg-[#ffd166]" aria-hidden="true" />
           </div>
 
           <h1 className="font-serif text-4xl font-normal leading-[1.06] tracking-tight text-white drop-shadow-lg sm:text-5xl lg:text-6xl">
@@ -247,7 +247,7 @@ export const DestinationsExplorePage: React.FC = () => {
           {/* Filter bar */}
           <div className="mt-2">
             <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:gap-5">
-              <p className="shrink-0 font-sans text-[15px] text-[#081726] sm:text-base">Filter by:</p>
+              <p className="shrink-0 font-sans text-[15px] text-white sm:text-base">Filter by:</p>
 
               <div className="grid flex-1 gap-3 sm:grid-cols-3">
                 <Select
@@ -304,7 +304,7 @@ export const DestinationsExplorePage: React.FC = () => {
 
           {/* Active Collection Tagline when single category selected */}
           {applied.category !== 'all' && (
-            <div className="mt-8 rounded-none border border-[#fba500]/20 bg-[#f0f0f0] p-5">
+            <div className="mt-8 rounded-none border border-[#ffd166]/20 bg-white/5 p-5">
               {(() => {
                 const activeRegion = allDestinations.find(
                   (item) => item.regionId === applied.category
@@ -312,13 +312,13 @@ export const DestinationsExplorePage: React.FC = () => {
                 if (!activeRegion) return null;
                 return (
                   <div>
-                    <span className="font-sans text-[10px] font-semibold uppercase tracking-widest text-[#e69500]">
+                    <span className="font-sans text-[10px] font-semibold uppercase tracking-widest text-[#ffd166]">
                       Featured Region
                     </span>
-                    <h2 className="mt-1 font-serif text-2xl text-[#081726]">
+                    <h2 className="mt-1 font-serif text-2xl text-white">
                       {activeRegion.regionName}
                     </h2>
-                    <p className="mt-1 text-sm font-light text-stone-600">
+                    <p className="mt-1 text-sm font-light text-white/85">
                       {filtered.length} {filtered.length === 1 ? 'journey' : 'journeys'} in this
                       region
                     </p>
@@ -388,7 +388,7 @@ export const DestinationsExplorePage: React.FC = () => {
               {/* Load More Button */}
               {visibleCount < filtered.length && (
                 <div className="mt-14 flex flex-col items-center justify-center">
-                  <p className="mb-4 font-sans text-xs text-stone-500">
+                  <p className="mb-4 font-sans text-xs text-white/75">
                     Showing {Math.min(visibleCount, filtered.length)} of {filtered.length} destinations
                   </p>
                   <button
@@ -403,18 +403,18 @@ export const DestinationsExplorePage: React.FC = () => {
               )}
             </>
           ) : (
-            <div className="mt-10 rounded-none border border-dashed border-stone-300 bg-white/60 px-6 py-16 text-center">
-              <p className="font-serif text-2xl tracking-tight text-[#081726]">
+            <div className="mt-10 rounded-none border border-dashed border-white/25 bg-white/5 px-6 py-16 text-center">
+              <p className="font-serif text-2xl tracking-tight text-white">
                 Nothing matches that combination — yet.
               </p>
-              <p className="mx-auto mt-3 max-w-md text-sm font-light leading-relaxed text-stone-600">
+              <p className="mx-auto mt-3 max-w-md text-sm font-light leading-relaxed text-white/85">
                 Every journey we run is built from scratch, so tell us what you had in mind and we
                 will design it.
               </p>
               <button
                 type="button"
                 onClick={reset}
-                className="mt-6 font-sans text-[10px] uppercase tracking-[0.18em] font-semibold text-[#e69500] underline decoration-[#fba500]/60 underline-offset-4 transition-colors hover:text-[#081726] cursor-pointer"
+                className="mt-6 font-sans text-[10px] uppercase tracking-[0.18em] font-semibold text-[#ffd166] underline decoration-[#ffd166]/60 underline-offset-4 transition-colors hover:text-white cursor-pointer"
               >
                 Reset filters
               </button>
@@ -424,16 +424,16 @@ export const DestinationsExplorePage: React.FC = () => {
       </section>
 
       {/* FAQs */}
-      <section className="bg-[#f3f3f3] py-16 sm:py-20 lg:py-24">
+      <section className="bg-[#686868] border-t border-white/10 py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <div className="mb-3.5">
                 <Kicker>FAQs</Kicker>
               </div>
-              <h2 className="max-w-7xl font-serif text-3xl leading-[1.12] tracking-tight text-[#081726] sm:text-4xl">
+              <h2 className="max-w-7xl font-serif text-3xl leading-[1.12] tracking-tight text-white sm:text-4xl">
                 Frequently Asked Questions about{' '}
-                <span className="italic text-[#fba500]">Our Destinations</span>
+                <span className="italic text-[#ffd166]">Our Destinations</span>
               </h2>
             </div>
           </div>

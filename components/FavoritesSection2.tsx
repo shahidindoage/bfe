@@ -37,26 +37,26 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
   return (
     <section
       id="favorites"
-      className="py-24 sm:py-28 lg:py-32 bg-[#f0f0f0] relative overflow-hidden"
+      className="py-24 sm:py-28 lg:py-32 bg-[#686868] relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header matching PackagesSection header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 sm:mb-24">
           <div>
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="w-8 h-[1px] bg-[#fba500]" />
-              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+              <span className="w-8 h-[1px] bg-[#ffd166]" />
+              <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                 Guest Favorites
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#081726] leading-[1.08]">
-              Some of Our <span className="italic font-normal text-[#fba500]">Favorites</span>
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
+              Some of Our <span className="italic font-normal text-[#ffd166]">Favorites</span>
             </h2>
           </div>
 
           <div className="max-w-sm md:text-right">
-            <p className="text-xs sm:text-[13px] font-sans text-stone-500 font-light leading-relaxed">
+            <p className="text-xs sm:text-[13px] font-sans text-white/90 font-light leading-relaxed">
               The journeys our guests ask for again and again — each one a starting point you can reshape entirely.
             </p>
           </div>
@@ -80,7 +80,7 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
                   {fav.num}
                 </span> */}
 
-                <div className="relative h-[280px] sm:h-[400px] lg:h-[480px]  overflow-hidden bg-stone-900 shadow-xl shadow-stone-900/10">
+                <div className="relative h-[280px] sm:h-[400px] lg:h-[480px] overflow-hidden bg-stone-900 border border-white/15 shadow-xl shadow-black/30">
                   <img
                     src={fav.image}
                     alt={fav.alt}
@@ -94,7 +94,7 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
 
             const textCard = (
               <div
-                className={`relative z-20 bg-[#fba500] border border-[#081726]/10 shadow-2xl shadow-stone-900/10 p-6 sm:p-9 -mt-10 sm:-mt-12 md:mt-0 md:mx-0 md:w-[45%] ${
+                className={`relative z-20 bg-[#fba500] border border-black/10 shadow-2xl shadow-black/30 p-6 sm:p-9 -mt-10 sm:-mt-12 md:mt-0 md:mx-0 md:w-[45%] ${
                   imageFirst ? 'md:-ml-24 lg:-ml-32' : 'md:-mr-24 lg:-mr-32 md:order-1'
                 }`}
               >

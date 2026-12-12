@@ -30,8 +30,8 @@ export default async function AccountPage() {
   const firstName = session.user.name?.trim().split(/\s+/)[0] ?? '';
 
   return (
-    <div className="bg-[#f0f0f0] pt-[60px] sm:pt-[84px]"> 
-      <section className="relative overflow-hidden bg-[#3f3f3f] pt-20 pb-14 sm:pt-24 sm:pb-16">
+    <div className="bg-[#686868] pt-[60px] sm:pt-[84px]"> 
+      <section className="relative overflow-hidden bg-[#595959] pt-20 pb-14 sm:pt-24 sm:pb-16">
         <div className="absolute inset-0 z-0" aria-hidden="true">
           <img
             src="https://res.cloudinary.com/dnm6dyuaw/image/upload/v1794056940/Untitled-1.jpg_dmaxg6.jpg"
@@ -46,8 +46,8 @@ export default async function AccountPage() {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <span className="w-8 h-[1px] bg-[#fba500]" aria-hidden="true" />
-                <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#fba500] uppercase font-sans">
+                <span className="w-8 h-[1px] bg-[#ffd166]" aria-hidden="true" />
+                <span className="text-[10px] sm:text-[11px] tracking-[0.28em] font-semibold text-[#ffd166] uppercase font-sans">
                   My Account
                 </span>
               </div>
@@ -69,7 +69,7 @@ export default async function AccountPage() {
       <section className="py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between gap-3 mb-7">
-            <p className="text-[10px] sm:text-[11px] tracking-[0.26em] uppercase font-semibold text-stone-500">
+            <p className="text-[10px] sm:text-[11px] tracking-[0.26em] uppercase font-semibold text-white/75">
               Saved journeys
             </p>
             <p className="text-xs text-stone-400">
@@ -78,14 +78,14 @@ export default async function AccountPage() {
           </div>
 
           {bucketLists.length === 0 ? (
-            <div className="rounded-none border border-stone-200/80 bg-white px-6 sm:px-10 py-14 sm:py-20 text-center shadow-[0_24px_60px_-48px_rgba(63,63,63,0.4)]">
-              <div className="w-12 h-12 rounded-none border border-[#fba500]/40 bg-[#fba500]/10 flex items-center justify-center mx-auto">
-                <Compass className="w-5 h-5 text-[#e69500]" strokeWidth={1.75} />
+            <div className="rounded-none border border-white/15 bg-white/5 px-6 sm:px-10 py-14 sm:py-20 text-center shadow-[0_24px_60px_-48px_rgba(63,63,63,0.4)]">
+              <div className="w-12 h-12 rounded-none border border-[#ffd166]/40 bg-[#ffd166]/10 flex items-center justify-center mx-auto">
+                <Compass className="w-5 h-5 text-[#ffd166]" strokeWidth={1.75} />
               </div>
-              <h2 className="mt-5 font-serif text-2xl sm:text-3xl text-[#081726] tracking-tight">
+              <h2 className="mt-5 font-serif text-2xl sm:text-3xl text-white tracking-tight">
                 No bucket lists yet
               </h2>
-              <p className="mt-3 text-sm text-stone-500 leading-relaxed font-light max-w-md mx-auto">
+              <p className="mt-3 text-sm text-white/75 leading-relaxed font-light max-w-md mx-auto">
                 Choose a destination, pick your ten days and save the journey here for later.
               </p>
               <Link
@@ -102,52 +102,52 @@ export default async function AccountPage() {
                 <Link
                   key={item.id}
                   href={`/account/bucket-lists/${item.id}`}
-                  className="group flex flex-col rounded-none border border-stone-200/80 bg-white p-5 sm:p-6 shadow-[0_18px_40px_-36px_rgba(63,63,63,0.35)] hover:border-[#fba500]/60 hover:shadow-[0_24px_50px_-32px_rgba(63,63,63,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500] transition-all"
+                  className="group flex flex-col rounded-none border border-white/15 bg-white/5 p-5 sm:p-6 shadow-[0_18px_40px_-36px_rgba(63,63,63,0.35)] hover:border-[#ffd166]/60 hover:shadow-[0_24px_50px_-32px_rgba(63,63,63,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fba500] transition-all"
                 >
                   <div className="flex items-start justify-between gap-3">
-                    <span className="text-[9px] sm:text-[10px] tracking-[0.18em] uppercase font-semibold text-[#e69500] leading-snug">
+                    <span className="text-[9px] sm:text-[10px] tracking-[0.18em] uppercase font-semibold text-[#ffd166] leading-snug">
                       {item.category}
                     </span>
-                    <span className="shrink-0 rounded-none border border-[#fba500]/30 bg-[#fba500]/10 px-2.5 py-1 text-[9px] uppercase tracking-[0.14em] text-[#e69500]">
+                    <span className="shrink-0 rounded-none border border-[#ffd166]/30 bg-[#ffd166]/10 px-2.5 py-1 text-[9px] uppercase tracking-[0.14em] text-[#ffd166]">
                       {formatBucketStatus(item.status)}
                     </span>
                   </div>
 
-                  <h2 className="mt-4 font-serif text-2xl text-[#081726] tracking-tight leading-snug">
+                  <h2 className="mt-4 font-serif text-2xl text-white tracking-tight leading-snug">
                     {item.destination}
                   </h2>
                   <p className="mt-1 flex items-center gap-1.5 text-[10px] uppercase tracking-[0.16em] text-stone-400">
-                    <MapPin className="w-3 h-3 shrink-0 text-[#fba500]" />
+                    <MapPin className="w-3 h-3 shrink-0 text-[#ffd166]" />
                     {item.location}
                   </p>
 
-                  <dl className="mt-5 space-y-2.5 text-[13px] text-stone-600">
+                  <dl className="mt-5 space-y-2.5 text-[13px] text-white/85">
                     <div className="flex items-center gap-2">
-                      <CalendarDays className="w-3.5 h-3.5 shrink-0 text-[#fba500]" />
+                      <CalendarDays className="w-3.5 h-3.5 shrink-0 text-[#ffd166]" />
                       <dt className="sr-only">Dates</dt>
                       <dd>
                         {formatBucketDate(item.startDate)} – {formatBucketDate(item.endDate)}
                       </dd>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Clock className="w-3.5 h-3.5 shrink-0 text-[#fba500]" />
+                      <Clock className="w-3.5 h-3.5 shrink-0 text-[#ffd166]" />
                       <dt className="sr-only">Duration</dt>
                       <dd>
                         {item.days} days · {item.days - 1} nights
                       </dd>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Wallet className="w-3.5 h-3.5 shrink-0 text-[#fba500]" />
+                      <Wallet className="w-3.5 h-3.5 shrink-0 text-[#ffd166]" />
                       <dt className="sr-only">Indicative price</dt>
                       <dd>From {formatBucketPrice(item.price)}</dd>
                     </div>
                   </dl>
 
-                  <div className="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
-                    <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-[#081726]">
+                  <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+                    <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-white">
                       View details
                     </span>
-                    <ArrowRight className="w-4 h-4 text-[#fba500] transition-transform group-hover:translate-x-1" />
+                    <ArrowRight className="w-4 h-4 text-[#ffd166] transition-transform group-hover:translate-x-1" />
                   </div>
                 </Link>
               ))}
