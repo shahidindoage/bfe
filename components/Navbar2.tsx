@@ -318,7 +318,7 @@ export const Navbar2: React.FC = () => {
                 aria-label="Beyond Forever Earth Home"
               >
                 <img
-                  src="https://res.cloudinary.com/dnm6dyuaw/image/upload/v1795173543/beyond_logo_1_1_yjlxq8.png"
+                  src="logo.png"
                   alt="Beyond Forever Earth"
                   className="w-auto object-contain h-9 sm:h-14"
                 />
