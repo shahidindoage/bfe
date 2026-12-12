@@ -25,7 +25,7 @@ import { JourneyInspirationSection2 } from '@/components/JourneyInspirationSecti
 import { CuratedBannerSection2 } from '@/components/CuratedBannerSection2';
 
 export default function HomePage() {
-  const { goPlan, openPackage } = useSite();
+  const { goPlan } = useSite();
 
   const handleScrollToNext = () => {
     const target = document.getElementById('inspiration');
@@ -41,15 +41,15 @@ export default function HomePage() {
 
       {/* 2. More Travel Inspiration — travel experiences */}
       {/* <TravelInspirationSection onDiscover={goPlan} /> */}
-      <TravelInspirationSection2 onDiscover={goPlan} />
+      <TravelInspirationSection2 />
 
       {/* 3. Continue Exploring — sample journeys */}
       {/* <PackagesSection onSelectPackage={openPackage} /> */}
-      <PackagesSection2 onSelectPackage={openPackage} />
+      <PackagesSection2 />
 
       {/* 4. Expert Picks to Inspire You — destination tiles */}
       {/* <ExpertPicksSection onExplore={goPlan} /> */}
-      <ExpertPicksSection2 onExplore={goPlan} />
+      <ExpertPicksSection2 />
 
       {/* 5. More Travel Inspiration — editor's notebook */}
       {/* <DestinationStoriesSection onRead={goPlan} /> */}
@@ -63,7 +63,7 @@ export default function HomePage() {
       {/* 7. Some of Our Favorites */}
       {/* <FavoritesSection onSelectPackage={openPackage} /> */}
 
-      <FavoritesSection2 onSelectPackage={openPackage} /> 
+      <FavoritesSection2 /> 
 
       {/* 8. Travel Planning FAQs with category tabs */}
       <div id="faqs">

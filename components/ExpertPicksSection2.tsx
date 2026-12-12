@@ -1,31 +1,30 @@
 import React from 'react';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
+import { findTravelItinerary } from '../lib/travel';
+import type { TravelItinerary } from '../lib/travel';
 
-const pexels = (id: string) =>
-  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
+// One entry per card, in display order: the key is the heading shown on the card, the value is a
+// journey slug from TRAVEL_ITINERARIES in lib/travel.ts — it supplies the photo and the page the card links to.
+const EXPERT_PICKS: Record<string, string> = {
+  'Central Asia': 'the-best-of-the-five-stan-tour',
+  Japan: 'classic-japan-tokyo-to-hiroshima',
+  Mauritius: 'mauritius-dream-discover-explore',
+  Azerbaijan: 'azerbaijan-land-of-fire',
+  'Dubai & Abu Dhabi': 'dubai-abu-dhabi',
+  Turkey: 'turkey',
+};
 
-interface DestinationPick {
-  name: string;
-  image: string;
+interface ExpertPick {
+  heading: string;
+  itinerary: TravelItinerary;
 }
 
-// Placeholder photography — swap images manually when final assets are ready.
-const PICKS: DestinationPick[] = [
-  { name: 'Japan', image: pexels('1829980') },
-  { name: 'Italy', image: pexels('2064827') },
-  { name: 'Kenya', image: pexels('2416653') },
-  { name: 'Morocco', image: pexels('1268855') },
-  { name: 'India', image: pexels('753339') },
-  { name: 'Peru', image: pexels('1653877') },
-];
+const FEATURED_PICKS = Object.entries(EXPERT_PICKS)
+  .map(([heading, slug]) => ({ heading, itinerary: findTravelItinerary(slug) }))
+  .filter((pick): pick is ExpertPick => pick.itinerary !== null);
 
-interface ExpertPicksSectionProps {
-  onExplore: () => void;
-}
-
-export const ExpertPicksSection2: React.FC<ExpertPicksSectionProps> = ({
-  onExplore,
-}) => {
+export const ExpertPicksSection2: React.FC = () => {
   return (
     <section
       id="picks"
@@ -54,20 +53,19 @@ export const ExpertPicksSection2: React.FC<ExpertPicksSectionProps> = ({
           </div>
         </div>
 
-        {/* Tall image tiles, name beneath */}
+        {/* Tall image tiles, heading beneath */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10 sm:gap-y-12">
-          {PICKS.map((pick) => (
-            <button
-              key={pick.name}
-              type="button"
-              onClick={onExplore}
-              className="group text-left cursor-pointer focus-visible:outline-none"
-              aria-label={`Explore journeys in ${pick.name}`}
+          {FEATURED_PICKS.map((pick) => (
+            <Link
+              key={pick.itinerary.slug}
+              href={`/luxury-travel/${pick.itinerary.slug}`}
+              className="group text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166]"
+              aria-label={`Discover: ${pick.heading}`}
             >
               <div className="relative h-[380px] sm:h-[420px] lg:h-[460px] overflow-hidden bg-white/10 border border-white/15">
                 <img
-                  src={pick.image}
-                  alt={pick.name}
+                  src={pick.itinerary.heroImage}
+                  alt={pick.heading}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -75,14 +73,14 @@ export const ExpertPicksSection2: React.FC<ExpertPicksSectionProps> = ({
                 <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
 
-              {/* Name only */}
+              {/* Heading only */}
               <div className="flex items-center justify-center gap-2.5 mt-5">
                 <h3 className="font-serif text-2xl sm:text-[28px] text-white tracking-tight group-hover:text-[#ffd166] transition-colors">
-                  {pick.name}
+                  {pick.heading}
                 </h3>
                 <ArrowRight className="w-4 h-4 text-[#ffd166] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
               </div>
-            </button>
+            </Link>
           ))}
         </div>
       </div>

@@ -1,5 +1,8 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
+import Link from 'next/link';
+import { findTravelItinerary } from '../lib/travel';
+import type { TravelItinerary } from '../lib/travel';
 
 export interface TravelPackage {
   id: string;
@@ -118,14 +121,22 @@ export const PACKAGES_DATA: TravelPackage[] = [
   },
 ];
 
-interface PackagesSectionProps {
-  onSelectPackage: (pkg: TravelPackage) => void;
-}
+// Slugs of the journeys to show here, in display order — pick from TRAVEL_ITINERARIES in lib/travel.ts.
+// The first one becomes the large flagship card; the rest fill the grid below it.
+const PACKAGES_SLUGS = [
+  'the-best-of-the-five-stan-tour',
+  'mauritius-dream-discover-explore',
+  'azerbaijan-land-of-fire',
+  'dubai-abu-dhabi',
+  'turkey',
+];
 
-export const PackagesSection2: React.FC<PackagesSectionProps> = ({
-  onSelectPackage,
-}) => {
-  const [flagship, ...rest] = PACKAGES_DATA;
+const FEATURED_JOURNEYS = PACKAGES_SLUGS.map((slug) => findTravelItinerary(slug)).filter(
+  (itinerary): itinerary is TravelItinerary => itinerary !== null
+);
+
+export const PackagesSection2: React.FC = () => {
+  const [flagship, ...rest] = FEATURED_JOURNEYS;
 
   return (
     <section id="destinations" className="py-24 sm:py-32 lg:py-36 bg-[#686868] relative overflow-hidden border-t border-white/10">
@@ -160,12 +171,12 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
         <div className="space-y-8 sm:space-y-10 lg:space-y-12">
           {/* Flagship journey */}
           {flagship && (
-            <div
-              onClick={() => onSelectPackage(flagship)}
-              className="group cursor-pointer relative h-[480px] sm:h-[600px] lg:h-[680px] w-full border border-white/15  overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900"
+            <Link
+              href={`/luxury-travel/${flagship.slug}`}
+              className="group relative block h-[480px] sm:h-[600px] lg:h-[680px] w-full border border-white/15  overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166]"
             >
               <img
-                src={flagship.image}
+                src={flagship.heroImage}
                 alt={flagship.title}
                 className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.04]"
                 referrerPolicy="no-referrer"
@@ -177,7 +188,7 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
               {/* Top corner minimal tag */}
               <div className="absolute top-6 left-6 sm:top-8 sm:left-8">
                 <span className="text-[10px] sm:text-[11px] font-sans tracking-[0.25em] text-white/75 uppercase font-light">
-                  01 / {flagship.categoryTag}
+                  01 / {flagship.eyebrow}
                 </span>
               </div>
 
@@ -190,23 +201,23 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
                 <h3 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-normal group-hover:text-[#ffd166] transition-colors duration-300 leading-tight mb-2.5">
                   {flagship.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-stone-200/90 font-light font-sans leading-relaxed line-clamp-2 sm:line-clamp-none">
-                  {flagship.tagline}
+                <p className="text-xs sm:text-sm text-stone-200/90 font-light font-sans leading-relaxed line-clamp-2">
+                  {flagship.overview[0]}
                 </p>
               </div>
-            </div>
+            </Link>
           )}
 
           {/* Remaining journeys */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
             {rest.map((pkg, index) => (
-              <div
-                key={pkg.id}
-                onClick={() => onSelectPackage(pkg)}
-                className="group cursor-pointer relative h-[440px] sm:h-[520px] lg:h-[580px] overflow-hidden border border-white/15 shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900"
+              <Link
+                key={pkg.slug}
+                href={`/luxury-travel/${pkg.slug}`}
+                className="group relative block h-[440px] sm:h-[520px] lg:h-[580px] overflow-hidden border border-white/15 shadow-[0_12px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_24px_60px_rgba(251,165,0,0.18)] transition-all duration-700 bg-stone-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166]"
               >
                 <img
-                  src={pkg.image}
+                  src={pkg.heroImage}
                   alt={pkg.title}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.04]"
@@ -216,7 +227,7 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
 
                 <div className="absolute top-6 left-6 sm:top-7 sm:left-7">
                   <span className="text-[10px] sm:text-[11px] font-sans tracking-[0.25em] text-white/75 uppercase font-light">
-                    {String(index + 2).padStart(2, '0')} / {pkg.categoryTag}
+                    {String(index + 2).padStart(2, '0')} / {pkg.eyebrow}
                   </span>
                 </div>
 
@@ -228,11 +239,11 @@ export const PackagesSection2: React.FC<PackagesSectionProps> = ({
                   <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-white font-normal group-hover:text-[#ffd166] transition-colors duration-300 leading-tight mb-2">
                     {pkg.title}
                   </h3>
-                  <p className="text-xs sm:text-[13px] text-stone-200/90 font-light font-sans leading-relaxed">
-                    {pkg.tagline}
+                  <p className="text-xs sm:text-[13px] text-stone-200/90 font-light font-sans leading-relaxed line-clamp-2">
+                    {pkg.overview[0]}
                   </p>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

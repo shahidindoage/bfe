@@ -1,38 +1,21 @@
 import React from 'react';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
+import { findTravelItinerary } from '../lib/travel';
+import type { TravelItinerary } from '../lib/travel';
 
-const pexels = (id: string) =>
-  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
-
-interface TravelInspirationSectionProps {
-  onDiscover: () => void;
-}
-
-// Imaginary travel experiences; placeholder photography — swap images manually.
-const EXPERIENCES = [
-  {
-    tag: 'Cultural Journeys',
-    title: 'Castle Gardens in Full Bloom',
-    excerpt: 'Private viewings when the petals peak — hours before the crowds wake.',
-    image: pexels('1440476'),
-  },
-  {
-    tag: 'Arctic Nights',
-    title: 'Dinner Under the Northern Sky',
-    excerpt: 'Glass roofs, crackling fires and the aurora dancing as your ceiling.',
-    image: pexels('3408744'),
-  },
-  {
-    tag: 'Desert Nights',
-    title: 'Dinner Under the Sahara Sky',
-    excerpt: 'Lantern-lit dunes, live oud music and a tent softer than your suite.',
-    image: pexels('2923591'),
-  },
+// Slugs of the journeys to show here, in display order — pick from TRAVEL_ITINERARIES in lib/travel.ts.
+const TRAVEL_SLUGS = [
+  'the-best-of-the-five-stan-tour',
+  'classic-japan-tokyo-to-hiroshima',
+  'mauritius-dream-discover-explore',
 ];
 
-export const TravelInspirationSection2: React.FC<TravelInspirationSectionProps> = ({
-  onDiscover,
-}) => {
+const FEATURED_TRAVEL = TRAVEL_SLUGS.map((slug) => findTravelItinerary(slug)).filter(
+  (itinerary): itinerary is TravelItinerary => itinerary !== null
+);
+
+export const TravelInspirationSection2: React.FC = () => {
   return (
     <section
       id="inspiration"
@@ -64,17 +47,16 @@ export const TravelInspirationSection2: React.FC<TravelInspirationSectionProps> 
 
         {/* Tall full-image experience cards with overlay text */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-          {EXPERIENCES.map((exp) => (
-            <button
-              key={exp.title}
-              type="button"
-              onClick={onDiscover}
-              className="group relative text-left overflow-hidden h-[440px] sm:h-[480px] bg-stone-900 border border-white/15 hover:border-[#ffd166]/60 cursor-pointer transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166] focus-visible:border-[#ffd166]"
-              aria-label={`Discover: ${exp.title}`}
+          {FEATURED_TRAVEL.map((trip) => (
+            <Link
+              key={trip.slug}
+              href={`/luxury-travel/${trip.slug}`}
+              className="group relative block text-left overflow-hidden h-[440px] sm:h-[480px] bg-stone-900 border border-white/15 hover:border-[#ffd166]/60 cursor-pointer transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166] focus-visible:border-[#ffd166]"
+              aria-label={`Discover: ${trip.title}`}
             >
               <img
-                src={exp.image}
-                alt={exp.title}
+                src={trip.heroImage}
+                alt={trip.heroAlt}
                 loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -82,23 +64,23 @@ export const TravelInspirationSection2: React.FC<TravelInspirationSectionProps> 
 
               {/* Top tag */}
               <span className="absolute top-5 left-5 px-3.5 py-1.5  bg-black/35 backdrop-blur-md border border-white/25 text-[9px] sm:text-[10px] tracking-[0.22em] uppercase text-white font-semibold font-sans">
-                {exp.tag}
+                {trip.eyebrow}
               </span>
 
               {/* Bottom overlay copy */}
               <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
                 <h3 className="font-serif text-2xl sm:text-[28px] text-white tracking-tight leading-snug mb-3">
-                  {exp.title}
+                  {trip.title}
                 </h3>
-                <p className="text-sm text-stone-200/90 font-light leading-relaxed mb-5 max-w-xs">
-                  {exp.excerpt}
+                <p className="text-sm text-stone-200/90 font-light leading-relaxed mb-5 max-w-xs line-clamp-3">
+                  {trip.overview[0]}
                 </p>
                 <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-widest uppercase text-[#ffd166] font-sans">
                   Discover
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </span>
               </div>
-            </button>
+            </Link>
           ))}
         </div>
       </div>

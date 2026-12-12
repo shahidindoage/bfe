@@ -1,39 +1,21 @@
 import React from 'react';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { PACKAGES_DATA, TravelPackage } from './PackagesSection';
+import { findTravelItinerary } from '../lib/travel';
+import type { TravelItinerary } from '../lib/travel';
 
-interface FavoritesSectionProps {
-  onSelectPackage: (pkg: TravelPackage) => void;
-}
-
-const FAVORITES = [
-  {
-    num: '01',
-    pkgId: 'five-stans',
-    kicker: 'For First-Time Visitors',
-    title: 'The Five Stans, Simplified',
-    description:
-      'Never been to Central Asia? This is the gentlest way in: five countries, one private route, zero logistics on your plate.',
-    image: '/popup_mountain.jpg',
-    alt: 'Mountain landscape in Central Asia',
-    imageSide: 'left' as const,
-  },
-  {
-    num: '02',
-    pkgId: 'silk-road-adventure',
-    kicker: 'Most Requested',
-    title: 'The Silk Road at Your Own Pace',
-    description:
-      'Samarkand, Bukhara and the caravan cities — travelled privately, with every crossing and stay arranged around your rhythm.',
-    image: '/popup_road.jpg',
-    alt: 'Coastal road along an ancient trading route',
-    imageSide: 'right' as const,
-  },
+// Slugs of the journeys to feature here, in display order — pick from TRAVEL_ITINERARIES in lib/travel.ts.
+// The image alternates sides: first item image-left, second image-right, and so on.
+const FAVORITES_SLUGS = [
+  'the-best-of-the-five-stan-tour',
+  'classic-japan-tokyo-to-hiroshima',
 ];
 
-export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
-  onSelectPackage,
-}) => {
+const FAVORITE_JOURNEYS = FAVORITES_SLUGS.map((slug) => findTravelItinerary(slug)).filter(
+  (itinerary): itinerary is TravelItinerary => itinerary !== null
+);
+
+export const FavoritesSection2: React.FC = () => {
   return (
     <section
       id="favorites"
@@ -64,26 +46,15 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
 
         {/* Overlapping editorial collage features */}
         <div className="space-y-24 sm:space-y-32">
-          {FAVORITES.map((fav) => {
-            const pkg = PACKAGES_DATA.find((p) => p.id === fav.pkgId);
-            const imageFirst = fav.imageSide === 'left';
+          {FAVORITE_JOURNEYS.map((trip, index) => {
+            const imageFirst = index % 2 === 0;
 
             const imageBlock = (
               <div className={`relative md:w-[62%] ${imageFirst ? '' : 'md:order-2'}`}>
-                {/* Oversized ghost numeral overlapping the image */}
-                {/* <span
-                  aria-hidden="true"
-                  className={`absolute -top-10 sm:-top-14 ${
-                    imageFirst ? 'left-4 sm:left-8' : 'right-4 sm:right-8'
-                  } z-10 font-serif italic text-[96px] sm:text-[140px] lg:text-[160px] leading-none text-[#c59b67]/25 select-none pointer-events-none`}
-                >
-                  {fav.num}
-                </span> */}
-
                 <div className="relative h-[280px] sm:h-[400px] lg:h-[480px] overflow-hidden bg-stone-900 border border-white/15 shadow-xl shadow-black/30">
                   <img
-                    src={fav.image}
-                    alt={fav.alt}
+                    src={trip.heroImage}
+                    alt={trip.heroAlt}
                     loading="lazy"
                     className="w-full h-full object-cover"
                   />
@@ -100,15 +71,15 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
               >
                 <span className="inline-flex items-center gap-2 text-[10px] sm:text-[11px] tracking-[0.24em] uppercase font-semibold text-[#081726] font-sans mb-4">
                   <span className="w-5 h-[1px] bg-[#081726]" />
-                  {fav.kicker}
+                  {trip.eyebrow}
                 </span>
 
                 <h3 className="font-serif text-2xl sm:text-3xl lg:text-[34px] text-[#081726] tracking-tight leading-[1.2] mb-4">
-                  {fav.title}
+                  {trip.title}
                 </h3>
 
-                <p className="text-sm sm:text-[15px] text-[#081726]/75 font-light leading-relaxed mb-7">
-                  {fav.description}
+                <p className="text-sm sm:text-[15px] text-[#081726]/75 font-light leading-relaxed mb-7 line-clamp-4">
+                  {trip.overview[0]}
                 </p>
 
                 <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-widest uppercase text-[#081726] font-sans">
@@ -119,12 +90,11 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
             );
 
             return (
-              <button
-                key={fav.pkgId}
-                type="button"
-                onClick={() => pkg && onSelectPackage(pkg)}
-                className="group block w-full text-left cursor-pointer focus-visible:outline-none"
-                aria-label={`Find out more about ${fav.title}`}
+              <Link
+                key={trip.slug}
+                href={`/luxury-travel/${trip.slug}`}
+                className="group block w-full text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffd166]"
+                aria-label={`Find out more about ${trip.title}`}
               >
                 <div className="relative px-4 sm:px-6 md:px-0 md:flex md:items-center">
                   {imageFirst ? (
@@ -139,7 +109,7 @@ export const FavoritesSection2: React.FC<FavoritesSectionProps> = ({
                     </>
                   )}
                 </div>
-              </button>
+              </Link>
             );
           })}
         </div>

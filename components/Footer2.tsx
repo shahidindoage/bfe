@@ -64,7 +64,7 @@ export const Footer2: React.FC = () => {
               aria-label="Beyond Forever Earth Home"
             >
               <img
-                src="logo.png"
+                src="/logo.png"
                 alt="Beyond Forever Earth"
                 className="h-10 sm:h-14 w-auto object-contain"
               />
