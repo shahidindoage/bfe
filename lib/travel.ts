@@ -4025,7 +4025,4412 @@ export const TRAVEL_ITINERARIES: TravelItinerary[] = [
     "New Zealand's weather can change quickly, especially around glacier and alpine regions. Outdoor activities, scenic train services and glacier access are subject to local operating conditions.",
 
   relatedPackageIds: ['classic-japan-tokyo-to-hiroshima', 'ultimate-five-stans', 'silk-road-adventure'],
-}
+},
+
+
+
+{
+  slug: "epic-bali-expedition",
+  title: "Epic 5-Day Bali Expedition: Temples, Tropical Splendors, and Natural Adventure Thrills",
+  titleAccent: "Temples, Tropical Splendors, and Natural Adventure Thrills",
+  headingBefore: "Discover",
+  headingAccent: "Indonesia",
+  eyebrow: "INDONESIA · CULTURE · NATURE · DISCOVERY",
+  durationDays: 5,
+  nights: 4,
+  countries: 1,
+  price: 125000,
+  priceNote: "INR 1,25,000 per person",
+  bestTime: "April to October",
+  heroImage: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+  heroAlt: "Tropical Indonesian island landscape",
+
+  overview: [
+    "Discover Bali through a five-day blend of waterfalls, island scenery, temples and outdoor adventure.",
+    "The itinerary includes Tukad Cepung, Tibumana and Tegenungan waterfalls, a day excursion to Nusa Penida, Ayung River rafting, Bali Swing and an ATV experience.",
+    "Continue along Bali's east and south coasts to Virgin Beach, Tirta Gangga, Lempuyang Temple, GWK Cultural Park, Uluwatu Temple and a Jimbaran Bay dinner."
+  ],
+
+  highlights: [
+    {
+      icon: "days",
+      value: "5",
+      label: "Days",
+      note: "A five-day Bali adventure"
+    },
+    {
+      icon: "countries",
+      value: "1",
+      label: "Country",
+      note: "Explore Indonesia"
+    },
+    {
+      icon: "cities",
+      value: "Nusa Penida",
+      label: "Island escape",
+      note: "Discover Bali's neighbouring island"
+    },
+    {
+      icon: "mountain",
+      value: "Waterfalls",
+      label: "Natural beauty",
+      note: "Visit Tukad Cepung, Tibumana and Tegenungan"
+    },
+    {
+      icon: "heritage",
+      value: "Lempuyang",
+      label: "Temple visit",
+      note: "Explore the iconic Gates of Heaven"
+    },
+    {
+      icon: "yurt",
+      value: "Kecak Dance",
+      label: "Cultural experience",
+      note: "Enjoy the traditional performance at Uluwatu"
+    }
+  ],
+
+  summary: [
+    {
+      days: "Day 1",
+      country: "Indonesia",
+      places: "Tukad Cepung · Tibumana · Tegenungan Waterfalls",
+      stay: "Bali"
+    },
+    {
+      days: "Day 2",
+      country: "Indonesia",
+      places: "Nusa Penida · Kelingking Beach · Broken Beach · Angel's Billabong",
+      stay: "Bali"
+    },
+    {
+      days: "Day 3",
+      country: "Indonesia",
+      places: "Ayung River Rafting · Bali Swing · ATV Quad Bike",
+      stay: "Bali"
+    },
+    {
+      days: "Day 4",
+      country: "Indonesia",
+      places: "Virgin Beach · Tirta Gangga · Lempuyang Temple · Samsara Living Museum",
+      stay: "Bali"
+    },
+    {
+      days: "Day 5",
+      country: "Indonesia",
+      places: "GWK Cultural Park · Padang Padang Beach · Uluwatu Temple · Jimbaran Bay",
+      stay: "Departure"
+    }
+  ],
+
+  routeStops: [
+    {
+      label: "Bali",
+      country: "Indonesia",
+      dayRange: "Days 1–5",
+      coords: [-8.4095, 115.1889]
+    },
+    {
+      label: "Tukad Cepung Waterfall",
+      country: "Indonesia",
+      dayRange: "Day 1",
+      coords: [-8.4427, 115.3924]
+    },
+    {
+      label: "Nusa Penida",
+      country: "Indonesia",
+      dayRange: "Day 2",
+      coords: [-8.7278, 115.5444]
+    },
+    {
+      label: "Ayung River",
+      country: "Indonesia",
+      dayRange: "Day 3",
+      coords: [-8.4930, 115.2390]
+    },
+    {
+      label: "Tirta Gangga",
+      country: "Indonesia",
+      dayRange: "Day 4",
+      coords: [-8.4120, 115.5870]
+    },
+    {
+      label: "Uluwatu",
+      country: "Indonesia",
+      dayRange: "Day 5",
+      coords: [-8.8291, 115.0849]
+    }
+  ],
+
+  routeTitle: "A Journey Through Bali",
+  routeDescription: "Explore Bali's waterfalls, island scenery, adventure activities, traditional temples and beautiful southern coastline.",
+  routeNote: "The route follows the supplied five-day itinerary. Exact transfer timings and activity availability should be confirmed before booking.",
+
+  chapters: [
+    {
+      id: "bali",
+      country: "Indonesia",
+      dayRange: "Days 1–5",
+      image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+      imageAlt: "Tropical Bali landscape",
+      intro: "Discover Bali through waterfalls, island excursions, outdoor adventures, cultural landmarks and beautiful beaches.",
+      days: [
+        {
+          day: 1,
+          title: "Bali Waterfalls Exploration",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Begin the day with a convenient hotel pick-up and get ready to discover some of Bali's most beautiful waterfalls.",
+            "Visit Tukad Cepung Waterfall, hidden inside a cave-like rock formation. Walk along the scenic trail and admire the sunlight filtering through the rocks.",
+            "Continue to Tibumana Waterfall, surrounded by lush tropical greenery. Enjoy the peaceful surroundings and take photographs.",
+            "After lunch at a nearby local restaurant, proceed to Tegenungan Waterfall. Explore the area, enjoy the natural scenery and capture photographs of the cascading water.",
+            "Return to your hotel after a day exploring Bali's waterfalls.",
+            "Landmarks: Tukad Cepung Waterfall, Tibumana Waterfall and Tegenungan Waterfall."
+          ],
+          accommodation: "Amarea Ubud 5* as listed in the source.",
+          meals: "Breakfast and one lunch as listed in the package.",
+          travel: "Hotel pick-up, sightseeing transfers and return hotel transfer."
+        },
+        {
+          day: 2,
+          title: "Nusa Penida Island Tour",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Start early with a hotel pick-up and transfer to Sanur Harbour.",
+            "Board the speedboat to Nusa Penida. On arrival, meet your local guide and continue by private vehicle.",
+            "Visit Kelingking Beach, famous for its distinctive cliff formation and dramatic coastal views.",
+            "Continue to Broken Beach, known for its natural rock arch and beautiful ocean scenery.",
+            "Explore Angel's Billabong, a natural coastal formation with striking views.",
+            "Enjoy the island scenery before returning to the harbour for your speedboat journey back to Bali.",
+            "Return to your hotel after the island excursion."
+          ],
+          accommodation: "Amarea Ubud 5* as listed in the source.",
+          meals: "Breakfast. Other meals are not specified for this day.",
+          travel: "Hotel transfer, speedboat transfers and local sightseeing transport."
+        },
+        {
+          day: 3,
+          title: "Ayung River Rafting, Bali Swing and ATV Adventure",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Enjoy breakfast before setting out for a day of outdoor activities in Bali.",
+            "Experience white-water rafting along the Ayung River, surrounded by tropical forest and scenic river landscapes.",
+            "Continue to the Bali Swing and enjoy panoramic views across the surrounding greenery.",
+            "Take part in an ATV quad-bike experience and explore the natural terrain along the activity route.",
+            "After completing the activities, return to your hotel."
+          ],
+          accommodation: "Amarea Ubud 5* as listed in the source.",
+          meals: "Breakfast. Other meals are not specified for this day.",
+          travel: "Hotel transfers and transport between the activity locations."
+        },
+        {
+          day: 4,
+          title: "Virgin Beach, Tirta Gangga and Lempuyang Temple",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Depart from your hotel and travel towards Virgin Beach.",
+            "Relax on the white sand, enjoy the clear water and take in the peaceful coastal surroundings.",
+            "Continue to Tirta Gangga Water Palace, known for its gardens, fountains, koi ponds and traditional architecture.",
+            "Proceed to Lempuyang Temple, home to the famous Gates of Heaven. Explore the temple complex and enjoy the surrounding views.",
+            "Visit Samsara Living Museum to learn about Balinese culture, traditions and local heritage.",
+            "Return to your hotel after completing the day's sightseeing.",
+            "Landmarks: Virgin Beach, Tirta Gangga Water Palace, Lempuyang Temple and Samsara Living Museum."
+          ],
+          accommodation: "Amarea Ubud 5* as listed in the source.",
+          meals: "Breakfast. Other meals are not specified for this day.",
+          travel: "Hotel transfers and sightseeing transport."
+        },
+        {
+          day: 5,
+          title: "GWK Cultural Park, Uluwatu and Jimbaran Bay",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Begin the day at Garuda Wisnu Kencana Cultural Park, known for its monumental statue of Vishnu riding Garuda.",
+            "Continue to Padang Padang Beach and enjoy its white sand, coastal scenery and clear waters.",
+            "Visit Uluwatu Temple, dramatically situated on a cliff overlooking the Indian Ocean.",
+            "In the evening, watch the traditional Kecak dance performance against the sunset backdrop.",
+            "Continue to Jimbaran Bay for a seaside seafood dinner.",
+            "Return to your accommodation after the day's experiences.",
+            "Activities: GWK Cultural Park, Padang Padang Beach, Uluwatu Temple, Kecak Dance Performance and Jimbaran Bay."
+          ],
+          accommodation: "Amarea Ubud 5* as listed in the source.",
+          meals: "Breakfast and one Jimbaran dinner as listed in the package.",
+          travel: "Sightseeing transport and return hotel transfer."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "Accommodation at Amarea Ubud 5* as listed in the source.",
+    "English-speaking tour driver.",
+    "Breakfast on all days.",
+    "One lunch.",
+    "One dinner at Jimbaran.",
+    "Yogyakarta to Bali flight as listed in the source.",
+    "Meet and assist upon arrival at the international airport.",
+    "All touring in air-conditioned modern vehicles."
+  ],
+
+  includedNote: "Inclusions are based on the supplied itinerary.",
+
+  excluded: [
+    "International airfare unless separately confirmed.",
+    "Personal expenses.",
+    "Optional activities not listed as included.",
+    "Travel insurance and visa charges unless confirmed."
+  ],
+
+  travelInfo: [
+    {
+      country: "Indonesia",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The local currency is the Indonesian Rupiah (IDR)."
+        },
+        {
+          icon: "shield",
+          title: "Travel Essentials",
+          body: "Carry your passport, booking confirmations, comfortable walking shoes, sun protection and suitable clothing for outdoor activities."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Visa and entry requirements depend on your nationality. Check the current official requirements before travelling."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "April to October is generally the drier period in Bali."
+        },
+        {
+          icon: "heart",
+          title: "Local Experiences",
+          body: "Experience Balinese temples, traditional performances, local cuisine and the island's natural landscapes."
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: "Check current entry requirements and local conditions before travelling.",
+
+  relatedPackageIds: [
+    "yogyakarta-bali-experience"
+  ]
+},
+{
+  slug: "yogyakarta-bali-experience",
+  title: "Yogyakarta and Bali: A Cultural and Island Experience",
+  titleAccent: "A Cultural and Island Experience",
+  headingBefore: "Discover",
+  headingAccent: "Indonesia",
+  eyebrow: "INDONESIA · CULTURE · TEMPLES · ISLANDS",
+  durationDays: 8,
+  nights: 7,
+  countries: 1,
+  price: 150000,
+  priceNote: "Price on request",
+  bestTime: "May to September",
+  heroImage: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+  heroAlt: "Tropical Bali landscape",
+  overview: [
+    "Discover Indonesia through a journey combining the cultural heritage of Yogyakarta with the tropical landscapes and temples of Bali.",
+    "Explore Borobudur, traditional Javanese village life, the Dieng Plateau, royal palaces and Prambanan Temple.",
+    "Continue to Bali for traditional performances, waterfalls, rice terraces, temples, volcano views and beautiful beaches."
+  ],
+  highlights: [
+    {
+      icon: "days",
+      value: "8",
+      label: "Days",
+      note: "An eight-day Indonesian journey"
+    },
+    {
+      icon: "countries",
+      value: "1",
+      label: "Country",
+      note: "Explore Indonesia"
+    },
+    {
+      icon: "cities",
+      value: "Yogyakarta",
+      label: "Cultural city",
+      note: "Discover royal heritage and traditional Javanese life"
+    },
+    {
+      icon: "heritage",
+      value: "Borobudur",
+      label: "Temple experience",
+      note: "Visit the celebrated Buddhist temple complex"
+    },
+    {
+      icon: "mountain",
+      value: "Dieng Plateau",
+      label: "Highland scenery",
+      note: "Explore volcanic landscapes and ancient temples"
+    },
+    {
+      icon: "yurt",
+      value: "Bali",
+      label: "Island experience",
+      note: "Enjoy temples, beaches and traditional performances"
+    }
+  ],
+  summary: [
+    {
+      days: "Day 1",
+      country: "Indonesia",
+      places: "Yogyakarta",
+      stay: "Yogyakarta"
+    },
+    {
+      days: "Day 2",
+      country: "Indonesia",
+      places: "Borobudur · Candirejo Village",
+      stay: "Yogyakarta"
+    },
+    {
+      days: "Day 3",
+      country: "Indonesia",
+      places: "Dieng Plateau · Arjuna Temple · Sikidang Crater",
+      stay: "Yogyakarta"
+    },
+    {
+      days: "Day 4",
+      country: "Indonesia",
+      places: "Sultan Palace · Taman Sari · Kotagede · Prambanan",
+      stay: "Yogyakarta"
+    },
+    {
+      days: "Day 5",
+      country: "Indonesia",
+      places: "Yogyakarta · Bali · Ubud",
+      stay: "Bali"
+    },
+    {
+      days: "Day 6",
+      country: "Indonesia",
+      places: "Taman Ayun · GWK · Dreamland Beach · Uluwatu",
+      stay: "Bali"
+    },
+    {
+      days: "Day 7",
+      country: "Indonesia",
+      places: "Gunung Kawi · Tirta Empul · Kintamani · Tanah Lot",
+      stay: "Bali"
+    },
+    {
+      days: "Day 8",
+      country: "Indonesia",
+      places: "Bali · Departure",
+      stay: "Departure"
+    }
+  ],
+  routeStops: [
+    {
+      label: "Yogyakarta",
+      country: "Indonesia",
+      dayRange: "Days 1–5",
+      coords: [-7.7956, 110.3695]
+    },
+    {
+      label: "Borobudur",
+      country: "Indonesia",
+      dayRange: "Day 2",
+      coords: [-7.6079, 110.2038]
+    },
+    {
+      label: "Dieng Plateau",
+      country: "Indonesia",
+      dayRange: "Day 3",
+      coords: [-7.209, 109.906]
+    },
+    {
+      label: "Ubud",
+      country: "Indonesia",
+      dayRange: "Days 5–8",
+      coords: [-8.5069, 115.2625]
+    },
+    {
+      label: "Uluwatu",
+      country: "Indonesia",
+      dayRange: "Day 6",
+      coords: [-8.8291, 115.0849]
+    },
+    {
+      label: "Tanah Lot",
+      country: "Indonesia",
+      dayRange: "Day 7",
+      coords: [-8.6212, 115.0868]
+    }
+  ],
+  routeTitle: "From Java to Bali",
+  routeDescription: "Travel from Yogyakarta's historic temples and highlands to Bali's cultural landmarks, coastal scenery and tropical landscapes.",
+  routeNote: "The itinerary includes a flight from Yogyakarta to Bali.",
+
+  chapters: [
+    {
+      id: "yogyakarta-bali-experience",
+      country: "Indonesia",
+      dayRange: "Days 1–8",
+      image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+      imageAlt: "Tropical Indonesian landscape",
+      intro: "Explore the cultural treasures of Java before continuing to Bali for temples, traditional performances, waterfalls and coastal scenery.",
+      days: [
+        {
+          day: 1,
+          title: "Arrival in Yogyakarta",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Arrive at the airport in Yogyakarta, where your tour guide will welcome you.",
+            "Transfer to your hotel and check in. Spend the rest of the day at leisure, relaxing after your journey or exploring the surrounding area independently."
+          ],
+          accommodation: "Hotel in Yogyakarta; property to be confirmed.",
+          meals: "Meals as per the confirmed package.",
+          travel: "Airport pick-up and hotel transfer."
+        },
+        {
+          day: 2,
+          title: "Borobudur and Candirejo Village",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Begin the day with a visit to Borobudur Temple. Experience the remarkable architecture and spiritual atmosphere of this celebrated Buddhist monument.",
+            "Continue to Candirejo Village, where traditional Javanese customs and everyday village life are preserved.",
+            "Discover local activities such as making cassava chips, learning to play gamelan and exploring vegetable gardens.",
+            "You may also choose to explore the village by traditional horse carriage."
+          ],
+          accommodation: "Hotel in Yogyakarta; property to be confirmed.",
+          meals: "Meals as per the confirmed package.",
+          travel: "Road transfers between Yogyakarta, Borobudur and Candirejo."
+        },
+        {
+          day: 3,
+          title: "Dieng Plateau Exploration",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "After breakfast, travel approximately 116 kilometres from Yogyakarta to the Dieng Plateau, situated at an elevation of around 2,093 metres.",
+            "Visit the Arjuna Temple Complex, one of the oldest temple groups in Java.",
+            "Continue to Sikidang Crater and explore the area's volcanic landscape.",
+            "Discover Telaga Warna and Telaga Pengilon, two lakes known for their distinctive natural scenery.",
+            "After sightseeing and lunch, return to Yogyakarta for an overnight stay."
+          ],
+          accommodation: "Hotel in Yogyakarta; property to be confirmed.",
+          meals: "Breakfast and lunch as described in the itinerary.",
+          travel: "Round-trip road transfers between Yogyakarta and Dieng Plateau."
+        },
+        {
+          day: 4,
+          title: "Yogyakarta Heritage and Prambanan Temple",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Visit the Sultan Palace, the historic residence of the royal family of Yogyakarta.",
+            "Continue by traditional pedicab to Taman Sari Water Castle, once used as a royal retreat and bathing complex.",
+            "Explore Pasar Burung and continue towards Kotagede, the historic capital of the Mataram Kingdom and a centre for traditional silver craftsmanship.",
+            "Visit Malioboro, a lively shopping street known for souvenirs and local products.",
+            "End the day at Prambanan Temple, an impressive Hindu temple complex renowned for its architecture and cultural significance."
+          ],
+          accommodation: "Hotel in Yogyakarta; property to be confirmed.",
+          meals: "Meals as per the confirmed package.",
+          travel: "Local sightseeing transfers and traditional pedicab experience."
+        },
+        {
+          day: 5,
+          title: "Yogyakarta to Bali and Ubud Exploration",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Transfer to the airport for your flight from Yogyakarta to Bali.",
+            "On arrival, meet your local guide and begin exploring the cultural attractions of Ubud.",
+            "Watch the traditional Barong dance performance in Batubulan Village, depicting the symbolic battle between good and evil.",
+            "Visit Celuk Village, known for its traditional gold and silver craftsmanship, followed by Batuan Village, celebrated for its local painting traditions.",
+            "Continue to Tegenungan Waterfall and enjoy its beautiful natural surroundings.",
+            "After lunch, visit the Tegalalang Rice Terrace, Ubud Monkey Forest, Ubud Royal Palace and Ubud Market.",
+            "Return to your hotel after a day of cultural and scenic experiences."
+          ],
+          accommodation: "Hotel in Bali; property to be confirmed.",
+          meals: "Breakfast and lunch as per the confirmed package.",
+          travel: "Flight from Yogyakarta to Bali, airport transfers and Ubud sightseeing."
+        },
+        {
+          day: 6,
+          title: "Bali Temples and Uluwatu Sunset Experience",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Begin with a visit to Taman Ayun Temple, a beautiful royal temple associated with the Mengwi Dynasty.",
+            "Continue to Garuda Wisnu Kencana Cultural Park and admire the monumental statue of Lord Vishnu riding Garuda.",
+            "Proceed to Dreamland Beach, known for its coastal scenery and surfing opportunities.",
+            "Visit Uluwatu Temple, dramatically positioned on a cliff overlooking the Indian Ocean.",
+            "Enjoy the traditional Kecak and fire dance performance near the temple.",
+            "End the day with a seafood dinner at Jimbaran Beach before returning to your hotel."
+          ],
+          accommodation: "Hotel in Bali; property to be confirmed.",
+          meals: "Breakfast and Jimbaran dinner as per the confirmed package.",
+          travel: "Private sightseeing transfers around southern Bali."
+        },
+        {
+          day: 7,
+          title: "Kintamani Volcano and Tanah Lot Sunset Tour",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Meet your guide at the hotel and begin the day's sightseeing.",
+            "Visit Gunung Kawi Temple, known for its ancient royal shrines carved into the surrounding rock.",
+            "Continue to Tirta Empul Temple, famous for its sacred spring water and traditional purification rituals.",
+            "Travel to Kintamani Village for spectacular views of Mount Batur and Lake Batur.",
+            "Enjoy lunch at a restaurant overlooking the volcanic landscape.",
+            "Continue to Taman Ayun Temple before visiting Tanah Lot, one of Bali's most recognisable sea temples.",
+            "Enjoy the coastal scenery and sunset views before returning to your hotel."
+          ],
+          accommodation: "Hotel in Bali; property to be confirmed.",
+          meals: "Breakfast and lunch as per the confirmed package.",
+          travel: "Full-day sightseeing transfers around Bali."
+        },
+        {
+          day: 8,
+          title: "Departure from Bali",
+          image: "https://images.pexels.com/photos/2474690/pexels-photo-2474690.jpeg",
+          paragraphs: [
+            "Enjoy breakfast at your hotel, subject to your departure schedule.",
+            "Check out and transfer to the airport for your onward journey."
+          ],
+          accommodation: "Check-out and departure.",
+          meals: "Breakfast as per the confirmed package.",
+          travel: "Hotel-to-airport transfer."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "English-speaking tour driver and local guides as listed.",
+    "Breakfast and meals as specified in the confirmed package.",
+    "Flight from Yogyakarta to Bali.",
+    "Airport meet-and-assist.",
+    "Sightseeing transfers in air-conditioned vehicles."
+  ],
+  includedNote: "Confirm accommodation, daily meal inclusions, entrance fees and flight baggage allowance with the supplier before publishing.",
+  excluded: [
+    "International airfare unless confirmed.",
+    "Personal expenses.",
+    "Travel insurance.",
+    "Visa and entry fees.",
+    "Meals and activities not specified as included."
+  ],
+  travelInfo: [
+    {
+      country: "Indonesia",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The local currency is the Indonesian Rupiah (IDR)."
+        },
+        {
+          icon: "shield",
+          title: "Travel Essentials",
+          body: "Carry your passport, booking confirmations, comfortable walking shoes, sun protection and suitable clothing for temple visits."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Entry requirements depend on your nationality. Check current official requirements before travelling."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "May to September is generally a drier period across much of Java and Bali."
+        },
+        {
+          icon: "heart",
+          title: "Local Experiences",
+          body: "Respect local customs at temples and dress modestly when visiting religious sites."
+        }
+      ]
+    }
+  ],
+  travelInfoNote: "Check current entry requirements and local conditions before travelling.",
+  relatedPackageIds: [
+    "epic-bali-expedition"
+  ]
+},
+{
+  slug: 'morocco-desert-tangier-to-south',
+  title: 'Morocco Desert Tour: From Tangier to the South',
+  titleAccent: 'From Tangier to the South',
+  headingBefore: 'Discover',
+  headingAccent: 'Morocco',
+  eyebrow: 'MOROCCO · CULTURE · NATURE · DISCOVERY',
+  durationDays: 12,
+  nights: 11,
+  countries: 1,
+  price: 275833,
+  priceNote: 'INR 2,75,833 per person',
+  bestTime: 'March to May and September to November are generally comfortable for travelling across Morocco.',
+  heroImage: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+  heroAlt: 'Moroccan desert and mountain landscape',
+
+  overview: [
+    'Experience the magic of Morocco on a 12-day journey from the northern coast to the southern deserts.',
+    'Explore the blue streets of Chefchaouen, the Roman ruins of Volubilis, the imperial city of Fes and the spectacular Sahara Desert.',
+    'Continue through the dramatic landscapes of Todra Gorge, Dades Valley and Ait Ben Haddou before discovering Marrakech and the Atlantic coast of Essaouira.'
+  ],
+
+  highlights: [
+    {
+      icon: 'days',
+      value: '12 Days',
+      label: 'Journey',
+      note: 'A 12-day journey through Morocco’s cultural cities, mountains and desert landscapes.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Volubilis',
+      label: 'Roman Heritage',
+      note: 'Explore the remarkable Roman ruins and historic architecture of Volubilis.'
+    },
+    {
+      icon: 'cities',
+      value: 'Fes & Marrakech',
+      label: 'Imperial Cities',
+      note: 'Discover traditional medinas, historic palaces and vibrant city life.'
+    },
+    {
+      icon: 'mountain',
+      value: 'Atlas Mountains',
+      label: 'Scenic Routes',
+      note: 'Travel through dramatic mountain scenery and beautiful valleys.'
+    },
+    {
+      icon: 'yurt',
+      value: 'Sahara Desert',
+      label: 'Desert Stay',
+      note: 'Experience the Sahara and spend time among the dunes of Erg Chebbi.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Ait Ben Haddou',
+      label: 'UNESCO Heritage',
+      note: 'Visit the historic fortified village and its traditional earthen architecture.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Morocco',
+      places: 'Tangier - Chefchaouen',
+      stay: 'Dar Echchaouen Maison d’hôtes & Riad or similar'
+    },
+    {
+      days: 'Day 2',
+      country: 'Morocco',
+      places: 'Chefchaouen - Volubilis - Meknes - Fes',
+      stay: 'Riad Fez Mahal or similar'
+    },
+    {
+      days: 'Day 3',
+      country: 'Morocco',
+      places: 'Fes',
+      stay: 'Riad Fez Mahal or similar'
+    },
+    {
+      days: 'Day 4',
+      country: 'Morocco',
+      places: 'Fes - Ifrane - Midelt - Merzouga',
+      stay: 'Riad Dar Hassan or similar'
+    },
+    {
+      days: 'Day 5',
+      country: 'Morocco',
+      places: 'Merzouga - Khamlia - Erg Chebbi',
+      stay: 'Tiziri Desert Camp or similar'
+    },
+    {
+      days: 'Day 6',
+      country: 'Morocco',
+      places: 'Merzouga - Todra Gorge - M’goun',
+      stay: 'Desert-region accommodation; confirm property'
+    },
+    {
+      days: 'Day 7',
+      country: 'Morocco',
+      places: 'Dades Gorges - Roses Valley - Ouarzazate',
+      stay: 'Dar Blues or similar'
+    },
+    {
+      days: 'Day 8',
+      country: 'Morocco',
+      places: 'Ouarzazate - Ait Ben Haddou - Boumalne Dades',
+      stay: 'Dar Blues or similar'
+    },
+    {
+      days: 'Day 9',
+      country: 'Morocco',
+      places: 'Boumalne Dades - Ouarzazate - Marrakech',
+      stay: 'Art Place Hotel & Ryad Marrakech or similar'
+    },
+    {
+      days: 'Day 10',
+      country: 'Morocco',
+      places: 'Marrakech - Essaouira',
+      stay: 'Riad Mimouna or similar'
+    },
+    {
+      days: 'Day 11',
+      country: 'Morocco',
+      places: 'Essaouira - Marrakech',
+      stay: 'Art Place Hotel & Ryad Marrakech or similar'
+    },
+    {
+      days: 'Day 12',
+      country: 'Morocco',
+      places: 'Marrakech - Casablanca',
+      stay: 'Departure'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Tangier',
+      country: 'Morocco',
+      dayRange: 'Day 1',
+      coords: [35.7595, -5.834]
+    },
+    {
+      label: 'Chefchaouen',
+      country: 'Morocco',
+      dayRange: 'Days 1–2',
+      coords: [35.1688, -5.2636]
+    },
+    {
+      label: 'Volubilis',
+      country: 'Morocco',
+      dayRange: 'Day 2',
+      coords: [34.0715, -5.5557]
+    },
+    {
+      label: 'Fes',
+      country: 'Morocco',
+      dayRange: 'Days 2–4',
+      coords: [34.0331, -5.0003]
+    },
+    {
+      label: 'Ifrane',
+      country: 'Morocco',
+      dayRange: 'Day 4',
+      coords: [33.5228, -5.1107]
+    },
+    {
+      label: 'Merzouga',
+      country: 'Morocco',
+      dayRange: 'Days 4–6',
+      coords: [31.0802, -4.0134]
+    },
+    {
+      label: 'Todra Gorge',
+      country: 'Morocco',
+      dayRange: 'Day 6',
+      coords: [31.5885, -5.5905]
+    },
+    {
+      label: 'Boumalne Dades',
+      country: 'Morocco',
+      dayRange: 'Days 7–9',
+      coords: [31.3748, -5.9847]
+    },
+    {
+      label: 'Ouarzazate',
+      country: 'Morocco',
+      dayRange: 'Days 8–9',
+      coords: [30.9335, -6.937]
+    },
+    {
+      label: 'Marrakech',
+      country: 'Morocco',
+      dayRange: 'Days 9–12',
+      coords: [31.6295, -7.9811]
+    },
+    {
+      label: 'Essaouira',
+      country: 'Morocco',
+      dayRange: 'Days 10–11',
+      coords: [31.5085, -9.7595]
+    },
+    {
+      label: 'Casablanca',
+      country: 'Morocco',
+      dayRange: 'Day 12',
+      coords: [33.5731, -7.5898]
+    }
+  ],
+
+  routeTitle: 'From Northern Morocco to the Sahara',
+  routeDescription: 'Travel from Tangier and Chefchaouen through Fes and the Sahara Desert before continuing across the Atlas Mountains to Marrakech and Essaouira.',
+  routeNote: 'Route coordinates are approximate city or landmark reference points.',
+
+  chapters: [
+    {
+      id: 'morocco-desert-tangier-to-south',
+      country: 'Morocco',
+      dayRange: 'Days 1–12',
+      image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+      imageAlt: 'Moroccan desert and mountain landscape',
+      intro: 'Discover Morocco’s northern towns, imperial heritage, desert landscapes and Atlantic coast on this 12-day journey.',
+      days: [
+        {
+          day: 1,
+          title: 'Tangier - Chefchaouen',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Your journey begins with a warm welcome at Ibn Battuta Airport in Tangier. Meet your driver-guide and begin exploring the city, often called the Bride of the North.',
+            'Visit the impressive Hercules Cave and Cap Spartel, where the Atlantic Ocean meets the Mediterranean Sea. Continue with a walk through Tangier’s historic Medina before travelling across the Rif Mountains.',
+            'Arrive in Chefchaouen, the famous Blue Pearl of Morocco. Explore its blue-painted streets and charming alleyways before settling into your riad.'
+          ],
+          accommodation: 'Dar Echchaouen Maison d’hôtes & Riad or similar.',
+          meals: 'Meals as per the confirmed tour arrangement.',
+          travel: 'Airport pickup, guided Tangier sightseeing and road transfer to Chefchaouen.'
+        },
+        {
+          day: 2,
+          title: 'Chefchaouen - Volubilis - Meknes - Fes',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, depart for Fes. En route, visit the remarkable Roman ruins of Volubilis, a UNESCO World Heritage Site known for its preserved mosaics and ancient architecture.',
+            'Continue to Meknes, one of Morocco’s imperial cities. Explore its historic Medina and impressive fortified walls before travelling onward to Fes.',
+            'Arrive in Fes and check in to your accommodation for the evening.'
+          ],
+          accommodation: 'Riad Fez Mahal or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Private road transfer through Volubilis and Meknes to Fes.'
+        },
+        {
+          day: 3,
+          title: 'Discover Fes',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Spend the day discovering Fes, one of Morocco’s most historic imperial cities. Explore its traditional Medina, narrow lanes and distinctive architecture.',
+            'Experience the city’s cultural heritage, traditional markets and local atmosphere with a local guide.',
+            'Return to your accommodation after the sightseeing programme.'
+          ],
+          accommodation: 'Riad Fez Mahal or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Local guided sightseeing in Fes.'
+        },
+        {
+          day: 4,
+          title: 'Fes - Ifrane - Midelt - Merzouga',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, leave Fes and travel towards the Sahara region. Pass through Ifrane, known for its distinctive architecture and mountain setting.',
+            'Continue through the landscapes around Midelt before reaching Merzouga, the gateway to the Erg Chebbi dunes.',
+            'Arrive in the desert region and check in to your accommodation.'
+          ],
+          accommodation: 'Riad Dar Hassan or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Private road journey through Ifrane and Midelt to Merzouga.'
+        },
+        {
+          day: 5,
+          title: 'Merzouga - Khamlia - Erg Chebbi',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Discover the desert surroundings of Merzouga and visit Khamlia, a village known for its distinctive traditional music and cultural heritage.',
+            'Continue towards the spectacular Erg Chebbi dunes and experience the changing colours of the Sahara landscape.',
+            'Enjoy the desert atmosphere and spend the night at a desert camp.'
+          ],
+          accommodation: 'Tiziri Desert Camp or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Local desert touring and transfer to the Sahara camp.'
+        },
+        {
+          day: 6,
+          title: 'Merzouga - Todra Gorge - M’goun',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Leave the desert region and continue through Morocco’s dramatic southern landscapes.',
+            'Travel towards Todra Gorge, famous for its towering limestone canyon walls and striking scenery.',
+            'Continue through the surrounding mountain and valley region towards M’goun.'
+          ],
+          accommodation: 'Accommodation in the M’goun or surrounding area; confirm the property with the supplier.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Private road transfer from Merzouga through Todra Gorge.'
+        },
+        {
+          day: 7,
+          title: 'Dades Gorges - Roses Valley - Ouarzazate',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Continue through the Dades Valley, where mountain scenery, dramatic rock formations and traditional settlements create a memorable landscape.',
+            'Travel through the Roses Valley, known for its rose-growing villages and local products.',
+            'Proceed towards Ouarzazate, enjoying the changing scenery along the route.'
+          ],
+          accommodation: 'Dar Blues or similar, subject to the confirmed overnight stop.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Private road journey through Dades Valley and Roses Valley.'
+        },
+        {
+          day: 8,
+          title: 'Ouarzazate - Ait Ben Haddou - Boumalne Dades',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Explore the important sights around Ouarzazate and visit the historic Kasbah of Ait Ben Haddou, a remarkable example of traditional Moroccan earthen architecture.',
+            'The fortified village is recognised as a UNESCO World Heritage Site and lies along the historic caravan route between the desert and Marrakech.',
+            'Continue through the southern landscapes towards the Dades region.'
+          ],
+          accommodation: 'Dar Blues or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Private road transfer with sightseeing around Ouarzazate and Ait Ben Haddou.'
+        },
+        {
+          day: 9,
+          title: 'Boumalne Dades - Ouarzazate - Marrakech',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, travel towards Marrakech through Ouarzazate. Visit Atlas Studios, where you can discover the region’s connection with film production.',
+            'Continue across the High Atlas Mountains via the Tizi n’Tichka Pass, enjoying spectacular mountain views along the way.',
+            'Arrive in Marrakech and enjoy some free time before settling into your accommodation.'
+          ],
+          accommodation: 'Art Place Hotel & Ryad Marrakech or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Private road transfer through Ouarzazate and the Tizi n’Tichka Pass.'
+        },
+        {
+          day: 10,
+          title: 'Marrakech - Essaouira',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Discover Marrakech with an official local guide. Visit Bahia Palace, known for its beautiful gardens and architecture, and the historic Saadian Tombs.',
+            'Continue to Koutoubia Mosque and Jemaa el-Fnaa, the city’s famous central square and marketplace.',
+            'After the guided tour, transfer to Essaouira for an overnight stay.'
+          ],
+          accommodation: 'Riad Mimouna or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Guided sightseeing in Marrakech followed by a road transfer to Essaouira.'
+        },
+        {
+          day: 11,
+          title: 'Essaouira - Marrakech',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Enjoy time exploring Essaouira, a charming coastal city known for its fortified Medina, art galleries, boutiques and atmospheric fishing port.',
+            'Discover the traditional fishing boats and local coastal culture. The city is also popular with windsurfers, particularly between April and November.',
+            'Your driver will collect you at around 2 pm for the return journey to Marrakech.'
+          ],
+          accommodation: 'Art Place Hotel & Ryad Marrakech or similar.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Free time in Essaouira followed by a road transfer to Marrakech.'
+        },
+        {
+          day: 12,
+          title: 'Marrakech - Casablanca Departure',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, prepare for your departure transfer from Marrakech to Casablanca Airport.',
+            'Your Moroccan journey comes to an end with memories of historic cities, mountain landscapes, traditional villages and the Sahara Desert.'
+          ],
+          accommodation: 'No overnight accommodation; departure day.',
+          meals: 'Breakfast as per the confirmed tour arrangement.',
+          travel: 'Transfer from Marrakech to Casablanca Airport.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Accommodation for 11 nights as per the listed itinerary.',
+    'Hotel and riad stays in the destinations specified in the accommodation plan.',
+    'Desert camp accommodation in the Merzouga region.',
+    'English-speaking tour driver.',
+    'Local guides in Chefchaouen, Fes and Marrakech.',
+    'Breakfast throughout the tour.',
+    'Six lunches, as listed in the supplied package information.',
+    'Airport meet-and-assist service.',
+    'Touring in air-conditioned modern vehicles.'
+  ],
+
+  includedNote: 'Accommodation names are subject to availability and may be replaced by similar properties. Confirm the final hotel allocation and meal plan with the supplier.',
+
+  excluded: [
+    'International airfare unless separately confirmed.',
+    'Visa fees and travel insurance.',
+    'Personal expenses, tips and gratuities.',
+    'Meals not specifically listed as included.',
+    'Optional activities and services not mentioned in the package inclusions.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Morocco',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Moroccan Dirham (MAD). Carry some local currency for small purchases and personal expenses.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Carry your passport, booking confirmations and travel documents. Comfortable walking shoes and clothing suitable for changing temperatures are recommended.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Entry and visa requirements depend on your nationality. Check the latest official requirements before travelling.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'March to May and September to November are generally comfortable periods for exploring Moroccan cities and desert regions.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'Discover Morocco through its traditional medinas, historic architecture, local markets, mountain landscapes and Sahara Desert experiences.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Travel conditions, entry requirements and seasonal activities should be checked before departure.',
+
+  relatedPackageIds: [
+    'morocco-imperial-cities-desert',
+    'ancient-egypt-nile-cruise',
+    'egypt-nile-journey',
+    'best-of-jordan'
+  ]
+},
+{
+  slug: 'morocco-imperial-cities-desert',
+  title: '12-Day Private Tour from Casablanca: Imperial Cities and Desert',
+  titleAccent: 'Imperial Cities and Desert',
+  headingBefore: 'Discover',
+  headingAccent: 'Morocco',
+  eyebrow: 'MOROCCO · CULTURE · NATURE · DISCOVERY',
+  durationDays: 12,
+  nights: 11,
+  countries: 1,
+  price: 311850,
+  priceNote: 'INR 3,11,850 per person',
+  bestTime: 'March to May and September to November are generally comfortable for city and desert travel.',
+  heroImage: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+  heroAlt: 'Moroccan desert and mountain landscape',
+
+  overview: [
+    "Experience Morocco's imperial cities, Atlantic towns, mountain scenery and Sahara Desert on a private 12-day journey.",
+    'Begin in Casablanca and travel through Rabat, Asilah, Tangier and the blue-painted streets of Chefchaouen. Discover the ancient Roman ruins of Volubilis, the imperial city of Meknes and the historic medina of Fes.',
+    'Continue south through the Middle Atlas Mountains to Merzouga and the Sahara Desert, then explore the dramatic landscapes of Boumalne Dades, Ouarzazate, Marrakech and Essaouira.'
+  ],
+
+  highlights: [
+    {
+      icon: 'heritage',
+      value: 'Hassan II Mosque',
+      label: 'Casablanca',
+      note: 'Discover one of Morocco’s most recognisable landmarks and its impressive architecture.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Imperial Cities',
+      label: 'History',
+      note: 'Explore the heritage and historic landmarks of Rabat, Meknes, Fes and Marrakech.'
+    },
+    {
+      icon: 'cities',
+      value: 'Chefchaouen',
+      label: 'Blue Pearl',
+      note: 'Wander through the blue-painted lanes and charming medina of the Rif Mountains.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Fes Medina',
+      label: 'Culture',
+      note: 'Experience traditional markets, historic architecture and the cultural heart of Fes.'
+    },
+    {
+      icon: 'yurt',
+      value: 'Sahara Desert',
+      label: 'Adventure',
+      note: 'Enjoy the desert landscape around Merzouga and an overnight experience at a Berber desert camp.'
+    },
+    {
+      icon: 'mountain',
+      value: 'Atlas Mountains',
+      label: 'Landscapes',
+      note: 'Travel through mountain passes, dramatic gorges and traditional kasbah villages.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Morocco',
+      places: 'Casablanca',
+      stay: 'Val Danfa or similar'
+    },
+    {
+      days: 'Day 2',
+      country: 'Morocco',
+      places: 'Casablanca - Rabat - Asilah - Tangier',
+      stay: 'Palais Zahia or similar'
+    },
+    {
+      days: 'Day 3',
+      country: 'Morocco',
+      places: 'Tangier - Chefchaouen',
+      stay: 'Dar Echchaouen Maison d’hôtes & Riad or similar'
+    },
+    {
+      days: 'Day 4',
+      country: 'Morocco',
+      places: 'Chefchaouen - Volubilis - Meknes - Fes',
+      stay: 'Riad Fez Mahal or similar'
+    },
+    {
+      days: 'Day 5',
+      country: 'Morocco',
+      places: 'Fes',
+      stay: 'Riad Fez Mahal or similar'
+    },
+    {
+      days: 'Day 6',
+      country: 'Morocco',
+      places: 'Fes - Ifrane - Midelt - Merzouga',
+      stay: 'Riad Dar Hassan or similar'
+    },
+    {
+      days: 'Day 7',
+      country: 'Morocco',
+      places: 'Merzouga - Sahara Desert',
+      stay: 'Tiziri Desert Camp or similar'
+    },
+    {
+      days: 'Day 8',
+      country: 'Morocco',
+      places: 'Merzouga - Tinghir - Boumalne Dades',
+      stay: 'Dar Blues or similar'
+    },
+    {
+      days: 'Day 9',
+      country: 'Morocco',
+      places: 'Boumalne Dades - Ouarzazate - Marrakech',
+      stay: 'Art Place Hotel & Ryad Marrakech or similar'
+    },
+    {
+      days: 'Day 10',
+      country: 'Morocco',
+      places: 'Marrakech - Essaouira',
+      stay: 'Riad Mimouna or similar'
+    },
+    {
+      days: 'Day 11',
+      country: 'Morocco',
+      places: 'Essaouira - Marrakech',
+      stay: 'Art Place Hotel & Ryad Marrakech or similar'
+    },
+    {
+      days: 'Day 12',
+      country: 'Morocco',
+      places: 'Marrakech - Casablanca',
+      stay: 'Departure'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Casablanca',
+      country: 'Morocco',
+      dayRange: 'Day 1–2',
+      coords: [33.5731, -7.5898]
+    },
+    {
+      label: 'Rabat',
+      country: 'Morocco',
+      dayRange: 'Day 2',
+      coords: [34.0209, -6.8416]
+    },
+    {
+      label: 'Asilah',
+      country: 'Morocco',
+      dayRange: 'Day 2',
+      coords: [35.465, -6.0348]
+    },
+    {
+      label: 'Tangier',
+      country: 'Morocco',
+      dayRange: 'Day 2–3',
+      coords: [35.7595, -5.834]
+    },
+    {
+      label: 'Chefchaouen',
+      country: 'Morocco',
+      dayRange: 'Day 3–4',
+      coords: [35.1688, -5.2636]
+    },
+    {
+      label: 'Volubilis',
+      country: 'Morocco',
+      dayRange: 'Day 4',
+      coords: [34.0736, -5.5547]
+    },
+    {
+      label: 'Meknes',
+      country: 'Morocco',
+      dayRange: 'Day 4',
+      coords: [33.8935, -5.5473]
+    },
+    {
+      label: 'Fes',
+      country: 'Morocco',
+      dayRange: 'Day 4–6',
+      coords: [34.0331, -5.0003]
+    },
+    {
+      label: 'Ifrane',
+      country: 'Morocco',
+      dayRange: 'Day 6',
+      coords: [33.5228, -5.1109]
+    },
+    {
+      label: 'Merzouga',
+      country: 'Morocco',
+      dayRange: 'Day 6–8',
+      coords: [31.0802, -4.0134]
+    },
+    {
+      label: 'Boumalne Dades',
+      country: 'Morocco',
+      dayRange: 'Day 8–9',
+      coords: [31.3748, -5.978]
+    },
+    {
+      label: 'Ouarzazate',
+      country: 'Morocco',
+      dayRange: 'Day 9',
+      coords: [30.9335, -6.937]
+    },
+    {
+      label: 'Marrakech',
+      country: 'Morocco',
+      dayRange: 'Day 9–12',
+      coords: [31.6295, -7.9811]
+    },
+    {
+      label: 'Essaouira',
+      country: 'Morocco',
+      dayRange: 'Day 10–11',
+      coords: [31.5085, -9.7595]
+    }
+  ],
+
+  routeTitle: 'A Journey Through Morocco',
+  routeDescription: 'Travel from Casablanca through Morocco’s imperial cities and northern coastal towns before crossing the Atlas Mountains to the Sahara Desert, Marrakech and Essaouira.',
+  routeNote: 'Route-stop coordinates are approximate city or landmark reference points for map display.',
+
+  chapters: [
+    {
+      id: 'morocco-imperial-cities-desert',
+      country: 'Morocco',
+      dayRange: 'Days 1–12',
+      image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+      imageAlt: 'Moroccan desert and mountain landscape',
+      intro: 'Discover Morocco through its imperial cities, historic medinas, coastal towns, mountain landscapes and the golden dunes of the Sahara.',
+      days: [
+        {
+          day: 1,
+          title: 'Arrival in Casablanca',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Welcome to Morocco. On arrival at Casablanca International Airport, you will be greeted by your representative and transferred to your hotel.',
+            'After check-in, enjoy some time to relax following your journey. The rest of the day is at leisure, giving you an opportunity to settle in and prepare for the adventure ahead.'
+          ],
+          accommodation: 'Val Danfa or similar, Casablanca.',
+          meals: 'Meals as per the confirmed hotel and tour arrangement.',
+          travel: 'Airport pickup and private transfer to the hotel.'
+        },
+        {
+          day: 2,
+          title: 'Casablanca - Rabat - Asilah - Tangier',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Begin the day with a sightseeing excursion through Casablanca. Visit Mohammed V Square, an attractive public square surrounded by French colonial architecture, and discover the impressive Hassan II Mosque, known for its monumental architecture and striking minaret.',
+            'Continue to Rabat, Morocco’s capital city. Explore the historic Oudaya district, Hassan Tower and the Mausoleum of Mohammed V, which houses the tombs of King Mohammed V, King Hassan II and Prince Abdallah.',
+            'The journey continues towards the Atlantic coast and the charming town of Asilah, known for its whitewashed buildings, artistic atmosphere and historic medina. Later, proceed to Tangier for your overnight stay.'
+          ],
+          accommodation: 'Palais Zahia or similar, Tangier.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Private air-conditioned road transfer through Casablanca, Rabat and Asilah to Tangier.'
+        },
+        {
+          day: 3,
+          title: 'Tangier - Chefchaouen',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, explore Tangier, a historic port city situated near the meeting point of the Atlantic Ocean and the Mediterranean Sea. Discover its lively medina, traditional streets and coastal atmosphere.',
+            'Continue towards Chefchaouen, travelling through the scenic landscapes of the Rif Mountains. Known as the Blue Pearl of Morocco, Chefchaouen is famous for its blue-painted houses, narrow lanes and peaceful mountain setting.',
+            'On arrival, enjoy time to explore the picturesque medina and its charming streets before settling into your accommodation.'
+          ],
+          accommodation: 'Dar Echchaouen Maison d’hôtes & Riad or similar, Chefchaouen.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Private road transfer from Tangier to Chefchaouen.'
+        },
+        {
+          day: 4,
+          title: 'Chefchaouen - Volubilis - Meknes - Fes',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, depart for Fes. En route, visit the remarkable Roman ruins of Volubilis, a UNESCO World Heritage Site renowned for its well-preserved mosaics, ancient columns and archaeological remains.',
+            'Continue to Meknes, one of Morocco’s historic imperial cities. Explore its traditional medina and impressive fortified walls, which reflect the city’s important royal past.',
+            'After sightseeing, continue to Fes and check in at your accommodation for the night.'
+          ],
+          accommodation: 'Riad Fez Mahal or similar, Fes.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Private road transfer via Volubilis and Meknes to Fes.'
+        },
+        {
+          day: 5,
+          title: 'Discover the Historic City of Fes',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Spend the day discovering Fes, one of Morocco’s most fascinating imperial cities. Explore its historic medina, a maze of narrow streets, traditional markets, artisan workshops and centuries-old architecture.',
+            'Experience the city’s rich cultural heritage and traditional way of life. Discover historic religious and architectural landmarks, bustling souks and the craftsmanship that has made Fes famous.',
+            'After the guided exploration, enjoy some free time to experience the atmosphere of the city at your own pace.'
+          ],
+          accommodation: 'Riad Fez Mahal or similar, Fes.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Local sightseeing with a guide in Fes.'
+        },
+        {
+          day: 6,
+          title: 'Fes - Ifrane - Midelt - Merzouga',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, leave Fes and travel towards the Sahara region. The journey takes you through the Middle Atlas Mountains and the scenic town of Ifrane, known for its distinctive architecture and green surroundings.',
+            'Continue through the changing landscapes towards Midelt, with opportunities to admire the mountain scenery along the way.',
+            'Proceed towards Merzouga, the gateway to the spectacular Erg Chebbi dunes. On arrival, check in at your accommodation and enjoy the desert atmosphere.'
+          ],
+          accommodation: 'Riad Dar Hassan or similar, Merzouga.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Private road transfer from Fes to Merzouga via Ifrane and Midelt.'
+        },
+        {
+          day: 7,
+          title: 'Explore Merzouga and the Sahara Desert',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Enjoy a day discovering the remarkable desert surroundings of Merzouga. Experience the vast dunes of Erg Chebbi and the distinctive landscapes of the Sahara.',
+            'Spend time appreciating the local desert culture and the traditional way of life of the communities in this region.',
+            'As the day draws to a close, enjoy the changing colours of the desert landscape before spending the night at a Berber desert camp under the open sky.'
+          ],
+          accommodation: 'Tiziri Desert Camp or similar, Merzouga.',
+          meals: 'Breakfast and dinner as specified in the desert-camp arrangement.',
+          travel: 'Local desert transfers and camp access as arranged by the tour operator.'
+        },
+        {
+          day: 8,
+          title: 'Merzouga - Tinghir - Boumalne Dades',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Wake up early to admire the changing colours of the Sahara at sunrise. After breakfast, begin the journey west through the desert landscapes and the historic Tafilalet region.',
+            'Continue towards Tinghir, a beautiful area known for its palm groves and dramatic limestone scenery. Discover the impressive Todgha Gorge, where towering rock walls rise above the river valley.',
+            'Continue to Boumalne Dades, a scenic destination surrounded by rugged mountain formations and the landscapes of the Dades Valley. Check in for your overnight stay.'
+          ],
+          accommodation: 'Dar Blues or similar, Boumalne Dades.',
+          meals: 'Breakfast and dinner as specified in the tour arrangement.',
+          travel: 'Private road transfer from Merzouga through Tinghir to Boumalne Dades.'
+        },
+        {
+          day: 9,
+          title: 'Boumalne Dades - Ouarzazate - Marrakech',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'After breakfast, depart for Marrakech through Ouarzazate. Discover the city’s cinematic heritage with a visit to Atlas Studios, where visitors can learn about the region’s connection with film production.',
+            'Continue to the historic Kasbah of Ait Ben Haddou, a remarkable example of traditional Moroccan earthen architecture and a UNESCO World Heritage Site. This fortified village once formed an important stop along historic caravan routes.',
+            'The journey continues through the spectacular High Atlas Mountains, crossing the Tizi n’Tichka Pass before reaching Marrakech. Enjoy some free time after arrival.'
+          ],
+          accommodation: 'Art Place Hotel & Ryad Marrakech or similar, Marrakech.',
+          meals: 'Breakfast and dinner as specified in the tour arrangement.',
+          travel: 'Private road transfer through Ouarzazate and the Tizi n’Tichka mountain pass to Marrakech.'
+        },
+        {
+          day: 10,
+          title: 'Marrakech Sightseeing - Essaouira',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Begin the day with a guided exploration of Marrakech. Visit Bahia Palace, admired for its beautiful gardens and decorative architecture, and discover the historic Saadian Tombs, a royal necropolis dating from the Saadian dynasty.',
+            'Continue to Koutoubia Mosque, one of the city’s most recognisable landmarks, and explore Jemaa el-Fnaa, the lively central square known for its markets, food stalls and traditional atmosphere.',
+            'After the guided sightseeing, travel to Essaouira, a charming Atlantic coastal town. On arrival, check in at your accommodation and enjoy the evening at leisure.'
+          ],
+          accommodation: 'Riad Mimouna or similar, Essaouira.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Guided sightseeing in Marrakech followed by a private road transfer to Essaouira.'
+        },
+        {
+          day: 11,
+          title: 'Essaouira - Marrakech',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Enjoy time exploring Essaouira, a relaxed coastal town known for its fortified medina, art galleries, boutiques and traditional fishing port.',
+            'Take a walk along the historic harbour, admire the traditional boats and enjoy the town’s distinctive cultural atmosphere. During the warmer months, the coastal winds also attract windsurfers and other water-sports enthusiasts.',
+            'Around 2 pm, meet your tour driver for the return journey to Marrakech. On arrival, check in at your hotel and enjoy the rest of the day at leisure.'
+          ],
+          accommodation: 'Art Place Hotel & Ryad Marrakech or similar, Marrakech.',
+          meals: 'Breakfast as per the tour arrangement.',
+          travel: 'Private road transfer from Essaouira to Marrakech.'
+        },
+        {
+          day: 12,
+          title: 'Departure from Marrakech',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Your Moroccan journey comes to an end. Enjoy breakfast at the hotel, subject to your departure schedule.',
+            'At the arranged time, you will be transferred to Marrakech International Airport for your onward international flight. Take home wonderful memories of Morocco’s historic cities, mountain landscapes and Sahara Desert.'
+          ],
+          accommodation: 'Check-out and departure.',
+          meals: 'Breakfast as per the hotel arrangement.',
+          travel: 'Airport transfer from Marrakech. The source itinerary also mentions a Casablanca airport transfer; confirm the final departure airport and transfer arrangement before booking.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Accommodation for 11 nights.',
+    'Two nights in a Berber desert camp in the Sahara Desert of Merzouga.',
+    'English-speaking tour driver.',
+    'Local guides in Chefchaouen, Fes and Marrakech.',
+    'Breakfast throughout the tour.',
+    'Dinner in the Sahara and Ouarzazate, as specified in the itinerary.',
+    'Dinner and breakfast in Merzouga and Boumalne Dades, as specified in the itinerary.',
+    'Entrance tickets to the sites mentioned in the itinerary.',
+    'Air-conditioned modern vehicles for touring.',
+    'Meet-and-assist service at the international airport.'
+  ],
+
+  includedNote: 'Meals, accommodation and services are listed according to the supplied itinerary. Confirm the exact hotel allocation, desert-camp nights and daily meal arrangements with the tour operator.',
+
+  excluded: [
+    'International airfare unless separately confirmed.',
+    'Meals not specifically mentioned as included.',
+    'Personal expenses, shopping and optional activities.',
+    'Travel insurance.',
+    'Visa fees and entry charges where applicable.',
+    'Tips and gratuities.',
+    'Any services not specifically mentioned in the inclusions.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Morocco',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Moroccan Dirham (MAD). Keep some local currency available for small purchases, markets and personal expenses.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Carry your passport, travel documents and booking confirmations. Comfortable walking shoes, sun protection and clothing suitable for both city visits and desert temperatures are recommended.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Visa and entry requirements depend on your nationality. Check the latest official requirements before travelling.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'March to May and September to November are generally pleasant periods for exploring Morocco. Desert temperatures can vary considerably between daytime and night.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'Explore traditional medinas, Moroccan architecture, local markets, desert landscapes and the coastal culture of Essaouira. Respect local customs when visiting religious and historic sites.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Seasonal guidance is general planning information. Check current local weather, entry requirements and travel arrangements before departure.',
+
+  relatedPackageIds: [
+    'morocco-desert-tangier-to-south',
+    'ancient-egypt-nile-cruise',
+    'egypt-nile-journey',
+    'best-of-jordan'
+  ]
+},
+{
+  slug: 'ancient-egypt-nile-cruise',
+  title: 'Ancient Luxury Egypt Unveiled: A Journey Through Time and the Nile Cruise',
+  titleAccent: 'A Journey Through Time and the Nile Cruise',
+  headingBefore: 'Discover',
+  headingAccent: 'Egypt',
+  eyebrow: 'EGYPT · HISTORY · CULTURE · NILE CRUISE',
+  durationDays: 12,
+  nights: 11,
+  countries: 1,
+  price: 300000,
+  priceNote: 'Price on request',
+  bestTime: 'October to April is generally more comfortable for sightseeing in Egypt.',
+  heroImage: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+  heroAlt: 'Ancient Egyptian pyramids and desert landscape',
+
+  overview: [
+    'Discover the timeless wonders of Egypt on a 12-day journey through ancient monuments, historic cities and the legendary River Nile.',
+    'Begin in Cairo and explore the Giza Pyramids, Sphinx, Egyptian Museum and the lively Khan El Khalili Bazaar before travelling south to Luxor.',
+    'Visit Dendera, the Valley of the Kings, Temple of Hatshepsut, Karnak and Luxor Temple. Continue along the Nile by cruise, discovering Edfu, Kom Ombo and Aswan, with an excursion to the magnificent Abu Simbel temples.'
+  ],
+
+  highlights: [
+    {
+      icon: 'heritage',
+      value: 'Giza Pyramids',
+      label: 'Ancient Wonders',
+      note: 'Discover the iconic pyramids and the Great Sphinx, among Egypt’s most celebrated ancient monuments.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Valley of the Kings',
+      label: 'Royal History',
+      note: 'Explore the ancient royal burial grounds on Luxor’s West Bank.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Karnak and Luxor',
+      label: 'Temple Heritage',
+      note: 'Discover monumental temple complexes that reflect the power and history of ancient Egypt.'
+    },
+    {
+      icon: 'days',
+      value: 'Nile Cruise',
+      label: 'River Journey',
+      note: 'Travel along the Nile and enjoy the landscapes and historic riverside destinations.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Abu Simbel',
+      label: 'Monumental Temples',
+      note: 'Visit the extraordinary rock-cut temples built during the reign of Ramesses II.'
+    },
+    {
+      icon: 'cities',
+      value: 'Aswan',
+      label: 'Nile Landscapes',
+      note: 'Discover Philae Temple, the High Dam and the unfinished obelisk.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 2',
+      country: 'Egypt',
+      places: 'Cairo - Giza',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 3',
+      country: 'Egypt',
+      places: 'Cairo - Luxor',
+      stay: 'Luxor hotel'
+    },
+    {
+      days: 'Day 4',
+      country: 'Egypt',
+      places: 'Dendera - Luxor',
+      stay: 'Luxor hotel'
+    },
+    {
+      days: 'Day 5',
+      country: 'Egypt',
+      places: 'Luxor West Bank',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 6',
+      country: 'Egypt',
+      places: 'Edfu - Kom Ombo',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 7',
+      country: 'Egypt',
+      places: 'Aswan',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 8',
+      country: 'Egypt',
+      places: 'Abu Simbel - Aswan',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 9',
+      country: 'Egypt',
+      places: 'Aswan - Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 10',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 11',
+      country: 'Egypt',
+      places: 'Giza - Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 12',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Departure'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Cairo',
+      country: 'Egypt',
+      dayRange: 'Days 1–3, 9–12',
+      coords: [30.0444, 31.2357]
+    },
+    {
+      label: 'Giza',
+      country: 'Egypt',
+      dayRange: 'Days 2 and 11',
+      coords: [29.9792, 31.1342]
+    },
+    {
+      label: 'Luxor',
+      country: 'Egypt',
+      dayRange: 'Days 3–5',
+      coords: [25.6872, 32.6396]
+    },
+    {
+      label: 'Dendera',
+      country: 'Egypt',
+      dayRange: 'Day 4',
+      coords: [26.1417, 32.67]
+    },
+    {
+      label: 'Edfu',
+      country: 'Egypt',
+      dayRange: 'Day 6',
+      coords: [24.978, 32.8732]
+    },
+    {
+      label: 'Kom Ombo',
+      country: 'Egypt',
+      dayRange: 'Day 6',
+      coords: [24.4521, 32.9278]
+    },
+    {
+      label: 'Aswan',
+      country: 'Egypt',
+      dayRange: 'Days 7–9',
+      coords: [24.0889, 32.8998]
+    },
+    {
+      label: 'Abu Simbel',
+      country: 'Egypt',
+      dayRange: 'Day 8',
+      coords: [22.3372, 31.6258]
+    }
+  ],
+
+  routeTitle: 'Discover the Wonders of Ancient Egypt',
+  routeDescription: 'Follow the Nile from Cairo and Giza to Luxor and Aswan, discovering ancient temples, royal tombs and historic monuments along the way.',
+  routeNote: 'Route-stop coordinates are approximate city or landmark reference points for map display. Actual travel arrangements and cruise sailing schedules should be confirmed with the supplier.',
+
+  chapters: [
+    {
+      id: 'ancient-egypt-nile-cruise',
+      country: 'Egypt',
+      dayRange: 'Days 1–12',
+      image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+      imageAlt: 'Ancient Egyptian pyramids and desert landscape',
+      intro: 'Journey through the extraordinary history of Egypt, from the pyramids and museums of Cairo to the temples of Luxor and the unforgettable scenery of the Nile.',
+      days: [
+        {
+          day: 1,
+          title: 'Arrival in Cairo',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Welcome to Egypt, the land of the pharaohs. Upon arrival at Cairo International Airport, you will be welcomed by a local representative and assisted with your transfer to the hotel.',
+            'After check-in, take some time to relax and settle in. In the early evening, meet your Tour Manager and fellow travellers before enjoying a welcome dinner at a local Egyptian restaurant.'
+          ],
+          accommodation: 'Cairo Marriott & Omar Khayyam Casino or similar, subject to confirmation.',
+          meals: 'Welcome dinner.',
+          travel: 'Airport meet-and-assist service and private transfer to the hotel.'
+        },
+        {
+          day: 2,
+          title: 'Discover Cairo and Giza',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'After breakfast, explore the remarkable Giza Plateau, home to the Great Pyramid of Khufu, the pyramids of Khafre and Menkaure, and the legendary Great Sphinx.',
+            'Continue discovering Egypt’s ancient heritage and learn about the craftsmanship and history behind these extraordinary monuments.',
+            'Later, visit a traditional papyrus centre and enjoy time exploring the local atmosphere of Cairo before returning to your hotel.'
+          ],
+          accommodation: 'Cairo hotel, property to be confirmed.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Guided sightseeing and road transfers around Cairo and Giza.'
+        },
+        {
+          day: 3,
+          title: 'Cairo - Luxor',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'After breakfast, transfer to the airport for your domestic flight to Luxor, an extraordinary destination often described as the world’s greatest open-air museum.',
+            'On arrival, meet your local representative and transfer to your hotel. Depending on the arrival schedule, enjoy some time at leisure or begin exploring the city’s historic surroundings.',
+            'Prepare for the next stage of your Egyptian journey as you discover the magnificent temples and monuments of ancient Thebes.'
+          ],
+          accommodation: 'Luxor hotel, property to be confirmed.',
+          meals: 'Breakfast and meals as per the confirmed flight and hotel arrangement.',
+          travel: 'Transfer to Cairo Airport, domestic flight to Luxor and arrival transfer.'
+        },
+        {
+          day: 4,
+          title: 'Dendera Temple and Luxor',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Today, discover the magnificent Temple of Hathor at Dendera, one of Egypt’s best-preserved ancient temple complexes. Admire its detailed reliefs, impressive columns and beautifully decorated ceilings.',
+            'Explore the temple grounds and learn about the religious traditions and astronomical symbolism associated with this important ancient sanctuary.',
+            'Return to Luxor and enjoy the rest of the day at leisure, or continue exploring the city’s historic surroundings.'
+          ],
+          accommodation: 'Luxor hotel, property to be confirmed.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Excursion by road between Luxor and Dendera.'
+        },
+        {
+          day: 5,
+          title: 'Luxor West Bank and Nile Cruise',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'After breakfast, explore the West Bank of Luxor, beginning with the famous Valley of the Kings. This ancient royal burial ground contains the tombs of many New Kingdom pharaohs.',
+            'Continue to the magnificent Temple of Hatshepsut, dedicated to one of Egypt’s most remarkable female rulers. Stop at the Colossi of Memnon, two monumental statues that have stood guard over the Theban necropolis for centuries.',
+            'Later, transfer to your Nile cruise vessel and complete the embarkation formalities. Enjoy the facilities on board and prepare for the river journey ahead.'
+          ],
+          accommodation: 'Nile cruise vessel, cabin category and vessel to be confirmed.',
+          meals: 'Meals as specified in the cruise package.',
+          travel: 'Guided West Bank sightseeing and transfer to the Nile cruise.'
+        },
+        {
+          day: 6,
+          title: 'Edfu and Kom Ombo Temples',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Continue your journey along the Nile, enjoying views of riverside villages, agricultural landscapes and traditional Egyptian life.',
+            'Visit the Temple of Edfu, dedicated to the falcon-headed god Horus. This remarkably preserved temple offers an impressive glimpse into ancient Egyptian religious architecture.',
+            'Continue to Kom Ombo and explore its unusual double temple, dedicated to Sobek, the crocodile god, and Horus the Elder. Return to the cruise vessel and enjoy the journey along the river.'
+          ],
+          accommodation: 'Nile cruise vessel, cabin category and vessel to be confirmed.',
+          meals: 'Meals on board as per the cruise arrangement.',
+          travel: 'Nile cruise sailing with organised shore excursions to Edfu and Kom Ombo.'
+        },
+        {
+          day: 7,
+          title: 'Arrive in Aswan',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Arrive in Aswan, a beautiful southern Egyptian city known for its tranquil Nile scenery and rich Nubian heritage.',
+            'Discover the impressive High Dam, an important modern engineering achievement that transformed the region’s water management and electricity supply.',
+            'Continue to the Unfinished Obelisk, which offers an insight into the techniques used by ancient Egyptian stone workers. Visit Philae Temple, dedicated to the goddess Isis, set on an island surrounded by the waters of the Nile.'
+          ],
+          accommodation: 'Nile cruise vessel, cabin category and vessel to be confirmed.',
+          meals: 'Meals on board as per the cruise arrangement.',
+          travel: 'Cruise arrival and guided sightseeing around Aswan.'
+        },
+        {
+          day: 8,
+          title: 'Excursion to Abu Simbel',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Set out on an excursion from Aswan to Abu Simbel, home to two extraordinary rock-cut temples commissioned by Pharaoh Ramesses II.',
+            'Admire the monumental seated statues at the entrance to the Great Temple and discover the smaller temple dedicated to Queen Nefertari. Learn about the temples’ history and their remarkable relocation project to protect them from the rising waters of Lake Nasser.',
+            'After exploring Abu Simbel, return to Aswan and enjoy the remaining time at leisure or on board your cruise vessel.'
+          ],
+          accommodation: 'Nile cruise vessel, cabin category and vessel to be confirmed.',
+          meals: 'Meals as per the cruise and excursion arrangement.',
+          travel: 'Excursion by road between Aswan and Abu Simbel, subject to the confirmed tour schedule.'
+        },
+        {
+          day: 9,
+          title: 'Aswan - Cairo',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'After breakfast, disembark from your Nile cruise and transfer to Aswan Airport for your domestic flight back to Cairo.',
+            'On arrival, meet your representative and transfer to your hotel. The remainder of the day is available to relax or explore the city independently.',
+            'Enjoy the contrast between the calm Nile landscapes of southern Egypt and the energetic atmosphere of the capital.'
+          ],
+          accommodation: 'Cairo hotel, property to be confirmed.',
+          meals: 'Breakfast and meals as per the confirmed flight and hotel arrangement.',
+          travel: 'Cruise disembarkation, airport transfer, domestic flight to Cairo and hotel transfer.'
+        },
+        {
+          day: 10,
+          title: 'Explore Cairo and Its Historic Markets',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Spend the day discovering more of Cairo’s cultural heritage. Visit the Egyptian Museum and explore its remarkable collection of ancient artefacts, statues and treasures from Egypt’s long history.',
+            'Continue to Khan El Khalili Bazaar, one of Cairo’s best-known traditional markets. Wander through its narrow lanes filled with handicrafts, souvenirs, spices and local products.',
+            'You may also visit a traditional perfume factory and cotton shop, as listed in the tour sightseeing programme.'
+          ],
+          accommodation: 'Cairo hotel, property to be confirmed.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Guided sightseeing and local road transfers around Cairo.'
+        },
+        {
+          day: 11,
+          title: 'Giza and the Wonders of Ancient Egypt',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Continue exploring the Giza region and the extraordinary monuments that define Egypt’s ancient civilisation.',
+            'Enjoy further time around the pyramids and the Great Sphinx, taking in the scale and remarkable history of these world-famous landmarks.',
+            'Return to Cairo after sightseeing and enjoy your final evening in Egypt.'
+          ],
+          accommodation: 'Cairo hotel, property to be confirmed.',
+          meals: 'Breakfast and other meals as per the confirmed tour arrangement.',
+          travel: 'Road transfers between Cairo and Giza.'
+        },
+        {
+          day: 12,
+          title: 'Departure from Cairo',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Enjoy breakfast at your hotel and take some time to prepare for departure.',
+            'At the scheduled time, meet your representative for the transfer to Cairo International Airport. Your journey through the ancient wonders of Egypt comes to an end, leaving you with memories of its pyramids, temples, historic cities and the River Nile.'
+          ],
+          accommodation: 'Check-out and departure.',
+          meals: 'Breakfast as per the hotel arrangement.',
+          travel: 'Transfer to Cairo International Airport for your onward flight.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Airport meet-and-assist service as specified in the itinerary.',
+    'Hotel accommodation in Cairo and Luxor, subject to confirmation.',
+    'Nile cruise accommodation for the scheduled cruise nights, subject to vessel confirmation.',
+    'Domestic flights between Cairo and Luxor and between Aswan and Cairo, as specified in the itinerary.',
+    'Transfers between airports, hotels, cruise vessel and sightseeing locations as per the confirmed programme.',
+    'Sightseeing visits to the Giza Pyramids and Sphinx, Egyptian Museum, Philae Temple, High Dam, Unfinished Obelisk, Valley of the Kings, Temple of Hatshepsut, Colossi of Memnon, Karnak and Luxor temples, Edfu Temple, Kom Ombo Temple and Abu Simbel, subject to final confirmation.',
+    'Meals specifically included in the confirmed hotel, cruise and tour arrangements.'
+  ],
+
+  includedNote: 'The itinerary lists the sightseeing programme and selected cruise services. Confirm the exact hotel names, cruise vessel, cabin category, domestic flight baggage allowance, entrance tickets and meal plan with the supplier before publishing final inclusions.',
+
+  excluded: [
+    'International airfare unless separately confirmed.',
+    'Visa fees and entry charges unless specifically included.',
+    'Travel insurance.',
+    'Personal expenses, shopping and optional activities.',
+    'Meals and drinks not specified as included.',
+    'Tips and gratuities.',
+    'Additional entrance fees or activities not listed in the confirmed programme.',
+    'Any service not specifically mentioned in the inclusions.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Egypt',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Egyptian Pound (EGP). Carry some local currency for small purchases, tips and personal expenses. Card acceptance varies by location.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Carry your passport, travel documents and booking confirmations. Comfortable walking shoes, sun protection, a hat and light clothing are useful for sightseeing. Bring modest clothing for visits to religious sites.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Entry and visa requirements depend on your nationality. Check the latest official Egyptian entry requirements before departure.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'October to April is generally a comfortable period for exploring Egypt. Summer temperatures can be very high, particularly in Luxor and Aswan.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'Discover Egypt’s ancient temples, traditional markets, Nubian culture and Nile landscapes. Respect local customs and follow guidance when visiting historic and religious sites.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Travel information is provided as general planning guidance. Check current entry requirements, local conditions, cruise schedules and sightseeing arrangements before departure.',
+
+  relatedPackageIds: [
+    'egypt-nile-journey',
+    'best-of-jordan',
+    'morocco-imperial-cities-desert',
+    'turkey-in-depth'
+  ]
+},
+{
+  slug: 'egypt-nile-journey',
+  title: 'Egypt: Cairo, Luxor, Edfu and Aswan Journey',
+  titleAccent: 'Cairo, Luxor, Edfu and Aswan Journey',
+  headingBefore: 'Discover',
+  headingAccent: 'Egypt',
+  eyebrow: 'EGYPT · CULTURE · HISTORY · NILE DISCOVERY',
+  durationDays: 12,
+  nights: 11,
+  countries: 1,
+  price: 175555,
+  priceNote: 'INR 1,75,555 per person; confirm current pricing with the supplier.',
+  bestTime: 'October to April is generally more comfortable for sightseeing in Egypt.',
+  heroImage: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+  heroAlt: 'The ancient pyramids of Egypt',
+
+  overview: [
+    'Follow the Nile corridor through Egypt on a 12-day journey connecting Cairo, Luxor, Dendera, Edfu, Aswan and Kom Ombo.',
+    'Explore ancient temples, historic monuments and traditional Egyptian experiences while travelling along the legendary Nile.',
+    'Discover Cairo’s cultural landmarks before returning to the capital for your final sightseeing and departure.'
+  ],
+
+  highlights: [
+    {
+      icon: 'heritage',
+      value: 'Cairo',
+      label: 'Historic Capital',
+      note: 'Explore the historic landmarks and cultural attractions of Egypt’s capital.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Karnak Temple',
+      label: 'Ancient Heritage',
+      note: 'Discover the monumental temple complex and its famous Hypostyle Hall.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Dendera Temple',
+      label: 'Temple Visit',
+      note: 'Visit the Temple of Hathor, one of Egypt’s best-preserved ancient temples.'
+    },
+    {
+      icon: 'cities',
+      value: 'Nile Cruise',
+      label: 'River Journey',
+      note: 'Travel along the Nile and experience Egypt’s riverside landscapes.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Philae Temple',
+      label: 'Island Heritage',
+      note: 'Explore the Temple of Isis on the island of Philae near Aswan.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Valley of the Kings',
+      label: 'Royal History',
+      note: 'Discover the ancient royal burial grounds on Luxor’s West Bank.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 2',
+      country: 'Egypt',
+      places: 'Cairo - Luxor',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 3',
+      country: 'Egypt',
+      places: 'Dendera - Edfu',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 4',
+      country: 'Egypt',
+      places: 'Edfu - Kom Ombo - Aswan',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 5',
+      country: 'Egypt',
+      places: 'Aswan',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 6',
+      country: 'Egypt',
+      places: 'Aswan',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 7',
+      country: 'Egypt',
+      places: 'Aswan - Kom Ombo',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 8',
+      country: 'Egypt',
+      places: 'Kom Ombo - Luxor',
+      stay: 'Nile cruise'
+    },
+    {
+      days: 'Day 9',
+      country: 'Egypt',
+      places: 'Luxor - Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 10',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 11',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Cairo hotel'
+    },
+    {
+      days: 'Day 12',
+      country: 'Egypt',
+      places: 'Cairo',
+      stay: 'Departure'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Cairo',
+      country: 'Egypt',
+      dayRange: 'Days 1, 10–12',
+      coords: [30.0444, 31.2357]
+    },
+    {
+      label: 'Luxor',
+      country: 'Egypt',
+      dayRange: 'Days 2, 8–9',
+      coords: [25.6872, 32.6396]
+    },
+    {
+      label: 'Dendera',
+      country: 'Egypt',
+      dayRange: 'Day 3',
+      coords: [26.1417, 32.67]
+    },
+    {
+      label: 'Edfu',
+      country: 'Egypt',
+      dayRange: 'Days 3–4',
+      coords: [24.978, 32.8732]
+    },
+    {
+      label: 'Kom Ombo',
+      country: 'Egypt',
+      dayRange: 'Days 4, 7',
+      coords: [24.4521, 32.9278]
+    },
+    {
+      label: 'Aswan',
+      country: 'Egypt',
+      dayRange: 'Days 4–7',
+      coords: [24.0889, 32.8998]
+    }
+  ],
+
+  routeTitle: 'A Journey Through Egypt',
+  routeDescription: 'Travel from Cairo to Luxor and follow the Nile through Dendera, Edfu, Kom Ombo and Aswan before returning to Cairo.',
+  routeNote: 'Route-stop coordinates are approximate city or landmark reference points added for map display. Confirm transport connections and exact stop locations before publishing.',
+
+  chapters: [
+    {
+      id: 'egypt-nile-journey',
+      country: 'Egypt',
+      dayRange: 'Days 1–12',
+      image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+      imageAlt: 'Ancient Egyptian pyramids',
+      intro: 'Discover Egypt’s ancient heritage and Nile landscapes on a journey through Cairo, Luxor, Dendera, Edfu, Kom Ombo and Aswan.',
+      days: [
+        {
+          day: 1,
+          title: 'Arrival in Cairo',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Welcome to the timeless land of the pharaohs. On arrival at Cairo Airport, you will be transferred to your hotel. Take time to unwind and explore the hotel facilities after your journey.',
+            'Later, meet your Travel Director and fellow travellers over a welcome drink and prepare for the Egyptian adventure ahead.',
+            'Accommodation: Cairo Marriott & Omar Khayyam Casino, as listed in the itinerary.'
+          ],
+          accommodation: 'Cairo Marriott & Omar Khayyam Casino, subject to supplier confirmation.',
+          meals: 'Meals not specified for this day; confirm with the supplier.',
+          travel: 'Airport arrival transfer to the hotel.'
+        },
+        {
+          day: 2,
+          title: 'Cairo to Luxor',
+          image: 'https://images.pexels.com/photos/1790316/pexels-photo-1790316.jpeg',
+          paragraphs: [
+            'Fly from Cairo to Luxor in the morning. Begin your sightseeing with a visit to the enormous Karnak Temple complex. Walk through the avenue of ram-headed sphinxes and admire the impressive columns of the Hypostyle Hall.',
+            'Later, transfer to your Nile cruise ship, which will be your accommodation for the coming days. After lunch on board, visit Luxor Museum and discover its collection of ancient Egyptian artefacts.',
+            'Return to the ship for dinner and an evening at leisure.',
+            'Accommodation: MS Medea or MS Miriam, or similar, as listed in the itinerary.',
+            'Activities: Karnak Temple complex, Avenue of Sphinxes, Hypostyle Hall and Luxor Museum.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'Lunch and dinner arrangements to be confirmed with the cruise supplier.',
+          travel: 'Flight from Cairo to Luxor and transfer to the cruise ship.'
+        },
+        {
+          day: 3,
+          title: 'Dendera to Edfu',
+          image: 'https://images.pexels.com/photos/161401/felucca-nile-egypt-water-161401.jpeg',
+          paragraphs: [
+            'Begin the day with a visit to the Temple of Hathor at Dendera. This remarkably preserved temple is known for its detailed decorations and historical depictions, including Cleopatra and her son Caesarion.',
+            'After the visit, return to your cruise ship around lunchtime. Continue along the Nile and pass through the Esna Lock as the ship makes its way towards Edfu.',
+            'Enjoy the river scenery and the relaxed atmosphere on board.',
+            'Accommodation: MS Medea or MS Miriam, or similar.',
+            'Activities: Visit the Temple of Hathor at Dendera and cruise through the Esna Lock.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'Meals not individually specified; confirm the cruise meal plan.',
+          travel: 'Nile cruise journey through the Esna Lock towards Edfu.'
+        },
+        {
+          day: 4,
+          title: 'Edfu to Aswan',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Enjoy breakfast on board as your cruise continues along the Nile towards Kom Ombo and Aswan. The region is known for its remarkable archaeological heritage and its connection to ancient Egyptian civilisation.',
+            'Discover the Philae Temple complex and the Temple of Isis. The day also includes an Egyptian cooking demonstration or tea with the Captain as part of the listed Insight Choice experience.',
+            'In the evening, enjoy an Egyptian dinner and a traditional galabeya party on board.',
+            'Accommodation: MS Medea or MS Miriam, or similar.',
+            'Activities: Nile cruise, Kom Ombo route, Aswan, Philae Temple complex and Egyptian cultural experience.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'Egyptian dinner is mentioned in the itinerary; confirm other meals with the cruise supplier.',
+          travel: 'Nile cruise from Edfu towards Kom Ombo and Aswan.'
+        },
+        {
+          day: 5,
+          title: 'Discover Aswan',
+          image: 'https://images.pexels.com/photos/1009991/pexels-photo-1009991.jpeg',
+          paragraphs: [
+            'Explore some of Aswan’s important landmarks, beginning with a visit to the High Dam and the granite quarries, where you can see the enormous unfinished obelisk.',
+            'Travel by motorboat to the Temple of Isis on Philae Island. Learn about the stories of Isis and Hathor and the ancient significance of the Nile through the planned cultural presentation.',
+            'The remainder of the day is free to relax and enjoy the facilities on your cruise ship.',
+            'Accommodation: MS Medea or MS Miriam, or similar.',
+            'Activities: Aswan High Dam, granite quarries, unfinished obelisk and Philae Temple.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'Meals not individually specified; confirm the cruise meal plan.',
+          travel: 'Local sightseeing transfers and motorboat transfer to Philae Island.'
+        },
+        {
+          day: 6,
+          title: 'Aswan and Nile Felucca Experience',
+          image: 'https://images.pexels.com/photos/161401/felucca-nile-egypt-water-161401.jpeg',
+          paragraphs: [
+            'Experience the Nile from a traditional felucca sailing boat. Meet a local sailor and learn about the history and techniques behind navigating this traditional vessel.',
+            'Continue with a visit to a local women’s cooperative. Discover how discarded materials are transformed into handicrafts and learn about the community initiative supporting local women.',
+            'As the day draws to a close, enjoy high tea at the historic Old Cataract Hotel. Later, experience the Sound and Light Show at Philae Island, where the illuminated temple provides a dramatic setting for stories of ancient Egypt.',
+            'Accommodation: MS Medea or MS Miriam, or similar.',
+            'Activities: Traditional felucca sailing, women’s cooperative visit, Old Cataract Hotel high tea and Philae Sound and Light Show.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'High tea is mentioned in the itinerary; confirm other meals with the cruise supplier.',
+          travel: 'Traditional felucca sailing and local transfers in Aswan.'
+        },
+        {
+          day: 7,
+          title: 'Aswan to Kom Ombo',
+          image: 'https://images.pexels.com/photos/1790316/pexels-photo-1790316.jpeg',
+          paragraphs: [
+            'Enjoy a relaxed morning in Aswan. An optional excursion to Abu Simbel may be available, offering the opportunity to see the monumental temples overlooking Lake Nasser: the Great Temple of Ramesses II and the Temple of Hathor.',
+            'Later, sail towards Kom Ombo and visit Egypt’s distinctive double temple. Dedicated to the crocodile-headed Sobek and the falcon-headed Horus the Elder, the complex offers a fascinating insight into ancient Egyptian religious traditions.',
+            'Return to your cruise ship after the visit.',
+            'Accommodation: MS Medea or MS Miriam, or similar.',
+            'Activities: Kom Ombo double temple and optional Abu Simbel excursion.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'Meals not individually specified; confirm the cruise meal plan.',
+          travel: 'Nile cruise towards Kom Ombo. Abu Simbel is described as an optional excursion.'
+        },
+        {
+          day: 8,
+          title: 'Kom Ombo to Luxor',
+          image: 'https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg',
+          paragraphs: [
+            'Continue your Nile cruise towards Luxor. Spend time enjoying the views from the ship and watching everyday life unfold along the riverbanks.',
+            'In the evening, visit Luxor Temple, an important monument located close to the Nile. Explore its historic architecture and atmospheric surroundings before returning to the ship.',
+            'Accommodation: MS Medea or MS Miriam, or similar.',
+            'Activities: Nile cruise and visit to Luxor Temple.'
+          ],
+          accommodation: 'Nile cruise: MS Medea or MS Miriam, or similar, subject to confirmation.',
+          meals: 'Meals not individually specified; confirm the cruise meal plan.',
+          travel: 'Nile cruise from Kom Ombo towards Luxor and local sightseeing transfer.'
+        },
+        {
+          day: 9,
+          title: 'Luxor West Bank and Return to Cairo',
+          image: 'https://images.pexels.com/photos/161401/pexels-photo-161401.jpeg',
+          paragraphs: [
+            'Disembark from your cruise and travel to the West Bank of the Nile. Visit the Temple of Hatshepsut and explore the Valley of the Kings, the historic burial ground of many Egyptian pharaohs.',
+            'Continue to the village of Geziret Bahirat for a community visit. Meet local residents and share bread with the Bahirat family while learning about everyday life in the area.',
+            'Later, transfer to the airport for your return flight to Cairo.',
+            'Accommodation: Cairo Marriott & Omar Khayyam Casino, as listed in the itinerary.',
+            'Activities: Temple of Hatshepsut, Valley of the Kings and Geziret Bahirat village visit.'
+          ],
+          accommodation: 'Cairo Marriott & Omar Khayyam Casino, subject to supplier confirmation.',
+          meals: 'Meals not individually specified; confirm with the supplier.',
+          travel: 'West Bank sightseeing, transfer to Luxor Airport and flight to Cairo.'
+        },
+        {
+          day: 10,
+          title: 'Cairo Citadel and Grand Egyptian Museum',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Begin the day with a visit to the Citadel of Cairo, which offers sweeping views across the city. Explore the Alabaster Mosque, also known as the Great Mosque of Muhammad Ali Pasha, an important landmark in Egypt’s capital.',
+            'Continue to the Grand Egyptian Museum and discover its extensive collection of ancient artefacts. The itinerary highlights the treasures of Tutankhamun, the statue of Ramses II and the solar barque.',
+            'Accommodation: Cairo Marriott & Omar Khayyam Casino, as listed in the itinerary.',
+            'Activities: Cairo Citadel, Alabaster Mosque and Grand Egyptian Museum.'
+          ],
+          accommodation: 'Cairo Marriott & Omar Khayyam Casino, subject to supplier confirmation.',
+          meals: 'Meals not specified for this day; confirm with the supplier.',
+          travel: 'Local sightseeing transfers in Cairo.'
+        },
+        {
+          day: 11,
+          title: 'Cairo',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Enjoy another day in Cairo. Use the time to explore the city at your own pace, revisit a favourite landmark or discover its markets and neighbourhoods.',
+            'The day’s exact sightseeing programme and included visits should be confirmed with the tour operator.',
+            'Accommodation: Cairo hotel, to be confirmed.'
+          ],
+          accommodation: 'Cairo hotel; confirm the property with the supplier.',
+          meals: 'Meals not specified for this day; confirm with the supplier.',
+          travel: 'Local transfers and sightseeing arrangements to be confirmed.'
+        },
+        {
+          day: 12,
+          title: 'Departure from Cairo',
+          image: 'https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg',
+          paragraphs: [
+            'Enjoy breakfast at the hotel, subject to your departure schedule. At the appropriate time, transfer to Cairo International Airport for your onward journey.',
+            'Your Egyptian journey concludes with memories of ancient temples, the Nile and the historic landmarks of Cairo.',
+            'Departure transfer and flight arrangements are subject to final supplier confirmation.'
+          ],
+          accommodation: 'No overnight accommodation; departure day.',
+          meals: 'Breakfast subject to hotel and booking confirmation.',
+          travel: 'Transfer to Cairo International Airport.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Accommodation in Cairo as listed in the itinerary, subject to confirmation.',
+    'Nile cruise accommodation as listed, subject to confirmation of vessel and cabin category.',
+    'English-speaking tour manager and Egyptologist/tour guide, as specified in the supplier confirmation.',
+    'Airport and sightseeing transfers as listed.',
+    'Air-conditioned modern touring vehicle.',
+    'Meals and entrance fees only as specified in the final supplier confirmation.'
+  ],
+
+  includedNote: 'Confirm the final hotel list, cruise vessel, cabin category, meals, entrance fees, flights and transfers with the supplier before publishing or confirming a booking.',
+
+  excluded: [
+    'International airfare unless separately confirmed.',
+    'Optional excursions, including the Abu Simbel excursion, unless confirmed as included.',
+    'Meals, drinks, tips and personal expenses not listed as included.',
+    'Travel insurance and visa charges unless confirmed.',
+    'Any service not specifically listed in the final supplier confirmation.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Egypt',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Egyptian Pound (EGP). Carry a suitable payment method and some local currency for personal expenses.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Carry your passport, booking confirmations and travel documents. Pack comfortable walking shoes, sun protection and clothing suited to warm weather and temple visits.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Visa and entry requirements depend on your nationality and travel route. Check current official requirements before departure.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'October to April is generally more comfortable for sightseeing in Egypt. Summer temperatures can be very high, particularly in southern Egypt.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'Experience Egyptian history and culture through temple visits, traditional felucca sailing, local community encounters and a journey along the Nile.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Seasonal guidance and general travel information are provided for planning context. Check current local conditions and official travel advice before departure.',
+
+  relatedPackageIds: [
+    'ancient-egypt-nile-cruise',
+    'best-of-jordan',
+    'turkey-in-depth'
+  ]
+},
+{
+  slug: 'best-of-jordan',
+  title: 'Best of Jordan: Amman, Petra, Wadi Rum and the Dead Sea',
+  titleAccent: 'Amman, Petra, Wadi Rum and the Dead Sea',
+  headingBefore: 'Discover',
+  headingAccent: 'Jordan',
+  eyebrow: 'JORDAN · CULTURE · NATURE · DISCOVERY',
+  durationDays: 8,
+  nights: 7,
+  countries: 1,
+  price: 195000,
+  priceNote: 'INR 1,95,000 per person for 7 nights / 8 days',
+  bestTime: 'March to May and September to November are generally pleasant for Jordan.',
+  heroImage: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+  heroAlt: 'Jordanian desert and sandstone landscape',
+
+  overview: [
+    "Explore Jordan's historic cities and desert landscapes, from Amman's ancient layers to Petra, Wadi Rum and the Dead Sea.",
+    "Discover Jerash with a local guide, connect with local community initiatives and hike the Shaq Al-Reesh Trail in Dana Nature Reserve.",
+    "Approach Petra by its quieter backdoor route, enjoy a Bedouin-led 4x4 experience in Wadi Rum and relax by the Dead Sea."
+  ],
+
+  highlights: [
+    {
+      icon: 'heritage',
+      value: 'Amman and Jerash',
+      label: 'Ancient History',
+      note: "Explore Amman's historic landmarks and the impressive Roman ruins of Jerash."
+    },
+    {
+      icon: 'mountain',
+      value: 'Dana Nature Reserve',
+      label: 'Scenic Hike',
+      note: 'Walk the Shaq Al-Reesh Trail through rocky canyons and wide valley landscapes.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Petra Backdoor Hike',
+      label: 'World Heritage',
+      note: 'Approach the rose-red city through a quieter route framed by sandstone cliffs.'
+    },
+    {
+      icon: 'yurt',
+      value: 'Wadi Rum Desert',
+      label: 'Desert Stay',
+      note: 'Enjoy a Bedouin-led 4x4 journey and spend a night beneath the desert sky.'
+    },
+    {
+      icon: 'cities',
+      value: 'Dead Sea',
+      label: 'Relaxation',
+      note: 'Take time to float in the mineral-rich waters of the Dead Sea.'
+    },
+    {
+      icon: 'days',
+      value: '8 Days',
+      label: 'Journey',
+      note: 'A week-long journey combining culture, nature, local food and desert experiences.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Jordan',
+      places: 'Amman',
+      stay: 'Hotel in Amman'
+    },
+    {
+      days: 'Day 2',
+      country: 'Jordan',
+      places: 'Amman city tour and Iraq Al-Amir',
+      stay: 'Hotel in Amman'
+    },
+    {
+      days: 'Day 3',
+      country: 'Jordan',
+      places: 'Jerash and Amman',
+      stay: 'Hotel in Amman'
+    },
+    {
+      days: 'Day 4',
+      country: 'Jordan',
+      places: 'Amman, Dana Nature Reserve and Little Petra',
+      stay: 'Ammarine Camp'
+    },
+    {
+      days: 'Day 5',
+      country: 'Jordan',
+      places: 'Little Petra and Petra',
+      stay: 'Hotel in Petra'
+    },
+    {
+      days: 'Day 6',
+      country: 'Jordan',
+      places: 'Petra and Wadi Rum',
+      stay: 'Desert glamping camp'
+    },
+    {
+      days: 'Day 7',
+      country: 'Jordan',
+      places: 'Wadi Rum, Dead Sea and Amman',
+      stay: 'Hotel in Amman'
+    },
+    {
+      days: 'Day 8',
+      country: 'Jordan',
+      places: 'Amman and departure',
+      stay: 'Departure'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Amman',
+      country: 'Jordan',
+      dayRange: 'Days 1–3, 7–8',
+      coords: [31.9539, 35.9106]
+    },
+    {
+      label: 'Jerash',
+      country: 'Jordan',
+      dayRange: 'Day 3',
+      coords: [32.2808, 35.8993]
+    },
+    {
+      label: 'Dana Nature Reserve',
+      country: 'Jordan',
+      dayRange: 'Day 4',
+      coords: [30.6775, 35.586]
+    },
+    {
+      label: 'Little Petra',
+      country: 'Jordan',
+      dayRange: 'Days 4–5',
+      coords: [30.374, 35.451]
+    },
+    {
+      label: 'Petra',
+      country: 'Jordan',
+      dayRange: 'Days 5–6',
+      coords: [30.3285, 35.4444]
+    },
+    {
+      label: 'Wadi Rum',
+      country: 'Jordan',
+      dayRange: 'Days 6–7',
+      coords: [29.5321, 35.42]
+    },
+    {
+      label: 'Dead Sea',
+      country: 'Jordan',
+      dayRange: 'Day 7',
+      coords: [31.559, 35.4732]
+    }
+  ],
+
+  routeTitle: 'A Journey Through Jordan',
+  routeDescription: 'Travel from Amman to the Roman ruins of Jerash, continue through Dana Nature Reserve and Petra, experience the desert landscapes of Wadi Rum and return via the Dead Sea.',
+  routeNote: 'Route-stop coordinates are approximate city or landmark reference points for map display.',
+
+  chapters: [
+    {
+      id: 'best-of-jordan',
+      country: 'Jordan',
+      dayRange: 'Days 1–8',
+      image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+      imageAlt: 'Desert mountains and sandstone scenery in Jordan',
+      intro: "Discover Jordan's ancient heritage and dramatic landscapes, from Amman's lively streets and Jerash's Roman remains to Petra's sandstone wonders, Wadi Rum's desert scenery and the Dead Sea.",
+      days: [
+        {
+          day: 1,
+          title: 'Amman',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            "Welcome to Amman, Jordan's buzzing capital, packed with Bronze Age ruins, art galleries and a restored Roman theatre. It is the perfect place to begin the adventure. Meet your fellow travellers before heading out for dinner at a local restaurant."
+          ],
+          accommodation: 'Hotel in Amman. The property name is not specified in the source.',
+          meals: 'Dinner at a local restaurant.',
+          travel: 'Arrival in Amman and local transfers as arranged.'
+        },
+        {
+          day: 2,
+          title: 'Explore Amman with a Local Guide',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            "After breakfast, head out on a city tour with a local guide to discover Amman's story. Visit the Citadel, the iconic Amphitheatre and the Archaeological Museum.",
+            'Continue to the Iraq Al-Amir Women Association for a hands-on local activity and lunch. The day brings together history, culture and a meaningful community experience.'
+          ],
+          accommodation: 'Hotel in Amman. The property name is not specified in the source.',
+          meals: 'Breakfast and lunch.',
+          travel: 'Guided city sightseeing and local transfers.'
+        },
+        {
+          day: 3,
+          title: 'Jerash and Amman',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            "Explore Jerash, one of the region's remarkable Roman archaeological sites, with its colonnaded streets and ancient ruins.",
+            "After exploring, enjoy lunch at Bait Al-Khairat, a popular spot known for local food. Return to Amman in the afternoon and enjoy some free time at your own pace."
+          ],
+          accommodation: 'Hotel in Amman. The property name is not specified in the source.',
+          meals: 'Breakfast and lunch.',
+          travel: 'Road transfer between Amman and Jerash.'
+        },
+        {
+          day: 4,
+          title: 'Amman to Little Petra',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            'Leave the city behind and travel south towards the open landscapes of Jordan.',
+            'At Dana Nature Reserve, stretch your legs on the Shaq Al-Reesh Trail. Follow winding paths through rocky canyons and wide valley views on an easygoing scenic hike. A packed lunch is provided during the walk.',
+            "Continue to Little Petra and settle in at Ammarine Camp. In the evening, enjoy a Bedouin-style dinner with local flavours before spending the night beneath the desert sky."
+          ],
+          accommodation: 'Ammarine Camp, as named in the source itinerary.',
+          meals: 'Breakfast, packed lunch and dinner.',
+          travel: 'Road journey from Amman through Dana Nature Reserve to Little Petra.'
+        },
+        {
+          day: 5,
+          title: 'Little Petra to Petra',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            'After breakfast, set off on the backdoor hike into Petra, following quieter desert paths framed by sandstone cliffs and wide-open views.',
+            "Continue exploring Petra as the site opens up in full, entering through the main gates and discovering the famous rose-red archaeological city. Take time to appreciate its remarkable rock-carved architecture and historic atmosphere."
+          ],
+          accommodation: 'Hotel in Petra. The property name is not specified in the source.',
+          meals: 'Breakfast.',
+          travel: 'Backdoor hiking route from Little Petra into Petra.'
+        },
+        {
+          day: 6,
+          title: 'Petra to Wadi Rum',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            'After breakfast, say goodbye to Petra and travel south towards the wide-open desert landscapes of Wadi Rum.',
+            'Enjoy a two-hour Bedouin-led jeep ride through the desert, stopping at places such as Siq Um Tawaqi, ancient rock inscriptions and scenic viewpoints.',
+            'As evening approaches, settle into your desert camp. Enjoy dinner and a night surrounded by the quiet atmosphere of the desert.'
+          ],
+          accommodation: 'Desert glamping camp. The source mentions Victoria Camp and also describes Amber Camp; confirm the final property with the supplier.',
+          meals: 'Breakfast and dinner.',
+          travel: 'Road transfer from Petra to Wadi Rum and a two-hour Bedouin-led 4x4 excursion.'
+        },
+        {
+          day: 7,
+          title: 'Wadi Rum to Amman via the Dead Sea',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            'After breakfast, leave the desert behind and begin the journey north.',
+            'Stop at the Dead Sea for lunch and time to experience its famously buoyant, salty water. Relax by the shore and enjoy the unusual sensation of floating.',
+            "Continue to Amman by evening. The journey concludes with an optional farewell dinner featuring authentic Jordanian food prepared with locally sourced ingredients and supporting women in the local community."
+          ],
+          accommodation: 'Hotel in Amman. The property name is not specified in the source.',
+          meals: 'Breakfast, lunch at the Dead Sea and farewell dinner.',
+          travel: 'Road transfer from Wadi Rum to the Dead Sea and onward to Amman.'
+        },
+        {
+          day: 8,
+          title: 'Amman and Departure',
+          image: 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg',
+          paragraphs: [
+            'Your wonderful week in Jordan comes to an end. After breakfast, prepare for your departure and transfer to the airport according to your flight schedule.',
+            'Fly home with memories of ancient cities, desert landscapes, local encounters and the remarkable sights of Jordan.'
+          ],
+          accommodation: 'Check-out and departure.',
+          meals: 'Breakfast, subject to departure timing.',
+          travel: 'Airport transfer from Amman.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Coach transportation as specified in the itinerary.',
+    '5 nights in hotels.',
+    '1 night in a special stay.',
+    '1 night in a glamping tent.',
+    '10 experiences.',
+    '7 breakfasts.',
+    '4 lunches.',
+    '3 dinners.',
+    'Expert Tour Manager.'
+  ],
+
+  includedNote: 'The package source lists these inclusions for the 7-night / 8-day journey. Confirm the final accommodation names, activity schedule and transport arrangements with the supplier before publishing.',
+
+  excluded: [
+    'International flights unless separately confirmed.',
+    'Visa fees and entry charges unless specified.',
+    'Travel insurance and personal expenses.',
+    'Tips and gratuities.',
+    'Optional activities and services not listed in the package inclusions.',
+    'Any meals or services not specifically included in the itinerary.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Jordan',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Jordanian Dinar (JOD). Carry a suitable payment method and some local currency for small purchases and personal expenses.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Pack comfortable walking shoes for the trails and archaeological sites, sun protection for outdoor excursions and suitable layers for cooler desert evenings.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Entry and visa requirements depend on your nationality. Check the latest official Jordanian entry requirements before travelling.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'March to May and September to November are generally comfortable periods for exploring Jordan.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'Experience Jordanian hospitality through local food, the Iraq Al-Amir Women Association visit, a Bedouin-led desert excursion and a traditional desert camp stay.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Seasonal guidance and general travel information are provided for planning. Check current local conditions and official travel requirements before departure.',
+
+  relatedPackageIds: [
+    'ancient-egypt-nile-cruise',
+    'egypt-nile-journey',
+    'morocco-desert-tangier-to-south',
+    'morocco-imperial-cities-desert'
+  ]
+},
+{
+  slug: 'turkey-in-depth',
+  title: 'Turkey in Depth: Istanbul, Cappadocia and the Aegean Coast',
+  titleAccent: 'Istanbul, Cappadocia and the Aegean Coast',
+  headingBefore: 'Explore',
+  headingAccent: 'Turkey',
+  eyebrow: 'TURKEY · HISTORY · CULTURE · LANDSCAPES',
+  durationDays: 15,
+  nights: 14,
+  countries: 1,
+  price: 300000,
+  priceNote: 'Price on request',
+  bestTime: 'April to June and September to October are generally pleasant for exploring Turkey.',
+  heroImage: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+  heroAlt: 'Historic Turkish architecture and landscape',
+
+  overview: [
+    "Discover Turkey on a 15-day journey connecting Istanbul's historic neighbourhoods with central Anatolia, Cappadocia and the Mediterranean and Aegean coasts.",
+    'Travel by high-speed train, public coach and road through Ankara, Goreme, Egirdir, Kas, Koycegiz and Pamukkale.',
+    'Explore ancient cities and archaeological treasures including Ephesus, Aphrodisias, Sardis, Pergamon and Troy before returning to Istanbul.'
+  ],
+
+  highlights: [
+    {
+      icon: 'heritage',
+      value: 'Istanbul',
+      label: 'Imperial Heritage',
+      note: 'Discover the Blue Mosque, historic Sultanahmet district, bazaars and Bosphorus waterfront.'
+    },
+    {
+      icon: 'mountain',
+      value: 'Cappadocia',
+      label: 'Fairy Chimneys',
+      note: 'Walk through dramatic valleys and explore the rock-carved churches of Goreme.'
+    },
+    {
+      icon: 'cities',
+      value: 'Ankara',
+      label: 'Modern Turkey',
+      note: 'Visit Ataturk Mausoleum, Ankara Castle and the Museum of Anatolian Civilisations.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Ephesus and Troy',
+      label: 'Ancient Cities',
+      note: 'Explore remarkable archaeological sites that reveal the region’s Greek, Roman and ancient Anatolian past.'
+    },
+    {
+      icon: 'mountain',
+      value: 'Pamukkale',
+      label: 'Natural Wonder',
+      note: 'See the white travertine terraces and the ancient spa city of Hierapolis.'
+    },
+    {
+      icon: 'days',
+      value: '15 Days',
+      label: 'In-depth Journey',
+      note: 'A comprehensive route through Turkey’s historic cities, mountain landscapes and coastal towns.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Turkey',
+      places: 'Istanbul',
+      stay: 'Hotel in Istanbul'
+    },
+    {
+      days: 'Day 2',
+      country: 'Turkey',
+      places: 'Istanbul',
+      stay: 'Hotel in Istanbul'
+    },
+    {
+      days: 'Day 3',
+      country: 'Turkey',
+      places: 'Istanbul to Ankara',
+      stay: 'Hotel in Ankara'
+    },
+    {
+      days: 'Day 4',
+      country: 'Turkey',
+      places: 'Ankara to Goreme',
+      stay: 'Hotel in Cappadocia'
+    },
+    {
+      days: 'Day 5',
+      country: 'Turkey',
+      places: 'Cappadocia',
+      stay: 'Hotel in Cappadocia'
+    },
+    {
+      days: 'Day 6',
+      country: 'Turkey',
+      places: 'Cappadocia to Egirdir',
+      stay: 'Hotel in Egirdir'
+    },
+    {
+      days: 'Day 7',
+      country: 'Turkey',
+      places: 'Egirdir to Kas',
+      stay: 'Hotel in Kas'
+    },
+    {
+      days: 'Day 8',
+      country: 'Turkey',
+      places: 'Kas',
+      stay: 'Hotel in Kas'
+    },
+    {
+      days: 'Day 9',
+      country: 'Turkey',
+      places: 'Kas to Koycegiz',
+      stay: 'Hotel in Koycegiz'
+    },
+    {
+      days: 'Day 10',
+      country: 'Turkey',
+      places: 'Koycegiz, Aphrodisias and Pamukkale',
+      stay: 'Hotel in Pamukkale'
+    },
+    {
+      days: 'Day 11',
+      country: 'Turkey',
+      places: 'Ephesus and Kusadasi',
+      stay: 'Hotel in Kusadasi'
+    },
+    {
+      days: 'Day 12',
+      country: 'Turkey',
+      places: 'Birgi, Bozdag and Sardis',
+      stay: 'Hotel in Salihli'
+    },
+    {
+      days: 'Day 13',
+      country: 'Turkey',
+      places: 'Pergamon and Troy',
+      stay: 'Hotel in Canakkale'
+    },
+    {
+      days: 'Day 14',
+      country: 'Turkey',
+      places: 'Canakkale to Istanbul',
+      stay: 'Hotel in Istanbul'
+    },
+    {
+      days: 'Day 15',
+      country: 'Turkey',
+      places: 'Istanbul and departure',
+      stay: 'Departure'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Istanbul',
+      country: 'Turkey',
+      dayRange: 'Days 1–2, 14–15',
+      coords: [41.0082, 28.9784]
+    },
+    {
+      label: 'Ankara',
+      country: 'Turkey',
+      dayRange: 'Day 3',
+      coords: [39.9334, 32.8597]
+    },
+    {
+      label: 'Cappadocia',
+      country: 'Turkey',
+      dayRange: 'Days 4–5',
+      coords: [38.6431, 34.8289]
+    },
+    {
+      label: 'Egirdir',
+      country: 'Turkey',
+      dayRange: 'Day 6',
+      coords: [37.8746, 30.8504]
+    },
+    {
+      label: 'Kas',
+      country: 'Turkey',
+      dayRange: 'Days 7–8',
+      coords: [36.2018, 29.6377]
+    },
+    {
+      label: 'Koycegiz',
+      country: 'Turkey',
+      dayRange: 'Day 9',
+      coords: [36.9658, 28.6869]
+    },
+    {
+      label: 'Pamukkale',
+      country: 'Turkey',
+      dayRange: 'Day 10',
+      coords: [37.9204, 29.1209]
+    },
+    {
+      label: 'Ephesus',
+      country: 'Turkey',
+      dayRange: 'Day 11',
+      coords: [37.939, 27.341]
+    },
+    {
+      label: 'Salihli',
+      country: 'Turkey',
+      dayRange: 'Day 12',
+      coords: [38.4826, 28.1477]
+    },
+    {
+      label: 'Canakkale',
+      country: 'Turkey',
+      dayRange: 'Days 13–14',
+      coords: [40.1553, 26.4142]
+    }
+  ],
+
+  routeTitle: 'A Journey Through Turkey',
+  routeDescription: 'Travel from Istanbul to Ankara and Cappadocia, continue towards the Mediterranean coast, explore Pamukkale and the Aegean archaeological sites, then return to Istanbul through Canakkale.',
+  routeNote: 'Route-stop coordinates are approximate city or landmark reference points for map display.',
+
+  chapters: [
+    {
+      id: 'turkey-in-depth',
+      country: 'Turkey',
+      dayRange: 'Days 1–15',
+      image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+      imageAlt: 'Historic Turkish architecture and landscapes',
+      intro: 'Discover Turkey in depth through its imperial capital, central Anatolian landscapes, Mediterranean towns and extraordinary archaeological heritage.',
+      days: [
+        {
+          day: 1,
+          title: 'Arrive in Istanbul',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            "Begin your journey in Istanbul, a city shaped by the Byzantine and Ottoman empires. Located between Europe and Asia, its history and culture are reflected in its architecture, markets and celebrated cuisine.",
+            'After arriving, settle into your hotel. If you arrive early, you may explore the Grand Bazaar, Blue Mosque or Topkapi Palace area independently. A welcome meeting with your tour leader is planned for the evening, followed by an optional group dinner.'
+          ],
+          accommodation: 'Hotel in Istanbul. The source mentions two possible starting hotels near the Sultanahmet district; confirm the assigned property.',
+          meals: 'Welcome dinner is optional; other meals are not specified.',
+          travel: 'Arrival transfers can be arranged separately. Istanbul Airport and Sabiha Gokcen Airport are both used for international arrivals.'
+        },
+        {
+          day: 2,
+          title: 'Explore Istanbul',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Start the day with a traditional Turkish breakfast before walking towards Sultanahmet Square, once the Hippodrome of Constantinople. Discover its historic monuments and enjoy a guided visit to the Blue Mosque.',
+            'Continue through the back streets to Suleymaniye Mosque, an imperial landmark commissioned by Suleiman the Magnificent. Later, explore the Spice Bazaar area and enjoy a Bosphorus cruise of approximately two hours, offering views of the city from the water.',
+            'Depending on your interests and available time, you may also visit Hagia Sophia, Galata Tower, Topkapi Palace Museum or Basilica Cistern.'
+          ],
+          accommodation: 'Hotel in Istanbul.',
+          meals: 'Breakfast.',
+          travel: 'Walking sightseeing and an approximately two-hour Bosphorus cruise.'
+        },
+        {
+          day: 3,
+          title: 'Istanbul to Ankara',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Walk to Sirkeci station and take the Marmaray rail service beneath the Bosphorus to the Asian side of Istanbul. Continue by high-speed train in business class to Ankara, a journey of approximately four and a half hours.',
+            'On arrival, meet your vehicle and travel to the hotel. Visit the Mausoleum of Mustafa Kemal Ataturk, then explore Ankara Castle and the Museum of Anatolian Civilisations, which presents the country’s history from prehistoric times through the Greek, Roman and Byzantine periods.'
+          ],
+          accommodation: 'Hotel in central Ankara.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Marmaray rail service, high-speed train to Ankara and local vehicle transfers.'
+        },
+        {
+          day: 4,
+          title: 'Ankara to Goreme',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Travel by metro to Ankara bus station and board a comfortable public coach to Goreme in Cappadocia. The journey takes approximately three hours. Your luggage is transferred separately so you can enjoy a walk through town on arrival.',
+            'After lunch, join your tour leader for a walk through one of Cappadocia’s iconic valleys, such as Love Valley or Red Valley. The walk generally lasts two to three hours, depending on conditions and the group.',
+            'Later, visit the Goreme Open Air Museum, a UNESCO World Heritage Site known for its rock-carved churches and monastic buildings. Settle into your hotel for the next two nights.'
+          ],
+          accommodation: 'Modern hotel on the outskirts of Goreme, with a restaurant and outdoor swimming pool that may close during winter.',
+          meals: 'Lunch is mentioned; other meals are not specified.',
+          travel: 'Metro, public coach from Ankara to Goreme and local luggage transfer.'
+        },
+        {
+          day: 5,
+          title: 'Discover Cappadocia',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Explore Kaymakli Underground City, one of Cappadocia’s remarkable subterranean settlements. Discover its network of tunnels and rooms, including areas once used for storage, worship and everyday life.',
+            'Continue to Uchisar Castle, a natural rock citadel offering wide views across the surrounding valleys. The afternoon offers further opportunities to explore Cappadocia on foot or enjoy an alternative local experience.',
+            'Hot-air balloon flights may be available as an optional experience, subject to weather, availability and separate booking.'
+          ],
+          accommodation: 'Hotel in Cappadocia.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Local road transfers to Kaymakli and Uchisar.'
+        },
+        {
+          day: 6,
+          title: 'Cappadocia to Egirdir',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Leave Cappadocia and stop at the 13th-century Sultanhani Caravanserai, once an important resting point along historic trade routes.',
+            'Continue to Konya to visit the Mevlana Museum and learn about the Sufi tradition associated with the Whirling Dervishes. After lunch, visit Beysehir’s Esrefoglu Mosque and the Hittite monument at Eflatunpinar.',
+            'Travel onward to Egirdir, a peaceful town beside one of Turkey’s largest freshwater lakes. This is a longer travel day, with several stops along the way.'
+          ],
+          accommodation: 'Simple locally run hotel near the shore of Egirdir Lake.',
+          meals: 'Lunch is mentioned; other meals are not specifically confirmed.',
+          travel: 'Long road journey with sightseeing stops; approximately seven hours of driving in total.'
+        },
+        {
+          day: 7,
+          title: 'Egirdir to Kas',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Leave Egirdir and visit the ancient city of Sagalassos, dramatically positioned on a mountain slope. Explore its Roman remains, theatre, carved monuments and the restored Nymphaeum fountain.',
+            'After a lunch stop in Aglasun, continue towards the Mediterranean coast. Visit Elmali, a traditional Ottoman town known for its historic timber houses, mosque and museum.',
+            'Arrive in Kas, a picturesque coastal town that will be your base for the next two nights.'
+          ],
+          accommodation: 'Hotel in Kas.',
+          meals: 'Lunch is mentioned; other meals are not specifically confirmed.',
+          travel: 'Road journey with sightseeing stops at Sagalassos and Elmali.'
+        },
+        {
+          day: 8,
+          title: 'Discover Kas',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Enjoy a relaxed day in Kas, a small Mediterranean harbour town known for its old Greek houses, charming balconies and laid-back atmosphere.',
+            'Spend time exploring the streets, browsing local shops or enjoying Turkish tea in an open-air cafe. For a more active day, optional experiences may include a boat trip to the sunken ruins at Kekova or sea kayaking.'
+          ],
+          accommodation: 'Hotel in Kas.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Free day; optional local excursions are at additional cost unless confirmed otherwise.'
+        },
+        {
+          day: 9,
+          title: 'Kas to Koycegiz',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Travel from Kas towards Patara, where you can walk from the village of Gelemis through olive groves to the ancient archaeological site. Continue across the sand dunes to Patara Beach and enjoy the coastal scenery.',
+            'Explore the remains of ancient Patara, once an important city of Lycia, before continuing to Saklikent Canyon. Walk beside the picturesque stream through the impressive canyon landscape.',
+            'End the day in Koycegiz, a scenic lakeside town surrounded by natural beauty.'
+          ],
+          accommodation: 'Hotel beside Koycegiz Lake, within walking distance of the lakeside restaurants.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Road journey with walking visits at Patara and Saklikent Canyon.'
+        },
+        {
+          day: 10,
+          title: 'Koycegiz to Pamukkale',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Visit Aphrodisias, an important Greco-Roman city associated with the goddess Aphrodite. Explore its impressive gateway, museum, theatre, odeon, stadium and sculpted remains.',
+            'Continue to Pamukkale, famous for its white mineral terraces formed by thermal waters. Explore the ancient spa city of Hierapolis, including its theatre, Temple of Apollo, Frontinus Gate and archaeological remains.',
+            'Walk alongside the striking travertine pools and enjoy views across the Menderes Valley.'
+          ],
+          accommodation: 'Hotel in Pamukkale. Confirm the property with the supplier.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Road journey from Koycegiz via Aphrodisias to Pamukkale.'
+        },
+        {
+          day: 11,
+          title: 'Ephesus and Kusadasi',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Explore Ephesus, one of the best-known ancient Greco-Roman cities in the region. Walk along its historic streets and discover the Library of Celsus, the Great Theatre, the Temple of Hadrian and other remarkable remains.',
+            'Continue to the site of the Temple of Artemis, once counted among the Seven Wonders of the Ancient World. Later, travel to the coastal town of Kusadasi and settle into your resort-style accommodation overlooking the sea.'
+          ],
+          accommodation: 'Resort-style hotel overlooking the ocean in Kusadasi.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Road transfers between Pamukkale, Ephesus, the Temple of Artemis and Kusadasi.'
+        },
+        {
+          day: 12,
+          title: 'Selcuk to Salihli',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Travel through the fertile Little Meander Valley to Birgi, a beautifully preserved Ottoman town. Discover its historic mosque and traditional architecture, including the distinctive painted mansion of Cakirag.',
+            'Continue into the Bozdag mountains, with a stop in the mountain village for lunch. Later, visit Sardis, the ancient capital of the Lydian Kingdom, known for its historic wealth and early coinage.',
+            'Explore the archaeological remains, including the synagogue, baths, Temple of Artemis and reconstructed Roman Gymnasium before continuing to Salihli.'
+          ],
+          accommodation: 'Hotel in or near Salihli. Confirm the property with the supplier.',
+          meals: 'Lunch is mentioned; other meals are not specifically confirmed.',
+          travel: 'Road journey with visits to Birgi, Bozdag and Sardis.'
+        },
+        {
+          day: 13,
+          title: 'Salihli to Canakkale',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Travel north through landscapes dotted with olive groves and the ancient burial mounds of the Lydian royal families. Visit Pergamon, an important Greco-Roman city overlooking modern Bergama.',
+            'Take the cable car to the ancient Acropolis and discover its theatre and the Temple of Trajan. Continue towards Troy, the legendary city associated with Homer’s Iliad and the story of the Trojan Horse.',
+            'Explore the archaeological site, where the remains of successive settlements reveal thousands of years of history. Later, continue to Canakkale for the night.'
+          ],
+          accommodation: 'Hotel in Canakkale.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Long road journey of approximately six hours, with sightseeing stops at Pergamon and Troy.'
+        },
+        {
+          day: 14,
+          title: 'Canakkale to Istanbul',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Leave Canakkale and travel back towards Istanbul. Enjoy the changing scenery as you make your way from the Dardanelles region towards the historic city.',
+            'On arrival, check in to your hotel and enjoy the remainder of the day at leisure. You may wish to revisit a favourite neighbourhood, browse the bazaars or enjoy a final meal beside the Bosphorus.'
+          ],
+          accommodation: 'Hotel in Istanbul. Confirm the property with the supplier.',
+          meals: 'Meals are not specifically confirmed in the source for this day.',
+          travel: 'Road transfer from Canakkale to Istanbul. Confirm the exact transport arrangement.'
+        },
+        {
+          day: 15,
+          title: 'Departure from Istanbul',
+          image: 'https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg',
+          paragraphs: [
+            'Your journey through Turkey comes to an end today. After breakfast, check out of the hotel and prepare for your onward journey.',
+            'Depending on your flight schedule, you may have some free time in Istanbul before your airport transfer.'
+          ],
+          accommodation: 'Check-out and departure.',
+          meals: 'Breakfast, subject to departure timing and final package confirmation.',
+          travel: 'Airport transfer to Istanbul Airport or Sabiha Gokcen Airport, according to flight arrangements.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Accommodation throughout the itinerary as specified by the supplier.',
+    'High-speed train journey from Istanbul to Ankara in business class, as described in the source.',
+    'Public coach journey from Ankara to Goreme.',
+    'Local transport and sightseeing transfers as described in the itinerary.',
+    'Guided sightseeing and visits listed in the confirmed programme.'
+  ],
+
+  includedNote: 'The source itinerary does not provide a complete consolidated inclusions list or confirmed meal count. Verify accommodation, transport, entrance fees, guide services and meals with the supplier before publishing.',
+
+  excluded: [
+    'International flights unless separately confirmed.',
+    'Airport transfers unless included in the booking.',
+    'Visa fees and travel documentation costs.',
+    'Travel insurance and personal expenses.',
+    'Optional hot-air balloon flight in Cappadocia.',
+    'Optional activities such as sea kayaking and boat trips.',
+    'Meals not specifically included in the final package.',
+    'Tips, gratuities and services not listed in the confirmed inclusions.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Turkey',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Turkish Lira (TRY). Carry a suitable payment method and some local currency for smaller purchases and personal expenses.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Comfortable walking shoes are useful for historic sites, uneven archaeological paths and valley walks. Carry sun protection and layers for changing temperatures.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Visa requirements depend on your nationality. Check the latest official Turkish entry requirements before travelling.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'Spring and autumn are generally comfortable for a multi-region journey. Summer can be hot, particularly during outdoor sightseeing.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'Enjoy traditional Turkish breakfast, explore historic bazaars, cruise the Bosphorus and discover local food and culture along the route.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Travel information is general guidance. Confirm current entry requirements, seasonal conditions and transport schedules before departure.',
+
+  relatedPackageIds: [
+    'premium-turkey-12-days',
+    'best-of-jordan',
+    'ancient-egypt-nile-cruise'
+  ]
+},
+{
+  slug: "premium-turkey-12-days",
+  title: "12-Day Private Premium Turkey Tour",
+  titleAccent: "12-Day Private Premium Turkey Tour",
+  headingBefore: "Discover",
+  headingAccent: "Turkey",
+  eyebrow: "TURKEY · CULTURE · NATURE · DISCOVERY",
+  durationDays: 12,
+  nights: 11,
+  countries: 1,
+  price: 245000,
+  priceNote: "INR 2,45,000 per person; source lists 11N12D",
+  bestTime: "April to June and September to October.",
+  heroImage: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+  heroAlt: "Historic Turkish architecture and landscapes",
+
+  overview: [
+    "Experience Turkey on a private guided journey through Istanbul, Ankara, Cappadocia, the Mediterranean coast and the Aegean region.",
+    "Discover Istanbul's historic landmarks and Bosphorus, travel by high-speed train to Ankara, and explore Cappadocia's extraordinary valleys and underground city.",
+    "Continue through ancient settlements, coastal towns and natural wonders before completing the journey in Istanbul."
+  ],
+
+  highlights: [
+    {
+      icon: "heritage",
+      value: "Istanbul Old City",
+      label: "Historic discovery",
+      note: "Explore the city's iconic mosques, historic squares and traditional bazaars."
+    },
+    {
+      icon: "mountain",
+      value: "Cappadocia",
+      label: "Natural landscapes",
+      note: "Walk through spectacular valleys and discover the region's underground city."
+    },
+    {
+      icon: "heritage",
+      value: "Ankara",
+      label: "Cultural heritage",
+      note: "Visit Atatürk's mausoleum and the Museum of Anatolian Civilisations."
+    },
+    {
+      icon: "heritage",
+      value: "Sagalassos",
+      label: "Ancient city",
+      note: "Discover Roman remains and a beautifully restored ancient fountain."
+    },
+    {
+      icon: "cities",
+      value: "Kaş",
+      label: "Coastal escape",
+      note: "Enjoy the relaxed atmosphere of this picturesque Mediterranean town."
+    },
+    {
+      icon: "mountain",
+      value: "Pamukkale",
+      label: "Natural wonder",
+      note: "Explore the white travertine terraces and ancient Hierapolis."
+    }
+  ],
+
+  summary: [
+    { days: "Day 1", country: "Turkey", places: "Istanbul", stay: "Istanbul hotel" },
+    { days: "Day 2", country: "Turkey", places: "Istanbul", stay: "Istanbul hotel" },
+    { days: "Day 3", country: "Turkey", places: "Istanbul to Ankara", stay: "Ankara hotel" },
+    { days: "Day 4", country: "Turkey", places: "Ankara to Göreme", stay: "Cappadocia hotel" },
+    { days: "Day 5", country: "Turkey", places: "Cappadocia", stay: "Cappadocia hotel" },
+    { days: "Day 6", country: "Turkey", places: "Cappadocia to Eğirdir", stay: "Eğirdir hotel" },
+    { days: "Day 7", country: "Turkey", places: "Eğirdir to Kaş", stay: "Kaş hotel" },
+    { days: "Day 8", country: "Turkey", places: "Kaş", stay: "Kaş hotel" },
+    { days: "Day 9", country: "Turkey", places: "Kaş to Köyceğiz", stay: "Köyceğiz hotel" },
+    { days: "Day 10", country: "Turkey", places: "Köyceğiz to Pamukkale", stay: "Pamukkale hotel" },
+    { days: "Day 11", country: "Turkey", places: "Ephesus and Kuşadası", stay: "Kuşadası area" },
+    { days: "Day 12", country: "Turkey", places: "Return to Istanbul and departure", stay: "End of tour" }
+  ],
+
+  routeStops: [
+    {
+      label: "Istanbul",
+      country: "Turkey",
+      dayRange: "Days 1–2 and 12",
+      coords: [41.0082, 28.9784]
+    },
+    {
+      label: "Ankara",
+      country: "Turkey",
+      dayRange: "Day 3",
+      coords: [39.9334, 32.8597]
+    },
+    {
+      label: "Cappadocia",
+      country: "Turkey",
+      dayRange: "Days 4–5",
+      coords: [38.6431, 34.8289]
+    },
+    {
+      label: "Eğirdir",
+      country: "Turkey",
+      dayRange: "Day 6",
+      coords: [37.8746, 30.8504]
+    },
+    {
+      label: "Kaş",
+      country: "Turkey",
+      dayRange: "Days 7–8",
+      coords: [36.2018, 29.6377]
+    },
+    {
+      label: "Köyceğiz",
+      country: "Turkey",
+      dayRange: "Day 9",
+      coords: [36.9658, 28.6889]
+    },
+    {
+      label: "Pamukkale",
+      country: "Turkey",
+      dayRange: "Day 10",
+      coords: [37.9204, 29.1209]
+    },
+    {
+      label: "Ephesus",
+      country: "Turkey",
+      dayRange: "Day 11",
+      coords: [37.939, 27.341]
+    }
+  ],
+
+  routeTitle: "A Journey Through Turkey",
+  routeDescription: "Travel from Istanbul to Ankara and Cappadocia before continuing through the ancient sites and Mediterranean landscapes of southern and western Turkey.",
+  routeNote: "Map coordinates are approximate destination reference points.",
+
+  chapters: [
+    {
+      id: "premium-turkey-12-days",
+      country: "Turkey",
+      dayRange: "Days 1–12",
+      image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+      imageAlt: "Historic architecture in Turkey",
+      intro: "A private journey through Turkey's historic cities, extraordinary landscapes, ancient sites and Mediterranean coastline.",
+      days: [
+        {
+          day: 1,
+          title: "Arrival in Istanbul",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Welcome to Istanbul, the historic city once known as Constantinople. Straddling Europe and Asia, Istanbul has been shaped by the Byzantine and Ottoman empires and remains one of the world's most fascinating cultural crossroads.",
+            "Upon arrival, transfer to your hotel in the historic Sultanahmet district. The remainder of the day is free to relax or explore the surrounding streets.",
+            "If you arrive early, you may visit the Grand Bazaar, Blue Mosque or Topkapi Palace. A welcome meeting and dinner are planned for the evening."
+          ],
+          accommodation: "Hotel in Istanbul.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Arrival transfer; airport transfers should be confirmed."
+        },
+        {
+          day: 2,
+          title: "Discover Historic Istanbul",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Begin the day with a traditional Turkish breakfast before exploring Sultanahmet Square, the historic Hippodrome of Constantinople.",
+            "Visit the Blue Mosque and continue on foot through the city's historic streets to Süleymaniye Mosque. Discover the Spice Bazaar, where colourful stalls and traditional food shops offer a glimpse into Istanbul's vibrant trading culture.",
+            "In the afternoon, enjoy a Bosphorus cruise and admire the skyline from the waterway separating Europe and Asia. Depending on available time, you may also explore Hagia Sophia, Galata Tower, Topkapi Palace Museum or Basilica Cistern."
+          ],
+          accommodation: "Hotel in Istanbul.",
+          meals: "Breakfast and other meals as specified in the confirmed package.",
+          travel: "Walking tour and Bosphorus cruise."
+        },
+        {
+          day: 3,
+          title: "Istanbul to Ankara",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Travel across the Bosphorus by Marmaray rail service before boarding a business-class high-speed train to Ankara. The journey takes approximately four and a half hours and passes through the landscapes of northwestern Anatolia.",
+            "On arrival, meet your vehicle and transfer to the hotel. Continue to Anıtkabir, the mausoleum of Mustafa Kemal Atatürk, founder of modern Turkey.",
+            "Explore Ankara Castle and its historic streets before visiting the Museum of Anatolian Civilisations, which presents the region's rich history from prehistoric times through the Greek, Roman and Byzantine periods."
+          ],
+          accommodation: "Hotel in Ankara.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Marmaray rail, business-class high-speed train and local transfers."
+        },
+        {
+          day: 4,
+          title: "Ankara to Göreme",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Travel by public coach from Ankara to Göreme in Cappadocia, a journey of approximately three hours.",
+            "After arriving, enjoy a walk through the town and discover the region's remarkable volcanic landscapes. Depending on conditions, explore one of the area's famous valleys, such as Love Valley or Red Valley.",
+            "Later, visit the Göreme Open Air Museum, a UNESCO World Heritage Site known for its rock-carved churches and monastic buildings. The surrounding landscape is famous for its distinctive fairy chimneys and cave dwellings."
+          ],
+          accommodation: "Hotel in Göreme, Cappadocia.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Public coach and local transfers; walking excursion."
+        },
+        {
+          day: 5,
+          title: "Explore Cappadocia",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Spend the day discovering Cappadocia's underground settlements and dramatic rock formations. Begin with a visit to Kaymaklı Underground City, an extensive subterranean settlement that once provided shelter to local communities.",
+            "Continue to Uçhisar Castle, a natural rock citadel offering panoramic views across the valleys.",
+            "The afternoon offers another opportunity to explore Cappadocia on foot. An optional hot-air-balloon experience may also be available, subject to weather and separate arrangements."
+          ],
+          accommodation: "Hotel in Cappadocia.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Local road transfers and walking excursions."
+        },
+        {
+          day: 6,
+          title: "Cappadocia to Eğirdir",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Leave Cappadocia and visit the 13th-century Sultanhani Caravanserai, once an important stopping point for merchants travelling along historic trade routes.",
+            "Continue to Konya to visit the Mevlana Museum and learn about the life and teachings associated with the Whirling Dervish tradition.",
+            "The journey continues with stops at Beyşehir's Eşrefoğlu Mosque and the Hittite monument at Eflatunpınar before reaching Eğirdir Lake. Settle into your lakeside accommodation and enjoy the peaceful surroundings."
+          ],
+          accommodation: "Locally run hotel near Eğirdir Lake.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road journey with sightseeing stops; approximately seven hours of driving overall."
+        },
+        {
+          day: 7,
+          title: "Eğirdir to Kaş",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Depart Eğirdir and travel towards the ancient city of Sagalassos, dramatically positioned on a mountain slope. Explore its Roman remains, carved structures, theatre and the restored Nymphaeum fountain.",
+            "Stop for lunch in Ağlasun before continuing towards the Mediterranean coast.",
+            "En route, visit Elmalı, a traditional Ottoman town known for its historic timber houses, mosque and archaeological museum. Continue to Kaş, a picturesque coastal town where you will spend the next two nights."
+          ],
+          accommodation: "Hotel in Kaş.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfers with sightseeing stops."
+        },
+        {
+          day: 8,
+          title: "Leisure Day in Kaş",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Enjoy a relaxed day in Kaş, a charming harbour town on the Turkish Riviera. Its narrow streets, old Greek houses and waterfront cafés create a welcoming atmosphere.",
+            "Spend the day at leisure or choose an optional activity. Possibilities include a boat trip to the sunken ruins around Kekova, sea kayaking or exploring the town's shops and cafés.",
+            "The day is an opportunity to enjoy the Mediterranean coastline at your own pace."
+          ],
+          accommodation: "Hotel in Kaş.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "At leisure; optional local activities are subject to separate arrangements."
+        },
+        {
+          day: 9,
+          title: "Kaş to Köyceğiz",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Travel from Kaş towards Patara, where you can explore the remains of the ancient Lycian city and walk through olive groves towards the archaeological site.",
+            "Continue across the dunes to Patara Beach, with time to enjoy the shoreline and surrounding views.",
+            "Later, visit Saklıkent Canyon and walk alongside its picturesque stream between towering canyon walls. Continue to Köyceğiz, a peaceful lakeside town surrounded by natural scenery."
+          ],
+          accommodation: "Hotel beside Köyceğiz Lake.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfers, walking at Patara and Saklıkent Canyon."
+        },
+        {
+          day: 10,
+          title: "Köyceğiz to Pamukkale",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Depart Köyceğiz and visit Aphrodisias, an important Greco-Roman city associated with the worship of Aphrodite. Explore its monumental gateway, museum, theatre, odeon and impressive ancient stadium.",
+            "Continue to Pamukkale, famous for its white mineral-rich travertine terraces, often called the Cotton Castle.",
+            "Explore the ancient city of Hierapolis, including its theatre, historic gates and archaeological remains. Enjoy views across the terraces and the surrounding Menderes Valley."
+          ],
+          accommodation: "Hotel in the Pamukkale area.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfers and sightseeing."
+        },
+        {
+          day: 11,
+          title: "Ephesus and Kuşadası",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Continue towards the Aegean region and explore the ancient city of Ephesus, one of the most significant archaeological sites of the classical world.",
+            "Discover the remains of the ancient streets, monumental structures and historic public spaces that reveal the importance of Ephesus as a major centre of trade and culture.",
+            "Continue to the Kuşadası area for your overnight stay."
+          ],
+          accommodation: "Accommodation in the Kuşadası area; confirm the property with the supplier.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfer and local sightseeing."
+        },
+        {
+          day: 12,
+          title: "Return to Istanbul and Departure",
+          image: "https://images.pexels.com/photos/1619353/pexels-photo-1619353.jpeg",
+          paragraphs: [
+            "Complete your journey through Turkey and make your way back to Istanbul according to the confirmed transport arrangements.",
+            "Depending on your departure schedule, there may be time for a final look around the city before transferring to the airport.",
+            "Your private premium Turkey tour concludes with wonderful memories of its historic cities, ancient sites, natural landscapes and welcoming coastal towns."
+          ],
+          accommodation: "No overnight stay; tour concludes.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Return transfer to Istanbul and onward airport transfer; exact transport arrangements to be confirmed."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "Accommodation during the itinerary as described by the supplier.",
+    "Sightseeing and visits listed in the itinerary.",
+    "High-speed train journey from Istanbul to Ankara in business class.",
+    "Public coach journey from Ankara to Cappadocia.",
+    "Local transport for scheduled sightseeing."
+  ],
+
+  includedNote: "Confirm the final inclusions, meals, airport transfers, entrance fees and private transport arrangements with the supplier before publishing.",
+
+  excluded: [
+    "International flights unless specifically included.",
+    "Optional hot-air-balloon experience.",
+    "Optional activities and excursions not listed as included.",
+    "Personal expenses and purchases.",
+    "Meals and drinks not specified in the confirmed package.",
+    "Travel insurance and visa expenses."
+  ],
+
+  travelInfo: [
+    {
+      country: "Turkey",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The local currency is the Turkish lira (TRY). Keep some local currency available for small purchases and personal expenses."
+        },
+        {
+          icon: "shield",
+          title: "Travel Insurance",
+          body: "Travel insurance is recommended to cover medical assistance, unexpected travel changes and personal belongings."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Visa requirements depend on your nationality and passport. Check the current entry requirements before travelling."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "April to June and September to October are generally comfortable periods for exploring Turkey."
+        },
+        {
+          icon: "heart",
+          title: "Travel Experience",
+          body: "Expect a mix of guided sightseeing, walking tours, scenic road journeys, historic sites and relaxed coastal time."
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: "Tour timings, transport schedules, accommodation and optional activities are subject to confirmation at the time of booking.",
+
+  relatedPackageIds: [
+    "turkey-in-depth",
+    "best-of-jordan",
+    "ancient-egypt-nile-cruise"
+  ]
+},
+{
+  slug: "peru-undone-16-days",
+  title: "Peru Undone in 16 Days",
+  titleAccent: "Peru Undone in 16 Days",
+  headingBefore: "Discover",
+  headingAccent: "Peru",
+  eyebrow: "PERU · CULTURE · NATURE · DISCOVERY",
+  durationDays: 16,
+  nights: 15,
+  countries: 1,
+  price: 885309,
+  priceNote: "INR 8,85,309 per person",
+  bestTime: "May to September is generally the drier season for the Andes; coastal weather varies by region.",
+  heroImage: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+  heroAlt: "Andean mountains and Peruvian landscapes",
+
+  overview: [
+    "Discover Peru's Pacific coast, desert landscapes, colonial cities and Andean heritage on a 16-day journey.",
+    "Explore Paracas, the Ballestas Islands, Huacachina, the Nazca Lines and Arequipa before travelling to Lake Titicaca and its traditional island communities.",
+    "Continue along the Route of the Sun to Cusco, the Sacred Valley and Machu Picchu, then experience the spectacular landscapes of Rainbow Mountain."
+  ],
+
+  highlights: [
+    {
+      icon: "heritage",
+      value: "Ballestas Islands",
+      label: "Wildlife experience",
+      note: "Explore the coastal wildlife and dramatic scenery of the Ballestas Islands."
+    },
+    {
+      icon: "mountain",
+      value: "Nazca Lines",
+      label: "Desert mystery",
+      note: "Discover the extraordinary geoglyphs etched into the Nazca Desert."
+    },
+    {
+      icon: "cities",
+      value: "Arequipa",
+      label: "Colonial heritage",
+      note: "Explore the historic architecture and cultural atmosphere of the White City."
+    },
+    {
+      icon: "heritage",
+      value: "Lake Titicaca",
+      label: "Island culture",
+      note: "Meet local communities and discover Uros, Amantaní and Taquile."
+    },
+    {
+      icon: "heritage",
+      value: "Machu Picchu",
+      label: "Inca heritage",
+      note: "Explore the remarkable mountain citadel of the Inca civilisation."
+    },
+    {
+      icon: "mountain",
+      value: "Rainbow Mountain",
+      label: "Andean adventure",
+      note: "Experience the colourful mountain slopes beneath the Ausangate region."
+    }
+  ],
+
+  summary: [
+    { days: "Day 1", country: "Peru", places: "Lima", stay: "Lima hotel" },
+    { days: "Day 2", country: "Peru", places: "Lima to Paracas", stay: "Paracas hotel" },
+    { days: "Day 3", country: "Peru", places: "Paracas, Ica and Huacachina", stay: "Huacachina area" },
+    { days: "Day 4", country: "Peru", places: "Huacachina, Nazca and Arequipa", stay: "Arequipa hotel" },
+    { days: "Day 5", country: "Peru", places: "Arequipa", stay: "Arequipa hotel" },
+    { days: "Day 6", country: "Peru", places: "Arequipa to Puno", stay: "Puno hotel" },
+    { days: "Day 7", country: "Peru", places: "Puno, Uros and Amantaní", stay: "Amantaní homestay" },
+    { days: "Day 8", country: "Peru", places: "Amantaní, Taquile and Puno", stay: "Puno hotel" },
+    { days: "Day 9", country: "Peru", places: "Puno to Cusco", stay: "Cusco hotel" },
+    { days: "Day 10", country: "Peru", places: "Cusco", stay: "Cusco hotel" },
+    { days: "Day 11", country: "Peru", places: "Cusco, Moray and Maras", stay: "Cusco hotel" },
+    { days: "Day 12", country: "Peru", places: "Pisac, Ollantaytambo and Machu Picchu Pueblo", stay: "Machu Picchu Pueblo hotel" },
+    { days: "Day 13", country: "Peru", places: "Machu Picchu and Cusco", stay: "Cusco hotel" },
+    { days: "Day 14", country: "Peru", places: "Cusco and Rainbow Mountain", stay: "Cusco hotel" },
+    { days: "Day 15", country: "Peru", places: "Cusco to Lima", stay: "Lima hotel" },
+    { days: "Day 16", country: "Peru", places: "Lima and departure", stay: "End of tour" }
+  ],
+
+  routeStops: [
+    {
+      label: "Lima",
+      country: "Peru",
+      dayRange: "Days 1, 15–16",
+      coords: [-12.0464, -77.0428]
+    },
+    {
+      label: "Paracas",
+      country: "Peru",
+      dayRange: "Days 2–3",
+      coords: [-13.835, -76.25]
+    },
+    {
+      label: "Huacachina",
+      country: "Peru",
+      dayRange: "Days 3–4",
+      coords: [-14.0875, -75.7626]
+    },
+    {
+      label: "Nazca",
+      country: "Peru",
+      dayRange: "Day 4",
+      coords: [-14.835, -74.9328]
+    },
+    {
+      label: "Arequipa",
+      country: "Peru",
+      dayRange: "Days 4–6",
+      coords: [-16.409, -71.5375]
+    },
+    {
+      label: "Puno",
+      country: "Peru",
+      dayRange: "Days 6–9",
+      coords: [-15.8402, -70.0219]
+    },
+    {
+      label: "Lake Titicaca",
+      country: "Peru",
+      dayRange: "Days 7–8",
+      coords: [-15.765, -69.45]
+    },
+    {
+      label: "Cusco",
+      country: "Peru",
+      dayRange: "Days 9–15",
+      coords: [-13.532, -71.9675]
+    },
+    {
+      label: "Machu Picchu",
+      country: "Peru",
+      dayRange: "Days 12–13",
+      coords: [-13.1631, -72.545]
+    },
+    {
+      label: "Rainbow Mountain",
+      country: "Peru",
+      dayRange: "Day 14",
+      coords: [-13.869, -71.302]
+    }
+  ],
+
+  routeTitle: "A Journey Through Peru",
+  routeDescription: "Follow Peru's Pacific coast before travelling through the Andes, Lake Titicaca, Cusco, the Sacred Valley and Machu Picchu.",
+  routeNote: "Route-stop coordinates are approximate city or landmark reference points for map display.",
+
+  chapters: [
+    {
+      id: "peru-undone-16-days",
+      country: "Peru",
+      dayRange: "Days 1–16",
+      image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+      imageAlt: "Andean mountain scenery in Peru",
+      intro: "A wide-ranging exploration of Peru, from the Pacific coast and desert landscapes to ancient Inca sites and the high Andes.",
+      days: [
+        {
+          day: 1,
+          title: "Arrival in Lima",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Arrive in Lima, Peru's lively capital on the Pacific coast. The city combines colonial architecture, historic neighbourhoods and a celebrated food culture.",
+            "Transfer to your hotel and take time to settle in after your journey. Depending on your arrival time, you may explore the surrounding area or enjoy the city's restaurants.",
+            "The rest of the day is at leisure before the journey continues towards Peru's southern coastline."
+          ],
+          accommodation: "Hotel in Lima.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Arrival transfer; confirm airport transfer arrangements."
+        },
+        {
+          day: 2,
+          title: "Lima to Paracas",
+          image: "https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg",
+          paragraphs: [
+            "Leave Lima and travel south along the Pacific coast towards Paracas. The route offers views of the coastal desert, where arid landscapes meet the ocean.",
+            "On arrival, settle into the coastal town and enjoy time at leisure. Paracas is the gateway to the nearby marine reserve and the Ballestas Islands.",
+            "Prepare for the next day's exploration of the region's remarkable wildlife and coastal scenery."
+          ],
+          accommodation: "Hotel in Paracas.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfer from Lima to Paracas."
+        },
+        {
+          day: 3,
+          title: "Paracas, Ica and Huacachina",
+          image: "https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg",
+          paragraphs: [
+            "Discover the coastal landscapes around Paracas and the nearby Ballestas Islands, known for their marine wildlife and dramatic rock formations.",
+            "Continue towards Ica, a region associated with vineyards and traditional Peruvian pisco production. Enjoy a visit to a local vineyard, subject to the itinerary arrangements.",
+            "Later, visit Huacachina, a desert oasis surrounded by enormous sand dunes. Enjoy the striking scenery and the atmosphere of this unusual settlement."
+          ],
+          accommodation: "Accommodation in the Huacachina or Ica area; confirm the property with the supplier.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfers and scheduled local excursions; boat excursion subject to sea conditions."
+        },
+        {
+          day: 4,
+          title: "Huacachina, Nazca and Arequipa",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Continue south through Peru's desert landscapes towards Nazca, famous for its enormous geoglyphs etched into the arid plateau.",
+            "The Nazca Lines depict a range of shapes and figures and remain one of the country's most fascinating archaeological mysteries. An aerial viewing experience may be available as an optional activity, subject to arrangements.",
+            "Continue the journey towards Arequipa, a beautiful city set beneath the surrounding volcanic peaks."
+          ],
+          accommodation: "Hotel in Arequipa.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Long-distance road journey; confirm the transport schedule and any optional flight."
+        },
+        {
+          day: 5,
+          title: "Explore Arequipa",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Spend the day discovering Arequipa, often called the White City because of its distinctive buildings made from pale volcanic stone.",
+            "Explore the historic centre, its traditional streets and colonial architecture. The city's main square and surrounding buildings offer an insight into its cultural and architectural heritage.",
+            "Enjoy time to discover local cafés, markets and viewpoints, with the dramatic volcanic landscape providing a striking backdrop."
+          ],
+          accommodation: "Hotel in Arequipa.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Local sightseeing and transfers as arranged."
+        },
+        {
+          day: 6,
+          title: "Arequipa to Puno",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Depart Arequipa and travel towards Puno, the gateway to Lake Titicaca. The journey crosses the high-altitude landscapes of the Peruvian Andes.",
+            "Along the way, enjoy views of open plains, mountain scenery and traditional rural settlements.",
+            "Arrive in Puno and settle into your accommodation before the upcoming visit to the communities and islands of Lake Titicaca."
+          ],
+          accommodation: "Hotel in Puno.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road transfer from Arequipa to Puno."
+        },
+        {
+          day: 7,
+          title: "Puno, Uros Floating Islands and Amantaní",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Travel across Lake Titicaca to visit the Uros Floating Islands, remarkable man-made islands constructed from layers of totora reeds.",
+            "Learn about the traditions and daily life of the Uros communities and discover how the reeds are used to build their homes and floating platforms.",
+            "Continue by boat to Amantaní Island, where you will experience the local community and spend the night in a homestay. This offers an opportunity to learn about island life and local customs."
+          ],
+          accommodation: "Community homestay on Amantaní Island.",
+          meals: "Meals as specified in the confirmed package; confirm the homestay meal arrangements.",
+          travel: "Boat journey across Lake Titicaca."
+        },
+        {
+          day: 8,
+          title: "Amantaní, Taquile and Return to Puno",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Leave Amantaní and continue by boat to Taquile Island, known for its traditional community life and distinctive textile traditions.",
+            "Explore the island and discover its scenic paths, agricultural terraces and views across the deep blue waters of Lake Titicaca.",
+            "After the visit, return by boat to Puno and enjoy the evening at leisure."
+          ],
+          accommodation: "Hotel in Puno.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Boat transfers between Amantaní, Taquile and Puno."
+        },
+        {
+          day: 9,
+          title: "Puno to Cusco – Route of the Sun",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Travel from Puno to Cusco along the scenic Route of the Sun, crossing the high Andean plateau and passing through traditional towns and mountain landscapes.",
+            "The journey connects two of Peru's most important cultural destinations and offers opportunities to appreciate the region's history and scenery.",
+            "Arrive in Cusco, the former capital of the Inca Empire, and settle into your hotel."
+          ],
+          accommodation: "Hotel in Cusco.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road journey from Puno to Cusco; confirm whether the service is a sightseeing coach or private transfer."
+        },
+        {
+          day: 10,
+          title: "Discover Cusco",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Explore Cusco, a city where Inca foundations and Spanish colonial architecture come together in a remarkable historic setting.",
+            "Discover its traditional streets, atmospheric plazas and historic buildings. The city is also an ideal place to learn more about the Inca civilisation and its lasting influence on the region.",
+            "Enjoy time at leisure to explore local markets, cafés and artisan shops while acclimatising to the altitude."
+          ],
+          accommodation: "Hotel in Cusco.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Local sightseeing and transfers as arranged."
+        },
+        {
+          day: 11,
+          title: "Moray and Maras",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Travel into the Sacred Valley to discover the remarkable agricultural terraces of Moray. These circular terraces are believed to have been used by the Incas for agricultural experimentation.",
+            "Continue to Maras, famous for its extensive salt ponds built into the mountainside. The terraced pools create a striking landscape and remain part of a traditional salt-harvesting operation.",
+            "Return to Cusco after exploring these distinctive examples of Andean ingenuity and landscape adaptation."
+          ],
+          accommodation: "Hotel in Cusco.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road excursion from Cusco to Moray and Maras."
+        },
+        {
+          day: 12,
+          title: "Sacred Valley and Journey to Machu Picchu Pueblo",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Begin the day in the Sacred Valley with a visit to Pisac, known for its archaeological remains, traditional market and impressive mountain setting.",
+            "Continue to Ollantaytambo, an important Inca settlement with remarkable stone terraces and archaeological structures.",
+            "Later, travel by train through the beautiful mountain scenery towards Machu Picchu Pueblo, also known as Aguas Calientes, where you will spend the night before visiting the famous citadel."
+          ],
+          accommodation: "Hotel in Machu Picchu Pueblo.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Road sightseeing and train journey to Machu Picchu Pueblo."
+        },
+        {
+          day: 13,
+          title: "Discover Machu Picchu",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Today is dedicated to Machu Picchu, the remarkable Inca citadel set high among the Andes. Travel from Machu Picchu Pueblo to the archaeological site according to the confirmed entry arrangements.",
+            "Explore the ancient stone structures, terraces and ceremonial areas while learning about the history and significance of this extraordinary UNESCO World Heritage Site.",
+            "After your visit, return by train towards Cusco and continue to your hotel."
+          ],
+          accommodation: "Hotel in Cusco.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Local transfer to Machu Picchu, guided site visit and return train journey."
+        },
+        {
+          day: 14,
+          title: "Rainbow Mountain Excursion",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Set out early from Cusco for an excursion towards Rainbow Mountain, known for its striking bands of mineral colours across the Andean slopes.",
+            "The journey takes you into the high-altitude landscapes beneath the Ausangate region. Enjoy the spectacular mountain scenery and the distinctive colours that make this destination so recognisable.",
+            "After the excursion, return to Cusco. The hike takes place at high altitude, so a good level of fitness and proper acclimatisation are important."
+          ],
+          accommodation: "Hotel in Cusco.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Early-morning road transfer and high-altitude hiking excursion."
+        },
+        {
+          day: 15,
+          title: "Cusco to Lima",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Transfer to the airport for your flight from Cusco to Lima.",
+            "On arrival in the capital, transfer to your hotel and enjoy the remainder of the day at leisure.",
+            "You may choose to explore Lima's neighbourhoods, sample local cuisine or relax before the final day of your Peruvian journey."
+          ],
+          accommodation: "Hotel in Lima.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Airport transfer and domestic flight from Cusco to Lima."
+        },
+        {
+          day: 16,
+          title: "Departure from Lima",
+          image: "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+          paragraphs: [
+            "Enjoy breakfast and some final time in Lima, depending on your departure schedule.",
+            "At the appropriate time, transfer to the airport for your onward flight.",
+            "Your 16-day journey through Peru concludes with memories of its coastal landscapes, ancient cultures, mountain scenery and unforgettable historic sites."
+          ],
+          accommodation: "No overnight stay; tour concludes.",
+          meals: "Meals as specified in the confirmed package.",
+          travel: "Airport transfer for departure; confirm transfer arrangements."
+        }
+      ]
+    }
+  ],
+
+  included: [
+    "Accommodation during the itinerary as specified by the supplier.",
+    "Scheduled sightseeing and excursions described in the itinerary.",
+    "Visit to the Ballestas Islands, subject to the confirmed programme and sea conditions.",
+    "Visits to the Uros, Amantaní and Taquile communities on Lake Titicaca.",
+    "Sacred Valley and Machu Picchu sightseeing as arranged.",
+    "Transport between destinations as specified in the confirmed package."
+  ],
+
+  includedNote: "Confirm the final package inclusions, domestic flights, train tickets, entrance fees, guide services, meals and transfers with the supplier before publishing.",
+
+  excluded: [
+    "International flights unless specifically included.",
+    "Optional Nazca Lines scenic flight.",
+    "Optional activities not listed as included.",
+    "Personal expenses and purchases.",
+    "Meals and drinks not specified in the confirmed package.",
+    "Travel insurance and visa expenses.",
+    "Tips and gratuities unless specifically included."
+  ],
+
+  travelInfo: [
+    {
+      country: "Peru",
+      blocks: [
+        {
+          icon: "wallet",
+          title: "Currency",
+          body: "The official currency is the Peruvian sol (PEN). Carry some local currency for small purchases, markets and local expenses."
+        },
+        {
+          icon: "shield",
+          title: "Altitude and Health",
+          body: "Several destinations are at high altitude. Allow time to acclimatise, stay hydrated and follow local guidance during high-altitude excursions."
+        },
+        {
+          icon: "stamp",
+          title: "Visa",
+          body: "Entry requirements depend on your nationality and passport. Check the latest requirements before travelling."
+        },
+        {
+          icon: "calendar",
+          title: "Best Time to Visit",
+          body: "May to September is generally the drier period for the Andes. Coastal and regional weather conditions can vary."
+        },
+        {
+          icon: "heart",
+          title: "Travel Experience",
+          body: "Expect a varied journey with coastal excursions, long-distance road travel, boat trips, cultural visits, train journeys and high-altitude walks."
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: "High-altitude activities, boat excursions, train schedules and site access are subject to local conditions and supplier confirmation.",
+
+  relatedPackageIds: [
+    "peru-lima-cusco-machu-picchu-puno",
+    "best-of-patagonia-argentina-chile-11-days",
+    "patagonia-peaks-glaciers-13-days",
+    "patagonia-highlights-buenos-aires-santiago-12-days"
+  ]
+},
+{
+  slug: 'peru-lima-cusco-machu-picchu-puno',
+  title: 'Peru: Lima, Cusco, Machu Picchu and Puno',
+  titleAccent: 'Lima, Cusco, Machu Picchu and Puno',
+  headingBefore: 'Discover',
+  headingAccent: 'Peru',
+  eyebrow: 'PERU · CULTURE · NATURE · DISCOVERY',
+  durationDays: 11,
+  nights: 10,
+  countries: 1,
+  price: 485000,
+  priceNote: 'INR 4,85,000 per person; source lists 10N11D',
+  bestTime: 'May to September is generally the drier season for the Andes.',
+  heroImage: 'https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg',
+  heroAlt: 'Andean mountains and Peruvian landscapes',
+
+  overview: [
+    "Combine Peru's capital and Pacific coast with the Andes, Machu Picchu, Rainbow Mountain, Humantay Lake and Lake Titicaca.",
+    'The route includes a Ballestas Islands excursion, Ica vineyard visit and Huacachina desert oasis before flying to Cusco.',
+    'Explore the Sacred Valley, Machu Picchu and high-altitude landscapes before travelling the Route of the Sun to Puno and Lake Titicaca.'
+  ],
+
+  highlights: [
+    {
+      icon: 'heritage',
+      value: 'Paracas Marine Reserve',
+      label: 'Coastal Discovery',
+      note: 'Explore the coastal landscapes and wildlife around the Paracas region.'
+    },
+    {
+      icon: 'yurt',
+      value: 'Huacachina Oasis',
+      label: 'Desert Escape',
+      note: 'Discover the desert oasis surrounded by the dramatic dunes of Ica.'
+    },
+    {
+      icon: 'heritage',
+      value: 'Machu Picchu',
+      label: 'Inca Heritage',
+      note: 'Visit the remarkable Inca citadel set high in the Andes.'
+    },
+    {
+      icon: 'mountain',
+      value: 'Rainbow Mountain',
+      label: 'Andean Scenery',
+      note: 'Experience the striking coloured mountain landscapes near Cusco.'
+    },
+    {
+      icon: 'mountain',
+      value: 'Humantay Lake',
+      label: 'Nature',
+      note: 'Discover a beautiful high-altitude lake surrounded by mountain scenery.'
+    },
+    {
+      icon: 'cities',
+      value: 'Lake Titicaca',
+      label: 'Local Culture',
+      note: 'Explore the lake and its traditional island communities.'
+    }
+  ],
+
+  summary: [
+    {
+      days: 'Day 1',
+      country: 'Peru',
+      places: 'Arrival in Lima',
+      stay: 'Overnight in Lima; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 2',
+      country: 'Peru',
+      places: 'Lima – Paracas – Ica – Huacachina',
+      stay: 'Overnight in the Ica or Huacachina area; confirm property.'
+    },
+    {
+      days: 'Day 3',
+      country: 'Peru',
+      places: 'Lima to Cusco',
+      stay: 'Overnight in Cusco; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 4',
+      country: 'Peru',
+      places: 'Sacred Valley – Chinchero – Maras – Moray – Aguas Calientes',
+      stay: 'Overnight in Aguas Calientes; confirm property.'
+    },
+    {
+      days: 'Day 5',
+      country: 'Peru',
+      places: 'Machu Picchu – Cusco',
+      stay: 'Overnight in Cusco; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 6',
+      country: 'Peru',
+      places: 'Rainbow Mountain',
+      stay: 'Overnight in Cusco; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 7',
+      country: 'Peru',
+      places: 'Humantay Lake',
+      stay: 'Overnight in Cusco; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 8',
+      country: 'Peru',
+      places: 'Cusco to Puno – Route of the Sun',
+      stay: 'Overnight in Puno; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 9',
+      country: 'Peru',
+      places: 'Lake Titicaca – Uros and Taquile Islands',
+      stay: 'Overnight in Puno; hotel to be confirmed.'
+    },
+    {
+      days: 'Day 10',
+      country: 'Peru',
+      places: 'Puno – Juliaca Airport',
+      stay: 'Overnight arrangement to be confirmed against flight schedule.'
+    },
+    {
+      days: 'Day 11',
+      country: 'Peru',
+      places: 'Programme completion / onward transfer',
+      stay: 'Departure.'
+    }
+  ],
+
+  routeStops: [
+    {
+      label: 'Lima',
+      country: 'Peru',
+      dayRange: 'Day 1',
+      coords: [-12.0464, -77.0428]
+    },
+    {
+      label: 'Paracas',
+      country: 'Peru',
+      dayRange: 'Day 2',
+      coords: [-13.835, -76.25]
+    },
+    {
+      label: 'Huacachina',
+      country: 'Peru',
+      dayRange: 'Day 2',
+      coords: [-14.0875, -75.7626]
+    },
+    {
+      label: 'Cusco',
+      country: 'Peru',
+      dayRange: 'Days 3–7',
+      coords: [-13.532, -71.9675]
+    },
+    {
+      label: 'Sacred Valley',
+      country: 'Peru',
+      dayRange: 'Day 4',
+      coords: [-13.226, -72.297]
+    },
+    {
+      label: 'Machu Picchu',
+      country: 'Peru',
+      dayRange: 'Day 5',
+      coords: [-13.1631, -72.545]
+    },
+    {
+      label: 'Rainbow Mountain',
+      country: 'Peru',
+      dayRange: 'Day 6',
+      coords: [-13.869, -71.302]
+    },
+    {
+      label: 'Humantay Lake',
+      country: 'Peru',
+      dayRange: 'Day 7',
+      coords: [-13.412, -72.624]
+    },
+    {
+      label: 'Puno',
+      country: 'Peru',
+      dayRange: 'Days 8–10',
+      coords: [-15.8402, -70.0219]
+    },
+    {
+      label: 'Lake Titicaca',
+      country: 'Peru',
+      dayRange: 'Day 9',
+      coords: [-15.765, -69.5]
+    }
+  ],
+
+  routeTitle: 'A Journey Through Peru',
+  routeDescription: 'Travel from Lima and the Pacific coast into the Andes, discovering Cusco, Machu Picchu, Rainbow Mountain, Humantay Lake and Lake Titicaca.',
+  routeNote: 'Route-stop coordinates are approximate reference points for map display. Confirm the final transport sequence and airport arrangements before publishing.',
+
+  chapters: [
+    {
+      id: 'peru-lima-cusco-machu-picchu-puno',
+      country: 'Peru',
+      dayRange: 'Days 1–11',
+      image: 'https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg',
+      imageAlt: 'Mountain scenery in the Peruvian Andes',
+      intro: "Discover Peru through its coastal landscapes, ancient Inca heritage, mountain scenery and traditional communities around Lake Titicaca.",
+      days: [
+        {
+          day: 1,
+          title: 'Arrival in Lima',
+          image: 'https://images.pexels.com/photos/2444403/pexels-photo-2444403.jpeg',
+          paragraphs: [
+            'Arrive in Lima, Peru’s capital, and transfer to your accommodation.',
+            'The remainder of the day is available to relax after your journey or explore the surrounding neighbourhood at your own pace.'
+          ],
+          accommodation: 'Overnight in Lima; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Arrival transfer; confirm whether it is included.'
+        },
+        {
+          day: 2,
+          title: 'Paracas, Ica and Huacachina',
+          image: 'https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg',
+          paragraphs: [
+            'Travel south from Lima towards the Paracas region and the Pacific coast.',
+            'Explore the Ballestas Islands area and discover the coastal scenery and marine environment.',
+            'Continue towards Ica for a vineyard visit before discovering Huacachina, the desert oasis surrounded by impressive sand dunes.'
+          ],
+          accommodation: 'Overnight in the Ica or Huacachina area; confirm the property.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Road journey from Lima through Paracas and Ica; confirm excursions and transport inclusions.'
+        },
+        {
+          day: 3,
+          title: 'Lima to Cusco',
+          image: 'https://images.pexels.com/photos/259967/pexels-photo-259967.jpeg',
+          paragraphs: [
+            'Transfer for your onward journey from Lima to Cusco.',
+            'On arrival, settle into your accommodation and allow time to adjust to the altitude.',
+            'Enjoy the remainder of the day at a relaxed pace.'
+          ],
+          accommodation: 'Overnight in Cusco; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Flight or other transfer from Lima to Cusco; confirm the booking arrangement.'
+        },
+        {
+          day: 4,
+          title: 'Sacred Valley, Chinchero, Maras and Moray',
+          image: 'https://images.pexels.com/photos/2356045/pexels-photo-2356045.jpeg',
+          paragraphs: [
+            'Discover the Sacred Valley and its remarkable Andean landscapes.',
+            'Visit Chinchero, known for its traditional culture and textile heritage.',
+            'Continue to the Maras salt terraces and the circular agricultural terraces of Moray.',
+            'Proceed towards the railway connection for Aguas Calientes, the gateway to Machu Picchu.'
+          ],
+          accommodation: 'Overnight in Aguas Calientes; confirm the property.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Road transfers and onward rail journey; confirm ticket and transfer inclusions.'
+        },
+        {
+          day: 5,
+          title: 'Machu Picchu',
+          image: 'https://images.pexels.com/photos/2356045/pexels-photo-2356045.jpeg',
+          paragraphs: [
+            'Visit Machu Picchu, the celebrated Inca citadel set high in the Andes.',
+            'Explore its stone structures, terraces and mountain surroundings while learning about the history and significance of this remarkable site.',
+            'After the visit, return towards Cusco according to the confirmed train and transfer arrangements.'
+          ],
+          accommodation: 'Overnight in Cusco; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Local transport, train and return transfers; confirm the exact arrangements.'
+        },
+        {
+          day: 6,
+          title: 'Rainbow Mountain',
+          image: 'https://images.pexels.com/photos/1366919/pexels-photo-1366919.jpeg',
+          paragraphs: [
+            'Set out from Cusco towards the high-altitude landscapes of Rainbow Mountain.',
+            'Discover the striking natural bands of colour across the mountain slopes and the surrounding Andean scenery.',
+            'Return to Cusco after the excursion.'
+          ],
+          accommodation: 'Overnight in Cusco; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Excursion by road with walking at altitude; confirm transport and guide arrangements.'
+        },
+        {
+          day: 7,
+          title: 'Humantay Lake',
+          image: 'https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg',
+          paragraphs: [
+            'Travel towards the mountain region surrounding Humantay Lake.',
+            'Enjoy the dramatic scenery of the turquoise lake beneath the snow-capped Andean peaks.',
+            'After time to appreciate the landscape, return to Cusco.'
+          ],
+          accommodation: 'Overnight in Cusco; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Road excursion and high-altitude walk; confirm transport and guide arrangements.'
+        },
+        {
+          day: 8,
+          title: 'Cusco to Puno – Route of the Sun',
+          image: 'https://images.pexels.com/photos/2356045/pexels-photo-2356045.jpeg',
+          paragraphs: [
+            'Depart Cusco and travel towards Puno through the Andean highlands.',
+            'The journey follows the Route of the Sun, passing through landscapes and cultural areas between the two destinations.',
+            'Arrive in Puno, located beside Lake Titicaca.'
+          ],
+          accommodation: 'Overnight in Puno; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Overland journey from Cusco to Puno; confirm the transport service and sightseeing stops.'
+        },
+        {
+          day: 9,
+          title: 'Lake Titicaca – Uros and Taquile Islands',
+          image: 'https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg',
+          paragraphs: [
+            'Explore Lake Titicaca, one of the most distinctive high-altitude lake regions in South America.',
+            'Visit the Uros floating islands and learn about the traditional way of life associated with their reed-built communities.',
+            'Continue to Taquile Island, known for its cultural traditions and scenic views across the lake.',
+            'Return to Puno after the island visits.'
+          ],
+          accommodation: 'Overnight in Puno; hotel name and category to be confirmed.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Boat excursion on Lake Titicaca; confirm boat and island visit arrangements.'
+        },
+        {
+          day: 10,
+          title: 'Puno to Juliaca Airport',
+          image: 'https://images.pexels.com/photos/2444403/pexels-photo-2444403.jpeg',
+          paragraphs: [
+            'Transfer from Puno towards Juliaca Airport for your onward journey.',
+            'The exact schedule and overnight arrangement depend on the confirmed flight timings and final supplier programme.'
+          ],
+          accommodation: 'Overnight arrangement requires confirmation against the final flight schedule.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Transfer from Puno to Juliaca Airport; confirm flight details and transfer inclusion.'
+        },
+        {
+          day: 11,
+          title: 'Programme Completion',
+          image: 'https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg',
+          paragraphs: [
+            'Complete the Peru programme and continue with your onward travel arrangements.',
+            'Departure transfer and final arrangements should be confirmed with the supplier.'
+          ],
+          accommodation: 'No overnight stay specified.',
+          meals: 'Meals not specified in the available itinerary details.',
+          travel: 'Onward transfer; confirm departure city, flight and transfer arrangements.'
+        }
+      ]
+    }
+  ],
+
+  included: [
+    'Services and experiences specifically confirmed in the final supplier itinerary.',
+    'Accommodation and transfers only as confirmed in the final booking documentation.',
+    'Sightseeing and excursions where explicitly included in the supplier package.'
+  ],
+  includedNote: 'The available itinerary summary does not establish a complete list of inclusions. Confirm accommodation, flights, rail tickets, entrance fees, guides and meals with the supplier before publishing.',
+
+  excluded: [
+    'International airfare unless separately confirmed.',
+    'Optional Nazca Lines scenic flight.',
+    'Meals and activities not explicitly stated as included.',
+    'Travel insurance, visa charges, tips and personal expenses.'
+  ],
+
+  travelInfo: [
+    {
+      country: 'Peru',
+      blocks: [
+        {
+          icon: 'wallet',
+          title: 'Currency',
+          body: 'The local currency is the Peruvian Sol (PEN). Carry a suitable payment method and some local currency for personal expenses.'
+        },
+        {
+          icon: 'shield',
+          title: 'Travel Essentials',
+          body: 'Carry your passport, booking confirmations and travel documents. Pack comfortable walking shoes and clothing suited to the region’s weather and planned activities. Allow time to adjust to high altitude.'
+        },
+        {
+          icon: 'stamp',
+          title: 'Visa',
+          body: 'Visa and entry requirements depend on your nationality and transit route. Check current official requirements before booking.'
+        },
+        {
+          icon: 'calendar',
+          title: 'Best Time to Visit',
+          body: 'May to September is generally the drier season for the Andes. Coastal and other regional weather conditions vary.'
+        },
+        {
+          icon: 'heart',
+          title: 'Local Experiences',
+          body: 'The journey combines coastal landscapes, Inca heritage, Andean nature and traditional island communities around Lake Titicaca.'
+        }
+      ]
+    }
+  ],
+
+  travelInfoNote: 'Seasonal guidance and general travel information are included for planning context. Check current local conditions and official travel advice before departure.',
+
+  relatedPackageIds: [
+    'peru-undone-16-days',
+    'best-of-patagonia-argentina-chile-11-days',
+    'patagonia-peaks-glaciers-13-days',
+    'patagonia-highlights-buenos-aires-santiago-12-days'
+  ]
+},
+
+
 ];
 
 export const findTravelItinerary = (slug: string): TravelItinerary | null =>
