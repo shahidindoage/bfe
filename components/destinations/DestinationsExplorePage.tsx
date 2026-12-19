@@ -59,7 +59,7 @@ const Select: React.FC<{
       className="h-12 w-full appearance-none rounded-none border border-white/25 bg-white/5 pl-4 pr-10 font-sans text-sm text-white transition-colors focus:border-[#fba500] focus:outline-none focus:ring-1 focus:ring-[#fba500]/40"
     >
       {options.map((option) => (
-        <option key={option.value} value={option.value}>
+        <option key={option.value} value={option.value} className="bg-white text-[#081726]">
           {option.label}
         </option>
       ))}
